@@ -6,7 +6,7 @@ model Model
 		legacyRedirects
 		returnErrorValuesAsNull
 
-annotation PBI_QueryOrder = ["DimRegion","DimYear","DimCountry","FactCivilianFirearms2017","FactHomicidesAnnual","FactEuropeLongRun","Key Measures","SourceFolder"]
+annotation PBI_QueryOrder = ["DimRegion","DimYear","DimCountry","FactCivilianFirearms2017","FactHomicidesAnnual","FactEuropeLongRun","Key Measures","ProjectRoot"]
 
 annotation PBI_ProTooling = ["DevMode","DaxQueryView_Desktop","MCP-PBIModeling"]
 

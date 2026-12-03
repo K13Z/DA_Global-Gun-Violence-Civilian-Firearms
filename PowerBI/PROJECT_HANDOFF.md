@@ -1,12 +1,12 @@
 ﻿# PROJECT HANDOFF — Power BI Test_gun
 
-**Trạng thái hiện tại:** Đã sửa hai role scatter và ba tham chiếu theme. Desktop Bridge đã reload và chụp bốn trang. Diff chỉ có hai tệp PBIR đã duyệt. CLI còn một lỗi tên nội bộ theme và hai schema chưa tải được. Người dùng tự kiểm tra giao diện theo ghi chú bên dưới.
+**Trạng thái hiện tại (2026-12-03):** Dự án dùng root chung C:\Projects\DA_Global-Gun-Violence-Civilian-Firearms. Tham số Power Query ProjectRoot trỏ tới root này; bốn CSV giữ nguyên tên và thư mục enrichment\processed. TMDL đã được kiểm tra; chưa chạy refresh dữ liệu.
 
 ## Đọc trong 60 giây
 
-- **PBIP:** `C:\Users\nguye\Downloads\Testing_Antigravity\Test_gun\PowerBI\Test_gun_Analysis.pbip`
-- **Report:** `C:\Users\nguye\Downloads\Testing_Antigravity\Test_gun\PowerBI\Test_gun_Analysis.Report\definition`
-- **Semantic model:** `C:\Users\nguye\Downloads\Testing_Antigravity\Test_gun\PowerBI\Test_gun_Analysis.SemanticModel\definition`
+- **PBIP:** `PowerBI\Test_gun_Analysis.pbip`
+- **Report:** `PowerBI\Test_gun_Analysis.Report\definition`
+- **Semantic model:** `PowerBI\Test_gun_Analysis.SemanticModel\definition`
 - **Ảnh mẫu** nằm trong thư mục Downloads của người dùng. Overview dùng “Bảng điều khiển súng dân sự-1.png”, Ownership dùng “Bảng so sánh quyền sở hữu-4.png”, Trends dùng “Xu hướng tội phạm và dữ liệu-3.png”, Drivers dùng “Bảng điều khiển động lực và lịch sử-2.png”.
 - **Đã triển khai** bốn nền trang trí, theme và bố cục cho 48 visual gốc. Hai textbox bổ sung hiển thị chú thích gốc. Ảnh chụp Desktop nằm trong `Exports/Editorial/` cạnh PBIP.
 - **Kiểm chứng** 57 JSON theo schema PBIR, theme theo schema Desktop, vị trí visual, hash CSV/model và định nghĩa binding/filter/interaction. Lượt này kiểm hiển thị. Bài thử slicer thuộc lượt trước. Ownership mở với bộ lọc High income.
@@ -14,14 +14,14 @@
 
 ## Dữ liệu và luồng
 
-Nguồn: [Kaggle — Global Gun Violence and Civilian Firearms](https://www.kaggle.com/datasets/dhananjayk2609/global-gun-violence-and-civilian-firearms). CSV nằm trong `C:\Users\nguye\Downloads\Testing_Antigravity\Test_gun\`:
+Nguồn: [Kaggle — Global Gun Violence and Civilian Firearms](https://www.kaggle.com/datasets/dhananjayk2609/global-gun-violence-and-civilian-firearms). CSV nằm trong `enrichment\processed\`:
 
 - `civilian_firearms_2017.csv` — ước tính stock/đăng ký theo địa bàn, 2017.
 - `country_gun_profile.csv` — hồ sơ quốc gia, vùng, nhóm thu nhập, tọa độ và chỉ số sở hữu; tọa độ không phải điểm án mạng.
 - `firearm_homicides_country_year.csv` — số liệu homicide tổng hợp theo quốc gia–năm.
 - `homicide_long_run_western_europe.csv` — chuỗi homicide lịch sử theo quốc gia/năm ở Tây Âu.
 
-`SourceFolder` hiện trỏ `C:\Users\nguye\Downloads\Testing_Antigravity\Test_gun`. Power Query dùng `File.Contents` nạp CSV, tạo bảng semantic model; quan hệ và DAX cấp dữ liệu cho report. Vai trò: người dùng chọn dữ liệu/định hướng; Antigravity dựng project; Copilot review; Codex chỉnh report layer và kiểm tra kết quả có bằng chứng.
+Power Query dùng `ProjectRoot` ghép với `enrichment\processed\` để nạp CSV bằng `File.Contents`; tên tệp và logic biến đổi được giữ nguyên. Quan hệ và DAX cấp dữ liệu cho report.
 
 **Mốc:** 858.927.397 stock toàn cầu năm 2017; US 393.347.000 (~45,8%); 87,24% chưa đăng ký = 685.376.997/785.598.847 trên 136 địa bàn có dữ liệu phân loại; 2.067/3.120 dòng annual thiếu firearm-homicide count. Đây là mốc từ source review trước; headline đã được đối chiếu trên Desktop. Không gộp hai ước tính stock trong model. Blank là thiếu dữ liệu, zero báo cáo vẫn là zero. Rate dùng bản ghi reporting khớp ở tử số/mẫu số. So sánh chỉ mang tính mô tả.
 
@@ -65,3 +65,15 @@ PBIP là chuẩn nội dung cho chart/KPI/slicer/bảng/cột/số liệu/đơn 
 - Quy tắc thao tác từ xa mới nằm trong `Agent.md` ở gốc workspace.
 
 2026-12-03 08:37 | Hoàn tất đối chiếu diff và ghi nhật ký sửa PBIR | Hai định nghĩa PBIR và Agent.md | Đã kiểm checksum, còn giới hạn schema | Tiếp: người dùng tự xem lại scatter trong Desktop.
+
+## Quy trình hai máy
+
+1. Clone/mở repo tại `C:\Projects\DA_Global-Gun-Violence-Civilian-Firearms` trên cả hai máy; giữ nguyên cấu trúc thư mục.
+2. Mở `PowerBI\Test_gun_Analysis.pbip` trong Power BI Desktop.
+3. Trước khi đóng hoặc đồng bộ, kiểm tra Power Query không còn thay đổi chưa áp dụng; chọn **Close & Apply** nếu có chỉnh sửa cần giữ.
+4. Chọn **Home → Refresh** để nạp bốn CSV từ `enrichment\processed\`; xác nhận refresh hoàn tất trong Desktop.
+5. Lưu PBIP/TMDL về repo, xem `git diff`, rồi đồng bộ bằng Git. Không đưa CSV nguồn vào commit nếu không chủ ý cập nhật dữ liệu.
+
+ProjectRoot phải dùng cùng một root trên hai máy. Nếu làm việc ở vị trí khác, cập nhật tham số text này trước khi refresh.
+
+2026-12-03 | Chuẩn hóa root dùng chung, cập nhật một tham số Power Query và đường dẫn bốn truy vấn CSV; ghi quy trình hai máy | TMDL, Agent.md, PROJECT_HANDOFF.md | TMDL tải thành công; chưa chạy refresh; Desktop đóng | Tiếp: mở PBIP, xác nhận không có thay đổi query chờ áp dụng, rồi refresh thủ công.

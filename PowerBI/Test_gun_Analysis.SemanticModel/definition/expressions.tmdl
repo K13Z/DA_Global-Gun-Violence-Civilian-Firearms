@@ -1,5 +1,5 @@
-/// Root folder containing the four source CSV data files
-expression SourceFolder = "C:\Users\nguye\Downloads\Testing_Antigravity\Test_gun\enrichment\processed" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+/// Root folder of the standardized project
+expression ProjectRoot = "C:\Projects\DA_Global-Gun-Violence-Civilian-Firearms" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
 	lineageTag: 08388c90-a863-55ff-8d4e-a9050ee6cb16
 
 	annotation PBI_ResultType = Text
