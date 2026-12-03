@@ -1,0 +1,253 @@
+table DimCountry
+	lineageTag: f6461ca0-a15a-52b4-92c9-8a7fdd315743
+
+	column iso3
+		dataType: string
+		lineageTag: 4fdfd611-54c1-5347-964d-2237e7b115b8
+		summarizeBy: none
+		sourceColumn: iso3
+
+	column Country
+		dataType: string
+		lineageTag: 54cc15e8-9521-5970-9097-bb095fe3c106
+		dataCategory: Country
+		summarizeBy: none
+		sourceColumn: Country
+
+	column Region
+		dataType: string
+		lineageTag: bc400a59-d71e-57ad-92e1-df2a968a76bf
+		summarizeBy: none
+		sourceColumn: Region
+
+	column 'Income Group'
+		dataType: string
+		lineageTag: 9a5138c6-6e18-5ff5-96c3-d799d13621a9
+		summarizeBy: none
+		sourceColumn: Income Group
+		sortByColumn: 'Income Sort'
+
+	column 'Income Sort'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 3814c3f0-a550-54da-9ac7-ec7ede198747
+		summarizeBy: none
+		sourceColumn: Income Sort
+
+	column Latitude
+		dataType: double
+		formatString: 0.0000
+		lineageTag: 8c10a8af-850f-571d-b416-f3f1e80d8fa8
+		dataCategory: Latitude
+		summarizeBy: none
+		sourceColumn: Latitude
+
+	column Longitude
+		dataType: double
+		formatString: 0.0000
+		lineageTag: dbbe0dcb-4aa0-51a2-ba27-d4873ad8f8b8
+		dataCategory: Longitude
+		summarizeBy: none
+		sourceColumn: Longitude
+
+	column 'Firearms per 100 People'
+		dataType: double
+		formatString: 0.0
+		lineageTag: f4c9052a-ae04-5b5a-9215-4ca6071bc525
+		summarizeBy: none
+		sourceColumn: Firearms per 100 People
+
+	column 'Civilian Firearms (Profile)'
+		dataType: int64
+		formatString: #,##0
+		lineageTag: 90070045-8e84-59f6-abf6-351280cc604d
+		summarizeBy: none
+		sourceColumn: Civilian Firearms (Profile)
+
+	column 'Registered Firearms (Profile)'
+		dataType: int64
+		formatString: #,##0
+		lineageTag: 7f6453f6-1f11-51aa-8c33-6c2d8750cdec
+		summarizeBy: none
+		sourceColumn: Registered Firearms (Profile)
+
+	column 'Latest Homicide Rate'
+		dataType: double
+		formatString: 0.00
+		lineageTag: 11d677ef-fe18-546d-acf1-3c86aa1a9aac
+		summarizeBy: none
+		sourceColumn: Latest Homicide Rate
+
+	column 'Latest Homicide Year'
+		dataType: int64
+		formatString: 0
+		lineageTag: f2c16826-86a9-55fc-8ad3-704ab880d105
+		summarizeBy: none
+		sourceColumn: Latest Homicide Year
+
+	column 'Latest Firearm Homicide Rate'
+		dataType: double
+		formatString: 0.00
+		lineageTag: e3db51d7-5922-5880-b4db-91b5dee2fb3c
+		summarizeBy: none
+		sourceColumn: Latest Firearm Homicide Rate
+
+	column 'Latest Firearm Homicide Year'
+		dataType: int64
+		formatString: 0
+		lineageTag: 8580233a-ea9f-5a16-a56b-c16c064a90f9
+		summarizeBy: none
+		sourceColumn: Latest Firearm Homicide Year
+
+	column 'Avg 2013-2022 Homicide Rate'
+		dataType: double
+		formatString: 0.00
+		lineageTag: 7e5b9fa3-2d34-5c90-be68-0a9d61b56f3f
+		summarizeBy: none
+		sourceColumn: Avg 2013-2022 Homicide Rate
+
+	column 'Avg 2013-2022 Firearm Homicide Rate'
+		dataType: double
+		formatString: 0.00
+		lineageTag: 1a3e5eba-6682-5769-a14a-daa8b77758a6
+		summarizeBy: none
+		sourceColumn: Avg 2013-2022 Firearm Homicide Rate
+
+	column 'Avg 2013-2022 Firearm Share Pct'
+		dataType: double
+		formatString: 0.0
+		lineageTag: eff559e5-ac54-5a67-818d-faa37b2c634c
+		summarizeBy: none
+		sourceColumn: Avg 2013-2022 Firearm Share Pct
+
+	column 'Population 2017 (WB)'
+		dataType: int64
+		formatString: #,##0
+		lineageTag: 767c9438-a1c7-53b0-874e-cbffc77ddd11
+		summarizeBy: none
+		sourceColumn: Population 2017 (WB)
+
+	column 'GDP per Capita 2017 USD'
+		dataType: double
+		formatString: $#,##0
+		lineageTag: ceafa603-eb40-5c3b-b6a3-10f66e66226b
+		summarizeBy: none
+		sourceColumn: GDP per Capita 2017 USD
+
+	column 'Gini Index 2017'
+		dataType: double
+		formatString: 0.0
+		lineageTag: 46d02183-f364-5046-9c98-3d644d52774e
+		summarizeBy: none
+		sourceColumn: Gini Index 2017
+
+	column 'Urban Pop Pct 2017'
+		dataType: double
+		formatString: 0.0
+		lineageTag: f0c20e24-3ebc-539a-b464-207a1a2eac35
+		summarizeBy: none
+		sourceColumn: Urban Pop Pct 2017
+
+	column 'Ownership Tier'
+		dataType: string
+		lineageTag: 50580d4e-d35e-5df5-8fbe-278d46e2adbd
+		summarizeBy: none
+		sourceColumn: Ownership Tier
+		sortByColumn: 'Ownership Tier Sort'
+
+	column 'Ownership Tier Sort'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 59ec08df-6b01-5172-a754-0a5f02c10e12
+		summarizeBy: none
+		sourceColumn: Ownership Tier Sort
+
+	column 'Peer Group'
+		dataType: string
+		lineageTag: 051b44f8-8a42-5616-a056-8c0ebd48b5af
+		summarizeBy: none
+		sourceColumn: Peer Group
+		sortByColumn: 'Peer Group Sort'
+
+	column 'Peer Group Sort'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: af2dc93f-1879-50fd-bacc-f2d9fabdc2d4
+		summarizeBy: none
+		sourceColumn: Peer Group Sort
+
+	partition DimCountry = m
+		mode: import
+		source =
+				let
+				    FolderPath = if Text.EndsWith(SourceFolder, "\") then SourceFolder else SourceFolder & "\",
+				    Source = Csv.Document(File.Contents(FolderPath & "country_gun_profile.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(PromotedHeaders, {
+				        {"iso3", type text}, {"country", type text}, {"region", type text}, {"income_group", type text},
+				        {"latitude", type number}, {"longitude", type number},
+				        {"firearms_per_100_people", type number}, {"civilian_firearms", Int64.Type}, {"registered_firearms", Int64.Type},
+				        {"latest_homicide_rate", type number}, {"latest_homicide_rate_year", Int64.Type},
+				        {"latest_firearm_homicide_rate", type number}, {"latest_firearm_homicide_rate_year", Int64.Type},
+				        {"avg_2013_2022_homicide_rate", type number}, {"avg_2013_2022_firearm_homicide_rate", type number},
+				        {"avg_2013_2022_firearm_share_of_homicides_pct", type number},
+				        {"population_2017", Int64.Type}, {"gdp_per_capita_usd_2017", type number},
+				        {"gini_index_2017", type number}, {"urban_population_pct_2017", type number}
+				    }, "en-US"),
+				    Renamed = Table.RenameColumns(Typed, {
+				        {"country", "Country"},
+				        {"region", "Region"},
+				        {"income_group", "Income Group"},
+				        {"latitude", "Latitude"},
+				        {"longitude", "Longitude"},
+				        {"firearms_per_100_people", "Firearms per 100 People"},
+				        {"civilian_firearms", "Civilian Firearms (Profile)"},
+				        {"registered_firearms", "Registered Firearms (Profile)"},
+				        {"latest_homicide_rate", "Latest Homicide Rate"},
+				        {"latest_homicide_rate_year", "Latest Homicide Year"},
+				        {"latest_firearm_homicide_rate", "Latest Firearm Homicide Rate"},
+				        {"latest_firearm_homicide_rate_year", "Latest Firearm Homicide Year"},
+				        {"avg_2013_2022_homicide_rate", "Avg 2013-2022 Homicide Rate"},
+				        {"avg_2013_2022_firearm_homicide_rate", "Avg 2013-2022 Firearm Homicide Rate"},
+				        {"avg_2013_2022_firearm_share_of_homicides_pct", "Avg 2013-2022 Firearm Share Pct"},
+				        {"population_2017", "Population 2017 (WB)"},
+				        {"gdp_per_capita_usd_2017", "GDP per Capita 2017 USD"},
+				        {"gini_index_2017", "Gini Index 2017"},
+				        {"urban_population_pct_2017", "Urban Pop Pct 2017"}
+				    }),
+				    AddIncSort = Table.AddColumn(Renamed, "Income Sort", each
+				        if [Income Group] = "High income" then 1
+				        else if [Income Group] = "Upper middle income" then 2
+				        else if [Income Group] = "Lower middle income" then 3
+				        else if [Income Group] = "Low income" then 4
+				        else 99, Int64.Type),
+				    AddTier = Table.AddColumn(AddIncSort, "Ownership Tier", each
+				        if [Firearms per 100 People] = null then "No Data"
+				        else if [Firearms per 100 People] < 5 then "1. < 5 per 100"
+				        else if [Firearms per 100 People] < 15 then "2. 5-14.9 per 100"
+				        else if [Firearms per 100 People] < 30 then "3. 15-29.9 per 100"
+				        else "4. 30+ per 100", type text),
+				    AddTierSort = Table.AddColumn(AddTier, "Ownership Tier Sort", each
+				        if [Firearms per 100 People] = null then 5
+				        else if [Firearms per 100 People] < 5 then 1
+				        else if [Firearms per 100 People] < 15 then 2
+				        else if [Firearms per 100 People] < 30 then 3
+				        else 4, Int64.Type),
+				    AddPeer = Table.AddColumn(AddTierSort, "Peer Group", each
+				        if [iso3] = "USA" then "United States"
+				        else if [Income Group] = "High income" and [Region] <> "Latin America & Caribbean" then "High-Income Non-LAC Peers"
+				        else if [Region] = "Latin America & Caribbean" then "Latin America & Caribbean"
+				        else "Other Low/Middle Income", type text),
+				    AddPeerSort = Table.AddColumn(AddPeer, "Peer Group Sort", each
+				        if [Peer Group] = "United States" then 1
+				        else if [Peer Group] = "High-Income Non-LAC Peers" then 2
+				        else if [Peer Group] = "Latin America & Caribbean" then 3
+				        else 4, Int64.Type)
+				in
+				    AddPeerSort
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,179 @@
+{
+  "before": {
+    "income_group": {
+      "High income": {
+        "profiles": 86,
+        "paired": 48
+      },
+      "Low income": {
+        "profiles": 25,
+        "paired": 1
+      },
+      "Lower middle income": {
+        "profiles": 47,
+        "paired": 10
+      },
+      "Upper middle income": {
+        "profiles": 59,
+        "paired": 37
+      }
+    },
+    "region": {
+      "East Asia & Pacific": {
+        "profiles": 37,
+        "paired": 9
+      },
+      "Europe & Central Asia": {
+        "profiles": 58,
+        "paired": 38
+      },
+      "Latin America & Caribbean": {
+        "profiles": 42,
+        "paired": 31
+      },
+      "Middle East, North Africa, Afghanistan & Pakistan": {
+        "profiles": 23,
+        "paired": 8
+      },
+      "North America": {
+        "profiles": 3,
+        "paired": 3
+      },
+      "South Asia": {
+        "profiles": 6,
+        "paired": 2
+      },
+      "Sub-Saharan Africa": {
+        "profiles": 48,
+        "paired": 5
+      }
+    }
+  },
+  "after": {
+    "income_group": {
+      "High income": {
+        "profiles": 86,
+        "paired": 65
+      },
+      "Low income": {
+        "profiles": 25,
+        "paired": 2
+      },
+      "Lower middle income": {
+        "profiles": 47,
+        "paired": 12
+      },
+      "Upper middle income": {
+        "profiles": 59,
+        "paired": 40
+      }
+    },
+    "region": {
+      "East Asia & Pacific": {
+        "profiles": 37,
+        "paired": 11
+      },
+      "Europe & Central Asia": {
+        "profiles": 58,
+        "paired": 48
+      },
+      "Latin America & Caribbean": {
+        "profiles": 42,
+        "paired": 36
+      },
+      "Middle East, North Africa, Afghanistan & Pakistan": {
+        "profiles": 23,
+        "paired": 12
+      },
+      "North America": {
+        "profiles": 3,
+        "paired": 3
+      },
+      "South Asia": {
+        "profiles": 6,
+        "paired": 3
+      },
+      "Sub-Saharan Africa": {
+        "profiles": 48,
+        "paired": 6
+      }
+    }
+  },
+  "annual_rows": 3144,
+  "missing_counts": 2010,
+  "peer_n": 49,
+  "peer_median": 0.126,
+  "added_rates_by_source": {
+    "GVD": 111,
+    "UNODC": 5,
+    "WHO": 13,
+    "UPF2022": 1
+  },
+  "unresolved": 1373,
+  "added_counts": 81,
+  "original_rate_years": 667,
+  "final_rate_years": 797,
+  "staging_reasons": {
+    "unmatched_WHO_denominator|incomplete_explicit_sex_mechanism_cells": 289,
+    "modeled_or_imputed": 1160,
+    "different_original_rate_or_denominator": 264,
+    "underlying_victim_series_unverified": 28,
+    "rate_integrated_count_held_unmatched_total_for_DAX_share": 49,
+    "conflicts_with_original_count": 235,
+    "incomplete_explicit_sex_mechanism_cells": 354,
+    "unmatched_WHO_denominator": 28,
+    "exceeds_reported_total_check_universe": 1,
+    "incomplete_explicit_sex_mechanism_cells|geographic_note": 18,
+    "conflicting_observed_counts": 10,
+    "unmatched_WHO_denominator|incomplete_explicit_sex_mechanism_cells|mixed_parent_child_codes": 2,
+    "geographic_note": 11,
+    "unmatched_WHO_denominator|incomplete_explicit_sex_mechanism_cells|geographic_note": 4,
+    "incomplete_explicit_sex_mechanism_cells|mixed_parent_child_codes": 1,
+    "mixed_parent_child_codes": 1,
+    "national_police_case_vs_victim_unit_requires_primary_report": 7,
+    "incomplete_explicit_sex_mechanism_cells|known_firearm_intent_coding_issue": 5,
+    "unmatched_WHO_denominator|incomplete_explicit_sex_mechanism_cells|known_firearm_intent_coding_issue": 3
+  },
+  "annual_coverage_by_year": {
+    "2013": {
+      "before": 53,
+      "after": 86
+    },
+    "2014": {
+      "before": 61,
+      "after": 92
+    },
+    "2015": {
+      "before": 63,
+      "after": 83
+    },
+    "2016": {
+      "before": 73,
+      "after": 79
+    },
+    "2017": {
+      "before": 77,
+      "after": 87
+    },
+    "2018": {
+      "before": 72,
+      "after": 81
+    },
+    "2019": {
+      "before": 71,
+      "after": 77
+    },
+    "2020": {
+      "before": 68,
+      "after": 74
+    },
+    "2021": {
+      "before": 69,
+      "after": 73
+    },
+    "2022": {
+      "before": 60,
+      "after": 65
+    }
+  }
+}

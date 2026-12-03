@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Test_gun_Analysis"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "04659795-1198-4edf-8bff-f3a1f8c31b7b"
+  }
+}

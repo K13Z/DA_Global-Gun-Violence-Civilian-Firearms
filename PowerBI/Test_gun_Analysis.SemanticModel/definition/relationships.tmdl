@@ -1,0 +1,20 @@
+relationship 1756028c-d63f-5bfa-91ef-692b66c7de95
+	fromColumn: DimCountry.Region
+	toColumn: DimRegion.Region
+
+relationship 687318d9-69f0-5aa2-b93d-7549c1c34f2a
+	fromColumn: FactCivilianFirearms2017.'WB Region'
+	toColumn: DimRegion.Region
+
+relationship bbdc7352-0091-5031-9f34-7f165c2cdaf5
+	fromColumn: FactHomicidesAnnual.iso3
+	toColumn: DimCountry.iso3
+
+relationship 44002e13-27a5-5a04-960e-a24323215f29
+	fromColumn: FactHomicidesAnnual.Year
+	toColumn: DimYear.Year
+
+relationship 3acd048a-c72e-5c5a-b5aa-344151f3f4e7
+	fromColumn: FactEuropeLongRun.iso3
+	toColumn: DimCountry.iso3
+

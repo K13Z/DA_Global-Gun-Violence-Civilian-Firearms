@@ -1,0 +1,113 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 248,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 1272.171082206022,
+            "y": 198.15843129796718
+          },
+          "nodeIndex": "Key Measures",
+          "nodeLineageTag": "46bc7325-ccdf-5b51-9ae2-500ef5ea603d",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 626.99488062419118,
+            "y": 258.04967808909828
+          },
+          "nodeIndex": "DimCountry",
+          "nodeLineageTag": "f6461ca0-a15a-52b4-92c9-8a7fdd315743",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1038.171082206022,
+            "y": 487.35376685275207
+          },
+          "nodeIndex": "DimRegion",
+          "nodeLineageTag": "4bb79347-0803-530c-a8c8-1cd5866cc40a",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 336.83286662272155,
+            "y": 432.80385555781027
+          },
+          "nodeIndex": "DimYear",
+          "nodeLineageTag": "1c10111e-9b79-52e2-8bf9-a86c2d06d116",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 916.62935004851511,
+            "y": 134.37312682707568
+          },
+          "nodeIndex": "FactCivilianFirearms2017",
+          "nodeLineageTag": "9136f7ad-f618-5980-ab6c-734cdd8fb931",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 618.96511612416589,
+            "y": -50
+          },
+          "nodeIndex": "FactEuropeLongRun",
+          "nodeLineageTag": "1d5b48e9-50b1-5d11-9c2a-1d9f0b12440a",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 50,
+            "y": 346.31686259593437
+          },
+          "nodeIndex": "FactHomicidesAnnual",
+          "nodeLineageTag": "f77cd79b-03a2-5342-9760-164d91f3943a",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "All tables",
+      "zoomValue": 100,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "All tables",
+  "defaultDiagram": "All tables"
+}

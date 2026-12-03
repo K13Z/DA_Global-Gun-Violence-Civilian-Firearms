@@ -1,0 +1,1374 @@
+iso3,country,income_group,year,reasons
+ABW,Aruba,High income,2015,modeled_or_imputed|unmatched_WHO_denominator|incomplete_explicit_sex_mechanism_cells
+ABW,Aruba,High income,2016,modeled_or_imputed|unmatched_WHO_denominator|incomplete_explicit_sex_mechanism_cells
+ABW,Aruba,High income,2017,modeled_or_imputed|unmatched_WHO_denominator|incomplete_explicit_sex_mechanism_cells
+ABW,Aruba,High income,2018,modeled_or_imputed|unmatched_WHO_denominator|incomplete_explicit_sex_mechanism_cells
+ABW,Aruba,High income,2019,modeled_or_imputed
+ABW,Aruba,High income,2020,modeled_or_imputed|unmatched_WHO_denominator|incomplete_explicit_sex_mechanism_cells
+ABW,Aruba,High income,2021,modeled_or_imputed|unmatched_WHO_denominator|incomplete_explicit_sex_mechanism_cells
+ABW,Aruba,High income,2022,unmatched_WHO_denominator|incomplete_explicit_sex_mechanism_cells
+AFG,Afghanistan,Low income,2013,modeled_or_imputed
+AFG,Afghanistan,Low income,2014,modeled_or_imputed
+AFG,Afghanistan,Low income,2015,modeled_or_imputed
+AFG,Afghanistan,Low income,2016,modeled_or_imputed
+AFG,Afghanistan,Low income,2017,modeled_or_imputed
+AFG,Afghanistan,Low income,2018,modeled_or_imputed
+AFG,Afghanistan,Low income,2019,modeled_or_imputed
+AFG,Afghanistan,Low income,2020,modeled_or_imputed
+AFG,Afghanistan,Low income,2021,modeled_or_imputed
+AFG,Afghanistan,Low income,2022,no_verified_national_record
+AGO,Angola,Lower middle income,2013,modeled_or_imputed
+AGO,Angola,Lower middle income,2014,modeled_or_imputed
+AGO,Angola,Lower middle income,2015,modeled_or_imputed
+AGO,Angola,Lower middle income,2016,modeled_or_imputed
+AGO,Angola,Lower middle income,2017,modeled_or_imputed
+AGO,Angola,Lower middle income,2018,modeled_or_imputed
+AGO,Angola,Lower middle income,2019,modeled_or_imputed
+AGO,Angola,Lower middle income,2020,modeled_or_imputed
+AGO,Angola,Lower middle income,2021,modeled_or_imputed
+AGO,Angola,Lower middle income,2022,no_verified_national_record
+AND,Andorra,High income,2016,modeled_or_imputed
+AND,Andorra,High income,2017,underlying_victim_series_unverified
+AND,Andorra,High income,2018,underlying_victim_series_unverified
+AND,Andorra,High income,2019,underlying_victim_series_unverified
+AND,Andorra,High income,2020,modeled_or_imputed
+AND,Andorra,High income,2021,underlying_victim_series_unverified
+AND,Andorra,High income,2022,no_verified_national_record
+ARE,United Arab Emirates,High income,2013,modeled_or_imputed
+ARE,United Arab Emirates,High income,2014,modeled_or_imputed
+ARE,United Arab Emirates,High income,2015,modeled_or_imputed
+ARE,United Arab Emirates,High income,2016,modeled_or_imputed
+ARE,United Arab Emirates,High income,2017,modeled_or_imputed
+ARE,United Arab Emirates,High income,2018,modeled_or_imputed
+ARE,United Arab Emirates,High income,2020,modeled_or_imputed|unmatched_WHO_denominator|incomplete_explicit_sex_mechanism_cells
+ARE,United Arab Emirates,High income,2022,no_verified_national_record
+ARG,Argentina,Upper middle income,2016,modeled_or_imputed|unmatched_WHO_denominator|incomplete_explicit_sex_mechanism_cells
+ASM,American Samoa,High income,2013,no_verified_national_record
+ASM,American Samoa,High income,2014,no_verified_national_record
+ASM,American Samoa,High income,2015,no_verified_national_record
+ASM,American Samoa,High income,2016,no_verified_national_record
+ASM,American Samoa,High income,2017,no_verified_national_record
+ASM,American Samoa,High income,2018,no_verified_national_record
+ASM,American Samoa,High income,2019,no_verified_national_record
+ASM,American Samoa,High income,2020,no_verified_national_record
+ASM,American Samoa,High income,2021,no_verified_national_record
+ASM,American Samoa,High income,2022,no_verified_national_record
+ATG,Antigua and Barbuda,High income,2013,modeled_or_imputed
+ATG,Antigua and Barbuda,High income,2014,modeled_or_imputed
+BDI,Burundi,Low income,2013,modeled_or_imputed
+BDI,Burundi,Low income,2014,modeled_or_imputed
+BDI,Burundi,Low income,2015,modeled_or_imputed
+BDI,Burundi,Low income,2016,modeled_or_imputed
+BDI,Burundi,Low income,2017,modeled_or_imputed
+BDI,Burundi,Low income,2018,modeled_or_imputed
+BDI,Burundi,Low income,2019,modeled_or_imputed
+BDI,Burundi,Low income,2020,modeled_or_imputed
+BDI,Burundi,Low income,2021,modeled_or_imputed
+BDI,Burundi,Low income,2022,no_verified_national_record
+BEL,Belgium,High income,2015,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+BEL,Belgium,High income,2016,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+BEL,Belgium,High income,2017,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+BEL,Belgium,High income,2018,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+BEL,Belgium,High income,2019,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+BEL,Belgium,High income,2020,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+BEL,Belgium,High income,2021,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+BEL,Belgium,High income,2022,incomplete_explicit_sex_mechanism_cells
+BEN,Benin,Lower middle income,2013,modeled_or_imputed
+BEN,Benin,Lower middle income,2014,modeled_or_imputed
+BEN,Benin,Lower middle income,2015,modeled_or_imputed
+BEN,Benin,Lower middle income,2016,modeled_or_imputed
+BEN,Benin,Lower middle income,2017,modeled_or_imputed
+BEN,Benin,Lower middle income,2018,modeled_or_imputed
+BEN,Benin,Lower middle income,2019,modeled_or_imputed
+BEN,Benin,Lower middle income,2020,modeled_or_imputed
+BEN,Benin,Lower middle income,2021,modeled_or_imputed
+BEN,Benin,Lower middle income,2022,no_verified_national_record
+BFA,Burkina Faso,Low income,2013,modeled_or_imputed
+BFA,Burkina Faso,Low income,2014,modeled_or_imputed
+BFA,Burkina Faso,Low income,2015,modeled_or_imputed
+BFA,Burkina Faso,Low income,2016,modeled_or_imputed
+BFA,Burkina Faso,Low income,2017,modeled_or_imputed
+BFA,Burkina Faso,Low income,2018,modeled_or_imputed
+BFA,Burkina Faso,Low income,2019,modeled_or_imputed
+BFA,Burkina Faso,Low income,2020,modeled_or_imputed
+BFA,Burkina Faso,Low income,2021,modeled_or_imputed
+BFA,Burkina Faso,Low income,2022,no_verified_national_record
+BGD,Bangladesh,Lower middle income,2013,modeled_or_imputed
+BGD,Bangladesh,Lower middle income,2014,modeled_or_imputed
+BGD,Bangladesh,Lower middle income,2015,modeled_or_imputed
+BGD,Bangladesh,Lower middle income,2016,modeled_or_imputed
+BGD,Bangladesh,Lower middle income,2017,modeled_or_imputed
+BGD,Bangladesh,Lower middle income,2018,modeled_or_imputed
+BGD,Bangladesh,Lower middle income,2019,modeled_or_imputed
+BGD,Bangladesh,Lower middle income,2020,modeled_or_imputed
+BGD,Bangladesh,Lower middle income,2021,modeled_or_imputed
+BGD,Bangladesh,Lower middle income,2022,no_verified_national_record
+BGR,Bulgaria,High income,2018,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+BGR,Bulgaria,High income,2019,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+BGR,Bulgaria,High income,2020,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+BGR,Bulgaria,High income,2021,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+BGR,Bulgaria,High income,2022,incomplete_explicit_sex_mechanism_cells
+BHR,Bahrain,High income,2015,modeled_or_imputed
+BHR,Bahrain,High income,2016,modeled_or_imputed
+BHR,Bahrain,High income,2017,modeled_or_imputed
+BHR,Bahrain,High income,2018,modeled_or_imputed
+BHR,Bahrain,High income,2019,modeled_or_imputed
+BHR,Bahrain,High income,2020,modeled_or_imputed
+BHR,Bahrain,High income,2021,modeled_or_imputed
+BHR,Bahrain,High income,2022,no_verified_national_record
+BLR,Belarus,Upper middle income,2015,modeled_or_imputed
+BLR,Belarus,Upper middle income,2016,modeled_or_imputed
+BLR,Belarus,Upper middle income,2017,modeled_or_imputed
+BLR,Belarus,Upper middle income,2018,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+BLR,Belarus,Upper middle income,2019,modeled_or_imputed
+BLR,Belarus,Upper middle income,2020,modeled_or_imputed
+BLR,Belarus,Upper middle income,2021,modeled_or_imputed
+BLR,Belarus,Upper middle income,2022,no_verified_national_record
+BMU,Bermuda,High income,2022,no_verified_national_record
+BOL,Bolivia,Lower middle income,2013,modeled_or_imputed
+BOL,Bolivia,Lower middle income,2014,modeled_or_imputed
+BRA,Brazil,Upper middle income,2015,modeled_or_imputed|unmatched_WHO_denominator|incomplete_explicit_sex_mechanism_cells
+BRA,Brazil,Upper middle income,2016,modeled_or_imputed|unmatched_WHO_denominator|incomplete_explicit_sex_mechanism_cells
+BRN,Brunei Darussalam,High income,2013,modeled_or_imputed
+BRN,Brunei Darussalam,High income,2014,modeled_or_imputed
+BRN,Brunei Darussalam,High income,2015,modeled_or_imputed
+BRN,Brunei Darussalam,High income,2016,modeled_or_imputed
+BRN,Brunei Darussalam,High income,2017,modeled_or_imputed
+BRN,Brunei Darussalam,High income,2018,modeled_or_imputed
+BRN,Brunei Darussalam,High income,2019,modeled_or_imputed
+BRN,Brunei Darussalam,High income,2020,modeled_or_imputed
+BRN,Brunei Darussalam,High income,2021,modeled_or_imputed
+BRN,Brunei Darussalam,High income,2022,no_verified_national_record
+BTN,Bhutan,Lower middle income,2013,modeled_or_imputed
+BTN,Bhutan,Lower middle income,2014,modeled_or_imputed
+BTN,Bhutan,Lower middle income,2021,modeled_or_imputed
+BTN,Bhutan,Lower middle income,2022,no_verified_national_record
+BWA,Botswana,Upper middle income,2013,modeled_or_imputed
+BWA,Botswana,Upper middle income,2014,modeled_or_imputed
+BWA,Botswana,Upper middle income,2015,modeled_or_imputed
+BWA,Botswana,Upper middle income,2016,modeled_or_imputed
+BWA,Botswana,Upper middle income,2017,modeled_or_imputed
+BWA,Botswana,Upper middle income,2018,modeled_or_imputed
+BWA,Botswana,Upper middle income,2019,modeled_or_imputed
+BWA,Botswana,Upper middle income,2020,modeled_or_imputed
+BWA,Botswana,Upper middle income,2021,modeled_or_imputed
+BWA,Botswana,Upper middle income,2022,no_verified_national_record
+CAF,Central African Republic,Low income,2013,modeled_or_imputed
+CAF,Central African Republic,Low income,2014,modeled_or_imputed
+CAF,Central African Republic,Low income,2015,modeled_or_imputed
+CAF,Central African Republic,Low income,2017,modeled_or_imputed
+CAF,Central African Republic,Low income,2018,modeled_or_imputed
+CAF,Central African Republic,Low income,2019,modeled_or_imputed
+CAF,Central African Republic,Low income,2020,modeled_or_imputed
+CAF,Central African Republic,Low income,2021,modeled_or_imputed
+CAF,Central African Republic,Low income,2022,no_verified_national_record
+CHI,Channel Islands,High income,2013,no_verified_national_record
+CHI,Channel Islands,High income,2014,no_verified_national_record
+CHI,Channel Islands,High income,2015,no_verified_national_record
+CHI,Channel Islands,High income,2016,no_verified_national_record
+CHI,Channel Islands,High income,2017,no_verified_national_record
+CHI,Channel Islands,High income,2018,no_verified_national_record
+CHI,Channel Islands,High income,2019,no_verified_national_record
+CHI,Channel Islands,High income,2020,no_verified_national_record
+CHI,Channel Islands,High income,2021,no_verified_national_record
+CHI,Channel Islands,High income,2022,no_verified_national_record
+CHN,China,Upper middle income,2013,modeled_or_imputed
+CHN,China,Upper middle income,2014,modeled_or_imputed
+CHN,China,Upper middle income,2015,modeled_or_imputed
+CHN,China,Upper middle income,2016,modeled_or_imputed
+CHN,China,Upper middle income,2017,modeled_or_imputed
+CHN,China,Upper middle income,2018,modeled_or_imputed
+CHN,China,Upper middle income,2019,modeled_or_imputed
+CHN,China,Upper middle income,2020,modeled_or_imputed
+CHN,China,Upper middle income,2021,modeled_or_imputed
+CHN,China,Upper middle income,2022,no_verified_national_record
+CIV,Cote d'Ivoire,Lower middle income,2013,modeled_or_imputed
+CIV,Cote d'Ivoire,Lower middle income,2014,modeled_or_imputed
+CIV,Cote d'Ivoire,Lower middle income,2015,modeled_or_imputed
+CIV,Cote d'Ivoire,Lower middle income,2016,modeled_or_imputed
+CIV,Cote d'Ivoire,Lower middle income,2017,modeled_or_imputed
+CIV,Cote d'Ivoire,Lower middle income,2018,modeled_or_imputed
+CIV,Cote d'Ivoire,Lower middle income,2019,modeled_or_imputed
+CIV,Cote d'Ivoire,Lower middle income,2020,modeled_or_imputed
+CIV,Cote d'Ivoire,Lower middle income,2021,modeled_or_imputed
+CIV,Cote d'Ivoire,Lower middle income,2022,no_verified_national_record
+CMR,Cameroon,Lower middle income,2013,modeled_or_imputed
+CMR,Cameroon,Lower middle income,2014,modeled_or_imputed
+CMR,Cameroon,Lower middle income,2015,modeled_or_imputed
+CMR,Cameroon,Lower middle income,2016,modeled_or_imputed
+CMR,Cameroon,Lower middle income,2017,modeled_or_imputed
+CMR,Cameroon,Lower middle income,2018,modeled_or_imputed
+CMR,Cameroon,Lower middle income,2019,modeled_or_imputed
+CMR,Cameroon,Lower middle income,2020,modeled_or_imputed
+CMR,Cameroon,Lower middle income,2021,modeled_or_imputed
+CMR,Cameroon,Lower middle income,2022,no_verified_national_record
+COD,"Congo, Dem. Rep.",Low income,2013,modeled_or_imputed
+COD,"Congo, Dem. Rep.",Low income,2014,modeled_or_imputed
+COD,"Congo, Dem. Rep.",Low income,2015,modeled_or_imputed
+COD,"Congo, Dem. Rep.",Low income,2016,modeled_or_imputed
+COD,"Congo, Dem. Rep.",Low income,2017,modeled_or_imputed
+COD,"Congo, Dem. Rep.",Low income,2018,modeled_or_imputed
+COD,"Congo, Dem. Rep.",Low income,2019,modeled_or_imputed
+COD,"Congo, Dem. Rep.",Low income,2020,modeled_or_imputed
+COD,"Congo, Dem. Rep.",Low income,2021,modeled_or_imputed
+COD,"Congo, Dem. Rep.",Low income,2022,no_verified_national_record
+COG,"Congo, Rep.",Lower middle income,2013,modeled_or_imputed
+COG,"Congo, Rep.",Lower middle income,2014,modeled_or_imputed
+COG,"Congo, Rep.",Lower middle income,2015,modeled_or_imputed
+COG,"Congo, Rep.",Lower middle income,2016,modeled_or_imputed
+COG,"Congo, Rep.",Lower middle income,2017,modeled_or_imputed
+COG,"Congo, Rep.",Lower middle income,2018,modeled_or_imputed
+COG,"Congo, Rep.",Lower middle income,2019,modeled_or_imputed
+COG,"Congo, Rep.",Lower middle income,2020,modeled_or_imputed
+COG,"Congo, Rep.",Lower middle income,2021,modeled_or_imputed
+COG,"Congo, Rep.",Lower middle income,2022,no_verified_national_record
+COM,Comoros,Lower middle income,2013,modeled_or_imputed
+COM,Comoros,Lower middle income,2014,modeled_or_imputed
+COM,Comoros,Lower middle income,2015,modeled_or_imputed
+COM,Comoros,Lower middle income,2016,modeled_or_imputed
+COM,Comoros,Lower middle income,2017,modeled_or_imputed
+COM,Comoros,Lower middle income,2018,modeled_or_imputed
+COM,Comoros,Lower middle income,2019,modeled_or_imputed
+COM,Comoros,Lower middle income,2020,modeled_or_imputed
+COM,Comoros,Lower middle income,2021,modeled_or_imputed
+COM,Comoros,Lower middle income,2022,no_verified_national_record
+CPV,Cabo Verde,Upper middle income,2019,modeled_or_imputed
+CPV,Cabo Verde,Upper middle income,2020,modeled_or_imputed
+CPV,Cabo Verde,Upper middle income,2021,modeled_or_imputed
+CPV,Cabo Verde,Upper middle income,2022,no_verified_national_record
+CUB,Cuba,Upper middle income,2016,modeled_or_imputed|unmatched_WHO_denominator|incomplete_explicit_sex_mechanism_cells
+CUB,Cuba,Upper middle income,2017,modeled_or_imputed|unmatched_WHO_denominator|incomplete_explicit_sex_mechanism_cells
+CUB,Cuba,Upper middle income,2018,modeled_or_imputed|unmatched_WHO_denominator|incomplete_explicit_sex_mechanism_cells
+CUB,Cuba,Upper middle income,2019,modeled_or_imputed|unmatched_WHO_denominator|incomplete_explicit_sex_mechanism_cells
+CUB,Cuba,Upper middle income,2020,modeled_or_imputed|unmatched_WHO_denominator|incomplete_explicit_sex_mechanism_cells
+CUB,Cuba,Upper middle income,2021,modeled_or_imputed|unmatched_WHO_denominator|incomplete_explicit_sex_mechanism_cells
+CUB,Cuba,Upper middle income,2022,unmatched_WHO_denominator|incomplete_explicit_sex_mechanism_cells
+CUW,Curacao,High income,2013,modeled_or_imputed
+CUW,Curacao,High income,2014,modeled_or_imputed
+CUW,Curacao,High income,2015,modeled_or_imputed
+CUW,Curacao,High income,2016,modeled_or_imputed
+CUW,Curacao,High income,2017,modeled_or_imputed
+CUW,Curacao,High income,2018,modeled_or_imputed
+CUW,Curacao,High income,2019,modeled_or_imputed
+CUW,Curacao,High income,2020,modeled_or_imputed
+CUW,Curacao,High income,2021,modeled_or_imputed
+CUW,Curacao,High income,2022,no_verified_national_record
+CYM,Cayman Islands,High income,2014,modeled_or_imputed|unmatched_WHO_denominator|incomplete_explicit_sex_mechanism_cells
+CYM,Cayman Islands,High income,2015,modeled_or_imputed
+CYM,Cayman Islands,High income,2016,modeled_or_imputed
+CYM,Cayman Islands,High income,2019,exceeds_reported_total_check_universe
+CYM,Cayman Islands,High income,2022,no_verified_national_record
+CZE,Czechia,High income,2018,modeled_or_imputed
+DEU,Germany,High income,2013,conflicting_observed_counts
+DEU,Germany,High income,2015,conflicting_observed_counts
+DEU,Germany,High income,2022,no_verified_national_record
+DJI,Djibouti,Lower middle income,2013,modeled_or_imputed
+DJI,Djibouti,Lower middle income,2014,modeled_or_imputed
+DJI,Djibouti,Lower middle income,2015,modeled_or_imputed
+DJI,Djibouti,Lower middle income,2016,modeled_or_imputed
+DJI,Djibouti,Lower middle income,2017,modeled_or_imputed
+DJI,Djibouti,Lower middle income,2018,modeled_or_imputed
+DJI,Djibouti,Lower middle income,2019,modeled_or_imputed
+DJI,Djibouti,Lower middle income,2020,modeled_or_imputed
+DJI,Djibouti,Lower middle income,2021,modeled_or_imputed
+DJI,Djibouti,Lower middle income,2022,no_verified_national_record
+DMA,Dominica,Upper middle income,2013,modeled_or_imputed|unmatched_WHO_denominator|incomplete_explicit_sex_mechanism_cells
+DNK,Denmark,High income,2013,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+DNK,Denmark,High income,2014,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+DNK,Denmark,High income,2015,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+DNK,Denmark,High income,2019,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+DNK,Denmark,High income,2020,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+DNK,Denmark,High income,2021,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+DNK,Denmark,High income,2022,unmatched_WHO_denominator|incomplete_explicit_sex_mechanism_cells
+ECU,Ecuador,Upper middle income,2013,modeled_or_imputed|unmatched_WHO_denominator|incomplete_explicit_sex_mechanism_cells
+EGY,"Egypt, Arab Rep.",Lower middle income,2013,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+EGY,"Egypt, Arab Rep.",Lower middle income,2014,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+EGY,"Egypt, Arab Rep.",Lower middle income,2015,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+EGY,"Egypt, Arab Rep.",Lower middle income,2016,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+EGY,"Egypt, Arab Rep.",Lower middle income,2017,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+EGY,"Egypt, Arab Rep.",Lower middle income,2018,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+EGY,"Egypt, Arab Rep.",Lower middle income,2019,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+EGY,"Egypt, Arab Rep.",Lower middle income,2020,modeled_or_imputed
+EGY,"Egypt, Arab Rep.",Lower middle income,2021,modeled_or_imputed
+EGY,"Egypt, Arab Rep.",Lower middle income,2022,no_verified_national_record
+ERI,Eritrea,Low income,2013,modeled_or_imputed
+ERI,Eritrea,Low income,2014,modeled_or_imputed
+ERI,Eritrea,Low income,2015,modeled_or_imputed
+ERI,Eritrea,Low income,2016,modeled_or_imputed
+ERI,Eritrea,Low income,2017,modeled_or_imputed
+ERI,Eritrea,Low income,2018,modeled_or_imputed
+ERI,Eritrea,Low income,2019,modeled_or_imputed
+ERI,Eritrea,Low income,2020,modeled_or_imputed
+ERI,Eritrea,Low income,2021,modeled_or_imputed
+ERI,Eritrea,Low income,2022,no_verified_national_record
+EST,Estonia,High income,2016,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+EST,Estonia,High income,2017,modeled_or_imputed
+EST,Estonia,High income,2018,modeled_or_imputed|unmatched_WHO_denominator|incomplete_explicit_sex_mechanism_cells
+EST,Estonia,High income,2019,modeled_or_imputed|unmatched_WHO_denominator|incomplete_explicit_sex_mechanism_cells
+EST,Estonia,High income,2020,modeled_or_imputed|unmatched_WHO_denominator|incomplete_explicit_sex_mechanism_cells
+EST,Estonia,High income,2021,modeled_or_imputed|unmatched_WHO_denominator|incomplete_explicit_sex_mechanism_cells
+EST,Estonia,High income,2022,unmatched_WHO_denominator|incomplete_explicit_sex_mechanism_cells
+ETH,Ethiopia,Low income,2013,modeled_or_imputed
+ETH,Ethiopia,Low income,2014,modeled_or_imputed
+ETH,Ethiopia,Low income,2015,modeled_or_imputed
+ETH,Ethiopia,Low income,2016,modeled_or_imputed
+ETH,Ethiopia,Low income,2017,modeled_or_imputed
+ETH,Ethiopia,Low income,2018,modeled_or_imputed
+ETH,Ethiopia,Low income,2019,modeled_or_imputed
+ETH,Ethiopia,Low income,2020,modeled_or_imputed
+ETH,Ethiopia,Low income,2021,modeled_or_imputed
+ETH,Ethiopia,Low income,2022,no_verified_national_record
+FJI,Fiji,Upper middle income,2013,modeled_or_imputed
+FJI,Fiji,Upper middle income,2014,modeled_or_imputed
+FJI,Fiji,Upper middle income,2015,modeled_or_imputed
+FJI,Fiji,Upper middle income,2016,modeled_or_imputed
+FJI,Fiji,Upper middle income,2017,modeled_or_imputed
+FJI,Fiji,Upper middle income,2018,modeled_or_imputed
+FJI,Fiji,Upper middle income,2019,modeled_or_imputed
+FJI,Fiji,Upper middle income,2020,modeled_or_imputed
+FJI,Fiji,Upper middle income,2021,modeled_or_imputed
+FJI,Fiji,Upper middle income,2022,no_verified_national_record
+FRA,France,High income,2013,conflicting_observed_counts
+FRA,France,High income,2014,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+FRA,France,High income,2015,modeled_or_imputed|unmatched_WHO_denominator|incomplete_explicit_sex_mechanism_cells
+FRA,France,High income,2018,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+FRA,France,High income,2021,modeled_or_imputed|unmatched_WHO_denominator|incomplete_explicit_sex_mechanism_cells
+FRA,France,High income,2022,incomplete_explicit_sex_mechanism_cells
+FRO,Faroe Islands,High income,2013,no_verified_national_record
+FRO,Faroe Islands,High income,2014,no_verified_national_record
+FRO,Faroe Islands,High income,2015,no_verified_national_record
+FRO,Faroe Islands,High income,2016,no_verified_national_record
+FRO,Faroe Islands,High income,2017,no_verified_national_record
+FRO,Faroe Islands,High income,2018,no_verified_national_record
+FRO,Faroe Islands,High income,2019,no_verified_national_record
+FRO,Faroe Islands,High income,2020,no_verified_national_record
+FRO,Faroe Islands,High income,2021,no_verified_national_record
+FRO,Faroe Islands,High income,2022,no_verified_national_record
+FSM,"Micronesia, Fed. Sts.",Upper middle income,2013,modeled_or_imputed
+FSM,"Micronesia, Fed. Sts.",Upper middle income,2014,modeled_or_imputed
+FSM,"Micronesia, Fed. Sts.",Upper middle income,2015,modeled_or_imputed
+FSM,"Micronesia, Fed. Sts.",Upper middle income,2016,modeled_or_imputed
+FSM,"Micronesia, Fed. Sts.",Upper middle income,2017,modeled_or_imputed
+FSM,"Micronesia, Fed. Sts.",Upper middle income,2018,modeled_or_imputed
+FSM,"Micronesia, Fed. Sts.",Upper middle income,2019,modeled_or_imputed
+FSM,"Micronesia, Fed. Sts.",Upper middle income,2020,modeled_or_imputed
+FSM,"Micronesia, Fed. Sts.",Upper middle income,2021,modeled_or_imputed
+FSM,"Micronesia, Fed. Sts.",Upper middle income,2022,no_verified_national_record
+GAB,Gabon,Upper middle income,2013,modeled_or_imputed
+GAB,Gabon,Upper middle income,2014,modeled_or_imputed
+GAB,Gabon,Upper middle income,2015,modeled_or_imputed
+GAB,Gabon,Upper middle income,2016,modeled_or_imputed
+GAB,Gabon,Upper middle income,2017,modeled_or_imputed
+GAB,Gabon,Upper middle income,2018,modeled_or_imputed
+GAB,Gabon,Upper middle income,2019,modeled_or_imputed
+GAB,Gabon,Upper middle income,2020,modeled_or_imputed
+GAB,Gabon,Upper middle income,2021,modeled_or_imputed
+GAB,Gabon,Upper middle income,2022,no_verified_national_record
+GBR,United Kingdom,High income,2019,incomplete_explicit_sex_mechanism_cells
+GBR,United Kingdom,High income,2020,incomplete_explicit_sex_mechanism_cells
+GEO,Georgia,Upper middle income,2013,incomplete_explicit_sex_mechanism_cells|geographic_note|modeled_or_imputed
+GEO,Georgia,Upper middle income,2015,incomplete_explicit_sex_mechanism_cells|geographic_note|modeled_or_imputed
+GEO,Georgia,Upper middle income,2016,incomplete_explicit_sex_mechanism_cells|geographic_note|modeled_or_imputed
+GEO,Georgia,Upper middle income,2017,geographic_note|modeled_or_imputed
+GEO,Georgia,Upper middle income,2019,incomplete_explicit_sex_mechanism_cells|geographic_note|modeled_or_imputed
+GEO,Georgia,Upper middle income,2020,incomplete_explicit_sex_mechanism_cells|geographic_note|modeled_or_imputed
+GEO,Georgia,Upper middle income,2021,incomplete_explicit_sex_mechanism_cells|geographic_note|modeled_or_imputed
+GEO,Georgia,Upper middle income,2022,no_verified_national_record
+GHA,Ghana,Lower middle income,2013,modeled_or_imputed
+GHA,Ghana,Lower middle income,2014,modeled_or_imputed
+GHA,Ghana,Lower middle income,2015,modeled_or_imputed
+GHA,Ghana,Lower middle income,2016,modeled_or_imputed
+GHA,Ghana,Lower middle income,2017,modeled_or_imputed
+GHA,Ghana,Lower middle income,2018,modeled_or_imputed
+GHA,Ghana,Lower middle income,2019,modeled_or_imputed
+GHA,Ghana,Lower middle income,2020,modeled_or_imputed
+GHA,Ghana,Lower middle income,2021,modeled_or_imputed
+GHA,Ghana,Lower middle income,2022,no_verified_national_record
+GIB,Gibraltar,High income,2013,no_verified_national_record
+GIB,Gibraltar,High income,2014,no_verified_national_record
+GIB,Gibraltar,High income,2015,no_verified_national_record
+GIB,Gibraltar,High income,2016,no_verified_national_record
+GIB,Gibraltar,High income,2017,no_verified_national_record
+GIB,Gibraltar,High income,2018,no_verified_national_record
+GIB,Gibraltar,High income,2019,no_verified_national_record
+GIB,Gibraltar,High income,2020,no_verified_national_record
+GIB,Gibraltar,High income,2021,no_verified_national_record
+GIB,Gibraltar,High income,2022,no_verified_national_record
+GIN,Guinea,Lower middle income,2013,modeled_or_imputed
+GIN,Guinea,Lower middle income,2014,modeled_or_imputed
+GIN,Guinea,Lower middle income,2015,modeled_or_imputed
+GIN,Guinea,Lower middle income,2016,modeled_or_imputed
+GIN,Guinea,Lower middle income,2017,modeled_or_imputed
+GIN,Guinea,Lower middle income,2018,modeled_or_imputed
+GIN,Guinea,Lower middle income,2019,modeled_or_imputed
+GIN,Guinea,Lower middle income,2020,modeled_or_imputed
+GIN,Guinea,Lower middle income,2021,modeled_or_imputed
+GIN,Guinea,Lower middle income,2022,no_verified_national_record
+GMB,"Gambia, The",Low income,2013,modeled_or_imputed
+GMB,"Gambia, The",Low income,2014,modeled_or_imputed
+GMB,"Gambia, The",Low income,2015,modeled_or_imputed
+GMB,"Gambia, The",Low income,2016,modeled_or_imputed
+GMB,"Gambia, The",Low income,2017,modeled_or_imputed
+GMB,"Gambia, The",Low income,2018,modeled_or_imputed
+GMB,"Gambia, The",Low income,2019,modeled_or_imputed
+GMB,"Gambia, The",Low income,2020,modeled_or_imputed
+GMB,"Gambia, The",Low income,2021,modeled_or_imputed
+GMB,"Gambia, The",Low income,2022,no_verified_national_record
+GNB,Guinea-Bissau,Low income,2013,modeled_or_imputed
+GNB,Guinea-Bissau,Low income,2014,modeled_or_imputed
+GNB,Guinea-Bissau,Low income,2015,modeled_or_imputed
+GNB,Guinea-Bissau,Low income,2016,modeled_or_imputed
+GNB,Guinea-Bissau,Low income,2017,modeled_or_imputed
+GNB,Guinea-Bissau,Low income,2018,modeled_or_imputed
+GNB,Guinea-Bissau,Low income,2019,modeled_or_imputed
+GNB,Guinea-Bissau,Low income,2020,modeled_or_imputed
+GNB,Guinea-Bissau,Low income,2021,modeled_or_imputed
+GNB,Guinea-Bissau,Low income,2022,no_verified_national_record
+GNQ,Equatorial Guinea,Upper middle income,2013,modeled_or_imputed
+GNQ,Equatorial Guinea,Upper middle income,2014,modeled_or_imputed
+GNQ,Equatorial Guinea,Upper middle income,2015,modeled_or_imputed
+GNQ,Equatorial Guinea,Upper middle income,2016,modeled_or_imputed
+GNQ,Equatorial Guinea,Upper middle income,2017,modeled_or_imputed
+GNQ,Equatorial Guinea,Upper middle income,2018,modeled_or_imputed
+GNQ,Equatorial Guinea,Upper middle income,2019,modeled_or_imputed
+GNQ,Equatorial Guinea,Upper middle income,2020,modeled_or_imputed
+GNQ,Equatorial Guinea,Upper middle income,2021,modeled_or_imputed
+GNQ,Equatorial Guinea,Upper middle income,2022,no_verified_national_record
+GRC,Greece,High income,2013,modeled_or_imputed
+GRC,Greece,High income,2014,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+GRC,Greece,High income,2015,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+GRL,Greenland,High income,2013,modeled_or_imputed
+GRL,Greenland,High income,2014,modeled_or_imputed
+GRL,Greenland,High income,2015,modeled_or_imputed
+GRL,Greenland,High income,2016,modeled_or_imputed
+GRL,Greenland,High income,2017,modeled_or_imputed
+GRL,Greenland,High income,2018,modeled_or_imputed
+GRL,Greenland,High income,2019,modeled_or_imputed
+GRL,Greenland,High income,2020,modeled_or_imputed
+GRL,Greenland,High income,2021,modeled_or_imputed
+GRL,Greenland,High income,2022,no_verified_national_record
+GUM,Guam,High income,2013,modeled_or_imputed
+GUM,Guam,High income,2014,modeled_or_imputed
+GUM,Guam,High income,2015,modeled_or_imputed
+GUM,Guam,High income,2016,modeled_or_imputed
+GUM,Guam,High income,2020,underlying_victim_series_unverified
+GUM,Guam,High income,2021,underlying_victim_series_unverified
+GUM,Guam,High income,2022,no_verified_national_record
+GUY,Guyana,High income,2014,modeled_or_imputed|unmatched_WHO_denominator|incomplete_explicit_sex_mechanism_cells
+HTI,Haiti,Lower middle income,2013,modeled_or_imputed
+HTI,Haiti,Lower middle income,2014,modeled_or_imputed
+HTI,Haiti,Lower middle income,2015,modeled_or_imputed
+HTI,Haiti,Lower middle income,2016,modeled_or_imputed
+HTI,Haiti,Lower middle income,2017,modeled_or_imputed
+HTI,Haiti,Lower middle income,2018,modeled_or_imputed
+HTI,Haiti,Lower middle income,2019,modeled_or_imputed
+HTI,Haiti,Lower middle income,2020,modeled_or_imputed
+HTI,Haiti,Lower middle income,2021,modeled_or_imputed
+HTI,Haiti,Lower middle income,2022,no_verified_national_record
+IDN,Indonesia,Upper middle income,2013,modeled_or_imputed
+IDN,Indonesia,Upper middle income,2014,modeled_or_imputed
+IDN,Indonesia,Upper middle income,2015,modeled_or_imputed
+IDN,Indonesia,Upper middle income,2016,modeled_or_imputed
+IDN,Indonesia,Upper middle income,2017,modeled_or_imputed
+IDN,Indonesia,Upper middle income,2018,modeled_or_imputed
+IDN,Indonesia,Upper middle income,2019,modeled_or_imputed
+IDN,Indonesia,Upper middle income,2020,modeled_or_imputed
+IDN,Indonesia,Upper middle income,2021,modeled_or_imputed
+IDN,Indonesia,Upper middle income,2022,no_verified_national_record
+IMN,Isle of Man,High income,2013,no_verified_national_record
+IMN,Isle of Man,High income,2014,no_verified_national_record
+IMN,Isle of Man,High income,2015,no_verified_national_record
+IMN,Isle of Man,High income,2016,no_verified_national_record
+IMN,Isle of Man,High income,2017,no_verified_national_record
+IMN,Isle of Man,High income,2018,no_verified_national_record
+IMN,Isle of Man,High income,2019,no_verified_national_record
+IMN,Isle of Man,High income,2020,no_verified_national_record
+IMN,Isle of Man,High income,2021,no_verified_national_record
+IMN,Isle of Man,High income,2022,no_verified_national_record
+IND,India,Lower middle income,2017,modeled_or_imputed
+IND,India,Lower middle income,2018,modeled_or_imputed
+IND,India,Lower middle income,2019,modeled_or_imputed
+IND,India,Lower middle income,2020,modeled_or_imputed
+IND,India,Lower middle income,2021,modeled_or_imputed
+IND,India,Lower middle income,2022,no_verified_national_record
+IRL,Ireland,High income,2015,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+IRL,Ireland,High income,2016,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+IRL,Ireland,High income,2017,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+IRL,Ireland,High income,2018,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+IRL,Ireland,High income,2019,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+IRL,Ireland,High income,2020,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+IRL,Ireland,High income,2021,modeled_or_imputed
+IRL,Ireland,High income,2022,incomplete_explicit_sex_mechanism_cells
+IRN,"Iran, Islamic Rep.",Upper middle income,2016,modeled_or_imputed
+IRN,"Iran, Islamic Rep.",Upper middle income,2017,modeled_or_imputed
+IRN,"Iran, Islamic Rep.",Upper middle income,2018,modeled_or_imputed
+IRN,"Iran, Islamic Rep.",Upper middle income,2019,modeled_or_imputed
+IRN,"Iran, Islamic Rep.",Upper middle income,2020,modeled_or_imputed
+IRN,"Iran, Islamic Rep.",Upper middle income,2021,modeled_or_imputed
+IRN,"Iran, Islamic Rep.",Upper middle income,2022,no_verified_national_record
+IRQ,Iraq,Upper middle income,2014,modeled_or_imputed
+IRQ,Iraq,Upper middle income,2015,modeled_or_imputed|unmatched_WHO_denominator|incomplete_explicit_sex_mechanism_cells
+IRQ,Iraq,Upper middle income,2016,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+IRQ,Iraq,Upper middle income,2017,modeled_or_imputed
+IRQ,Iraq,Upper middle income,2018,modeled_or_imputed
+IRQ,Iraq,Upper middle income,2019,modeled_or_imputed
+IRQ,Iraq,Upper middle income,2020,modeled_or_imputed
+IRQ,Iraq,Upper middle income,2021,modeled_or_imputed
+IRQ,Iraq,Upper middle income,2022,no_verified_national_record
+ISR,Israel,High income,2013,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+ISR,Israel,High income,2015,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+ISR,Israel,High income,2016,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+ISR,Israel,High income,2017,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+ISR,Israel,High income,2018,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+ISR,Israel,High income,2020,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+ISR,Israel,High income,2021,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+ISR,Israel,High income,2022,incomplete_explicit_sex_mechanism_cells
+ITA,Italy,High income,2016,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+ITA,Italy,High income,2019,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+JOR,Jordan,Upper middle income,2013,modeled_or_imputed
+JOR,Jordan,Upper middle income,2014,modeled_or_imputed
+JOR,Jordan,Upper middle income,2015,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+JPN,Japan,High income,2015,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+JPN,Japan,High income,2016,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+JPN,Japan,High income,2020,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+JPN,Japan,High income,2021,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+JPN,Japan,High income,2022,incomplete_explicit_sex_mechanism_cells
+KAZ,Kazakhstan,Upper middle income,2016,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+KAZ,Kazakhstan,Upper middle income,2019,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+KAZ,Kazakhstan,Upper middle income,2021,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+KEN,Kenya,Lower middle income,2013,modeled_or_imputed
+KEN,Kenya,Lower middle income,2014,modeled_or_imputed
+KEN,Kenya,Lower middle income,2015,modeled_or_imputed
+KEN,Kenya,Lower middle income,2016,modeled_or_imputed
+KEN,Kenya,Lower middle income,2017,modeled_or_imputed
+KEN,Kenya,Lower middle income,2018,modeled_or_imputed
+KEN,Kenya,Lower middle income,2019,modeled_or_imputed
+KEN,Kenya,Lower middle income,2020,modeled_or_imputed
+KEN,Kenya,Lower middle income,2021,modeled_or_imputed
+KEN,Kenya,Lower middle income,2022,no_verified_national_record
+KGZ,Kyrgyz Republic,Lower middle income,2015,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+KGZ,Kyrgyz Republic,Lower middle income,2016,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+KGZ,Kyrgyz Republic,Lower middle income,2021,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+KGZ,Kyrgyz Republic,Lower middle income,2022,incomplete_explicit_sex_mechanism_cells
+KHM,Cambodia,Lower middle income,2013,modeled_or_imputed
+KHM,Cambodia,Lower middle income,2014,modeled_or_imputed
+KHM,Cambodia,Lower middle income,2015,modeled_or_imputed
+KHM,Cambodia,Lower middle income,2016,modeled_or_imputed
+KHM,Cambodia,Lower middle income,2017,modeled_or_imputed
+KHM,Cambodia,Lower middle income,2018,modeled_or_imputed
+KHM,Cambodia,Lower middle income,2019,modeled_or_imputed
+KHM,Cambodia,Lower middle income,2020,modeled_or_imputed
+KHM,Cambodia,Lower middle income,2021,modeled_or_imputed
+KHM,Cambodia,Lower middle income,2022,no_verified_national_record
+KIR,Kiribati,Lower middle income,2013,modeled_or_imputed
+KIR,Kiribati,Lower middle income,2014,modeled_or_imputed
+KIR,Kiribati,Lower middle income,2015,modeled_or_imputed
+KIR,Kiribati,Lower middle income,2016,modeled_or_imputed
+KIR,Kiribati,Lower middle income,2017,modeled_or_imputed
+KIR,Kiribati,Lower middle income,2018,modeled_or_imputed
+KIR,Kiribati,Lower middle income,2019,modeled_or_imputed
+KIR,Kiribati,Lower middle income,2020,modeled_or_imputed
+KIR,Kiribati,Lower middle income,2021,modeled_or_imputed
+KIR,Kiribati,Lower middle income,2022,no_verified_national_record
+KNA,St. Kitts and Nevis,High income,2013,modeled_or_imputed|unmatched_WHO_denominator|incomplete_explicit_sex_mechanism_cells
+KNA,St. Kitts and Nevis,High income,2014,modeled_or_imputed|unmatched_WHO_denominator|incomplete_explicit_sex_mechanism_cells
+KNA,St. Kitts and Nevis,High income,2015,modeled_or_imputed|unmatched_WHO_denominator|incomplete_explicit_sex_mechanism_cells
+KOR,"Korea, Rep.",High income,2016,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+KOR,"Korea, Rep.",High income,2017,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+KOR,"Korea, Rep.",High income,2018,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+KOR,"Korea, Rep.",High income,2019,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+KOR,"Korea, Rep.",High income,2020,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+KOR,"Korea, Rep.",High income,2022,incomplete_explicit_sex_mechanism_cells
+KWT,Kuwait,High income,2013,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+KWT,Kuwait,High income,2014,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+KWT,Kuwait,High income,2015,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+KWT,Kuwait,High income,2016,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+KWT,Kuwait,High income,2017,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+KWT,Kuwait,High income,2018,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+KWT,Kuwait,High income,2019,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+KWT,Kuwait,High income,2020,modeled_or_imputed
+KWT,Kuwait,High income,2021,modeled_or_imputed
+KWT,Kuwait,High income,2022,incomplete_explicit_sex_mechanism_cells
+LAO,Lao PDR,Lower middle income,2013,modeled_or_imputed
+LAO,Lao PDR,Lower middle income,2014,modeled_or_imputed
+LAO,Lao PDR,Lower middle income,2015,modeled_or_imputed
+LAO,Lao PDR,Lower middle income,2016,modeled_or_imputed
+LAO,Lao PDR,Lower middle income,2017,modeled_or_imputed
+LAO,Lao PDR,Lower middle income,2018,modeled_or_imputed
+LAO,Lao PDR,Lower middle income,2019,modeled_or_imputed
+LAO,Lao PDR,Lower middle income,2020,modeled_or_imputed
+LAO,Lao PDR,Lower middle income,2021,modeled_or_imputed
+LAO,Lao PDR,Lower middle income,2022,no_verified_national_record
+LBN,Lebanon,Lower middle income,2013,modeled_or_imputed
+LBN,Lebanon,Lower middle income,2014,modeled_or_imputed
+LBN,Lebanon,Lower middle income,2015,modeled_or_imputed
+LBN,Lebanon,Lower middle income,2016,modeled_or_imputed
+LBN,Lebanon,Lower middle income,2017,modeled_or_imputed
+LBN,Lebanon,Lower middle income,2018,modeled_or_imputed
+LBN,Lebanon,Lower middle income,2019,modeled_or_imputed|unmatched_WHO_denominator|incomplete_explicit_sex_mechanism_cells|geographic_note
+LBN,Lebanon,Lower middle income,2020,modeled_or_imputed|unmatched_WHO_denominator|incomplete_explicit_sex_mechanism_cells
+LBN,Lebanon,Lower middle income,2021,modeled_or_imputed|unmatched_WHO_denominator|incomplete_explicit_sex_mechanism_cells
+LBN,Lebanon,Lower middle income,2022,no_verified_national_record
+LBR,Liberia,Low income,2013,modeled_or_imputed
+LBR,Liberia,Low income,2014,modeled_or_imputed
+LBR,Liberia,Low income,2015,modeled_or_imputed
+LBR,Liberia,Low income,2016,modeled_or_imputed
+LBR,Liberia,Low income,2017,modeled_or_imputed
+LBR,Liberia,Low income,2018,modeled_or_imputed
+LBR,Liberia,Low income,2019,modeled_or_imputed
+LBR,Liberia,Low income,2020,modeled_or_imputed
+LBR,Liberia,Low income,2021,modeled_or_imputed
+LBR,Liberia,Low income,2022,no_verified_national_record
+LBY,Libya,Upper middle income,2013,modeled_or_imputed
+LBY,Libya,Upper middle income,2014,modeled_or_imputed
+LBY,Libya,Upper middle income,2015,modeled_or_imputed
+LBY,Libya,Upper middle income,2016,modeled_or_imputed
+LBY,Libya,Upper middle income,2017,modeled_or_imputed
+LBY,Libya,Upper middle income,2018,modeled_or_imputed
+LBY,Libya,Upper middle income,2019,modeled_or_imputed
+LBY,Libya,Upper middle income,2020,modeled_or_imputed
+LBY,Libya,Upper middle income,2021,modeled_or_imputed
+LBY,Libya,Upper middle income,2022,no_verified_national_record
+LCA,St. Lucia,Upper middle income,2016,modeled_or_imputed|unmatched_WHO_denominator|incomplete_explicit_sex_mechanism_cells
+LIE,Liechtenstein,High income,2017,modeled_or_imputed
+LIE,Liechtenstein,High income,2018,modeled_or_imputed
+LIE,Liechtenstein,High income,2019,modeled_or_imputed
+LIE,Liechtenstein,High income,2020,modeled_or_imputed
+LIE,Liechtenstein,High income,2021,modeled_or_imputed
+LIE,Liechtenstein,High income,2022,no_verified_national_record
+LKA,Sri Lanka,Upper middle income,2020,modeled_or_imputed
+LKA,Sri Lanka,Upper middle income,2021,modeled_or_imputed
+LKA,Sri Lanka,Upper middle income,2022,no_verified_national_record
+LSO,Lesotho,Lower middle income,2013,modeled_or_imputed
+LSO,Lesotho,Lower middle income,2014,modeled_or_imputed
+LSO,Lesotho,Lower middle income,2015,modeled_or_imputed
+LSO,Lesotho,Lower middle income,2016,modeled_or_imputed
+LSO,Lesotho,Lower middle income,2017,modeled_or_imputed
+LSO,Lesotho,Lower middle income,2018,modeled_or_imputed
+LSO,Lesotho,Lower middle income,2019,modeled_or_imputed
+LSO,Lesotho,Lower middle income,2020,modeled_or_imputed
+LSO,Lesotho,Lower middle income,2021,modeled_or_imputed
+LSO,Lesotho,Lower middle income,2022,no_verified_national_record
+LTU,Lithuania,High income,2021,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+LTU,Lithuania,High income,2022,incomplete_explicit_sex_mechanism_cells
+LUX,Luxembourg,High income,2013,underlying_victim_series_unverified
+LUX,Luxembourg,High income,2015,incomplete_explicit_sex_mechanism_cells|underlying_victim_series_unverified
+LUX,Luxembourg,High income,2016,modeled_or_imputed
+LUX,Luxembourg,High income,2017,modeled_or_imputed
+LUX,Luxembourg,High income,2018,modeled_or_imputed
+LUX,Luxembourg,High income,2019,modeled_or_imputed
+LUX,Luxembourg,High income,2020,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+LUX,Luxembourg,High income,2021,modeled_or_imputed
+LUX,Luxembourg,High income,2022,incomplete_explicit_sex_mechanism_cells
+LVA,Latvia,High income,2016,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+LVA,Latvia,High income,2017,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+LVA,Latvia,High income,2018,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+LVA,Latvia,High income,2019,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+LVA,Latvia,High income,2020,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+LVA,Latvia,High income,2021,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+LVA,Latvia,High income,2022,incomplete_explicit_sex_mechanism_cells
+MAC,"Macao SAR, China",High income,2021,modeled_or_imputed
+MAC,"Macao SAR, China",High income,2022,no_verified_national_record
+MAF,St. Martin (French part),High income,2013,no_verified_national_record
+MAF,St. Martin (French part),High income,2014,no_verified_national_record
+MAF,St. Martin (French part),High income,2015,no_verified_national_record
+MAF,St. Martin (French part),High income,2016,no_verified_national_record
+MAF,St. Martin (French part),High income,2017,no_verified_national_record
+MAF,St. Martin (French part),High income,2018,no_verified_national_record
+MAF,St. Martin (French part),High income,2019,no_verified_national_record
+MAF,St. Martin (French part),High income,2020,no_verified_national_record
+MAF,St. Martin (French part),High income,2021,no_verified_national_record
+MAF,St. Martin (French part),High income,2022,no_verified_national_record
+MAR,Morocco,Lower middle income,2020,modeled_or_imputed|unmatched_WHO_denominator|incomplete_explicit_sex_mechanism_cells
+MCO,Monaco,High income,2014,modeled_or_imputed
+MCO,Monaco,High income,2016,modeled_or_imputed
+MCO,Monaco,High income,2017,modeled_or_imputed
+MCO,Monaco,High income,2018,modeled_or_imputed
+MCO,Monaco,High income,2019,modeled_or_imputed
+MCO,Monaco,High income,2020,modeled_or_imputed
+MCO,Monaco,High income,2021,modeled_or_imputed
+MCO,Monaco,High income,2022,no_verified_national_record
+MDA,Moldova,Upper middle income,2015,modeled_or_imputed
+MDA,Moldova,Upper middle income,2016,modeled_or_imputed
+MDG,Madagascar,Low income,2013,modeled_or_imputed
+MDG,Madagascar,Low income,2014,modeled_or_imputed
+MDG,Madagascar,Low income,2015,modeled_or_imputed
+MDG,Madagascar,Low income,2016,modeled_or_imputed
+MDG,Madagascar,Low income,2017,modeled_or_imputed
+MDG,Madagascar,Low income,2018,modeled_or_imputed
+MDG,Madagascar,Low income,2019,modeled_or_imputed
+MDG,Madagascar,Low income,2020,modeled_or_imputed
+MDG,Madagascar,Low income,2021,modeled_or_imputed
+MDG,Madagascar,Low income,2022,no_verified_national_record
+MDV,Maldives,Upper middle income,2013,modeled_or_imputed
+MDV,Maldives,Upper middle income,2014,modeled_or_imputed
+MDV,Maldives,Upper middle income,2015,modeled_or_imputed
+MDV,Maldives,Upper middle income,2016,modeled_or_imputed
+MDV,Maldives,Upper middle income,2017,modeled_or_imputed
+MDV,Maldives,Upper middle income,2018,modeled_or_imputed
+MDV,Maldives,Upper middle income,2019,modeled_or_imputed
+MDV,Maldives,Upper middle income,2020,modeled_or_imputed
+MDV,Maldives,Upper middle income,2021,modeled_or_imputed
+MDV,Maldives,Upper middle income,2022,no_verified_national_record
+MHL,Marshall Islands,Upper middle income,2013,modeled_or_imputed
+MHL,Marshall Islands,Upper middle income,2014,modeled_or_imputed
+MHL,Marshall Islands,Upper middle income,2015,modeled_or_imputed
+MHL,Marshall Islands,Upper middle income,2016,modeled_or_imputed
+MHL,Marshall Islands,Upper middle income,2017,modeled_or_imputed
+MHL,Marshall Islands,Upper middle income,2018,modeled_or_imputed
+MHL,Marshall Islands,Upper middle income,2019,modeled_or_imputed
+MHL,Marshall Islands,Upper middle income,2020,modeled_or_imputed
+MHL,Marshall Islands,Upper middle income,2021,modeled_or_imputed
+MHL,Marshall Islands,Upper middle income,2022,no_verified_national_record
+MKD,North Macedonia,Upper middle income,2018,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+MKD,North Macedonia,Upper middle income,2022,incomplete_explicit_sex_mechanism_cells
+MLI,Mali,Low income,2013,modeled_or_imputed
+MLI,Mali,Low income,2014,modeled_or_imputed
+MLI,Mali,Low income,2015,modeled_or_imputed
+MLI,Mali,Low income,2016,modeled_or_imputed
+MLI,Mali,Low income,2017,modeled_or_imputed
+MLI,Mali,Low income,2018,modeled_or_imputed
+MLI,Mali,Low income,2019,modeled_or_imputed
+MLI,Mali,Low income,2020,modeled_or_imputed
+MLI,Mali,Low income,2021,modeled_or_imputed
+MLI,Mali,Low income,2022,no_verified_national_record
+MMR,Myanmar,Lower middle income,2013,modeled_or_imputed
+MMR,Myanmar,Lower middle income,2014,modeled_or_imputed
+MMR,Myanmar,Lower middle income,2015,modeled_or_imputed
+MMR,Myanmar,Lower middle income,2016,modeled_or_imputed
+MMR,Myanmar,Lower middle income,2017,modeled_or_imputed
+MMR,Myanmar,Lower middle income,2018,modeled_or_imputed
+MMR,Myanmar,Lower middle income,2019,modeled_or_imputed
+MMR,Myanmar,Lower middle income,2020,modeled_or_imputed
+MMR,Myanmar,Lower middle income,2021,modeled_or_imputed
+MMR,Myanmar,Lower middle income,2022,no_verified_national_record
+MNP,Northern Mariana Islands,High income,2013,no_verified_national_record
+MNP,Northern Mariana Islands,High income,2014,no_verified_national_record
+MNP,Northern Mariana Islands,High income,2015,no_verified_national_record
+MNP,Northern Mariana Islands,High income,2016,no_verified_national_record
+MNP,Northern Mariana Islands,High income,2017,no_verified_national_record
+MNP,Northern Mariana Islands,High income,2018,no_verified_national_record
+MNP,Northern Mariana Islands,High income,2019,no_verified_national_record
+MNP,Northern Mariana Islands,High income,2020,no_verified_national_record
+MNP,Northern Mariana Islands,High income,2021,no_verified_national_record
+MNP,Northern Mariana Islands,High income,2022,no_verified_national_record
+MOZ,Mozambique,Low income,2013,modeled_or_imputed
+MOZ,Mozambique,Low income,2014,modeled_or_imputed
+MOZ,Mozambique,Low income,2015,modeled_or_imputed
+MOZ,Mozambique,Low income,2016,modeled_or_imputed
+MOZ,Mozambique,Low income,2017,modeled_or_imputed
+MOZ,Mozambique,Low income,2018,modeled_or_imputed
+MOZ,Mozambique,Low income,2019,modeled_or_imputed
+MOZ,Mozambique,Low income,2020,modeled_or_imputed
+MOZ,Mozambique,Low income,2021,modeled_or_imputed
+MOZ,Mozambique,Low income,2022,no_verified_national_record
+MRT,Mauritania,Lower middle income,2013,modeled_or_imputed
+MRT,Mauritania,Lower middle income,2014,modeled_or_imputed
+MRT,Mauritania,Lower middle income,2015,modeled_or_imputed
+MRT,Mauritania,Lower middle income,2016,modeled_or_imputed
+MRT,Mauritania,Lower middle income,2017,modeled_or_imputed
+MRT,Mauritania,Lower middle income,2018,modeled_or_imputed
+MRT,Mauritania,Lower middle income,2019,modeled_or_imputed
+MRT,Mauritania,Lower middle income,2020,modeled_or_imputed
+MRT,Mauritania,Lower middle income,2021,modeled_or_imputed
+MRT,Mauritania,Lower middle income,2022,no_verified_national_record
+MUS,Mauritius,Upper middle income,2013,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+MUS,Mauritius,Upper middle income,2014,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+MUS,Mauritius,Upper middle income,2015,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+MUS,Mauritius,Upper middle income,2016,modeled_or_imputed
+MUS,Mauritius,Upper middle income,2017,modeled_or_imputed
+MUS,Mauritius,Upper middle income,2018,incomplete_explicit_sex_mechanism_cells|geographic_note|modeled_or_imputed
+MUS,Mauritius,Upper middle income,2019,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+MUS,Mauritius,Upper middle income,2020,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+MWI,Malawi,Low income,2013,modeled_or_imputed
+MWI,Malawi,Low income,2014,modeled_or_imputed
+MWI,Malawi,Low income,2015,modeled_or_imputed
+MWI,Malawi,Low income,2016,modeled_or_imputed
+MWI,Malawi,Low income,2017,modeled_or_imputed
+MWI,Malawi,Low income,2018,modeled_or_imputed
+MWI,Malawi,Low income,2019,modeled_or_imputed
+MWI,Malawi,Low income,2020,modeled_or_imputed
+MWI,Malawi,Low income,2021,modeled_or_imputed
+MWI,Malawi,Low income,2022,no_verified_national_record
+MYS,Malaysia,Upper middle income,2013,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+MYS,Malaysia,Upper middle income,2014,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+MYS,Malaysia,Upper middle income,2015,modeled_or_imputed|unmatched_WHO_denominator|incomplete_explicit_sex_mechanism_cells
+MYS,Malaysia,Upper middle income,2016,modeled_or_imputed|unmatched_WHO_denominator|incomplete_explicit_sex_mechanism_cells
+MYS,Malaysia,Upper middle income,2017,modeled_or_imputed|unmatched_WHO_denominator|incomplete_explicit_sex_mechanism_cells
+MYS,Malaysia,Upper middle income,2018,modeled_or_imputed|unmatched_WHO_denominator|incomplete_explicit_sex_mechanism_cells
+MYS,Malaysia,Upper middle income,2019,modeled_or_imputed
+MYS,Malaysia,Upper middle income,2020,modeled_or_imputed
+MYS,Malaysia,Upper middle income,2021,modeled_or_imputed
+MYS,Malaysia,Upper middle income,2022,no_verified_national_record
+NAM,Namibia,Lower middle income,2013,modeled_or_imputed
+NAM,Namibia,Lower middle income,2014,modeled_or_imputed
+NAM,Namibia,Lower middle income,2015,modeled_or_imputed
+NAM,Namibia,Lower middle income,2016,modeled_or_imputed
+NAM,Namibia,Lower middle income,2017,modeled_or_imputed
+NAM,Namibia,Lower middle income,2018,modeled_or_imputed
+NAM,Namibia,Lower middle income,2019,modeled_or_imputed
+NAM,Namibia,Lower middle income,2020,modeled_or_imputed
+NAM,Namibia,Lower middle income,2021,modeled_or_imputed
+NAM,Namibia,Lower middle income,2022,no_verified_national_record
+NCL,New Caledonia,High income,2013,modeled_or_imputed
+NCL,New Caledonia,High income,2014,modeled_or_imputed
+NCL,New Caledonia,High income,2015,modeled_or_imputed
+NCL,New Caledonia,High income,2016,modeled_or_imputed
+NCL,New Caledonia,High income,2017,modeled_or_imputed
+NCL,New Caledonia,High income,2018,modeled_or_imputed
+NCL,New Caledonia,High income,2019,modeled_or_imputed
+NCL,New Caledonia,High income,2020,modeled_or_imputed
+NCL,New Caledonia,High income,2021,modeled_or_imputed
+NCL,New Caledonia,High income,2022,no_verified_national_record
+NER,Niger,Low income,2013,modeled_or_imputed
+NER,Niger,Low income,2014,modeled_or_imputed
+NER,Niger,Low income,2015,modeled_or_imputed
+NER,Niger,Low income,2016,modeled_or_imputed
+NER,Niger,Low income,2017,modeled_or_imputed
+NER,Niger,Low income,2018,modeled_or_imputed
+NER,Niger,Low income,2019,modeled_or_imputed
+NER,Niger,Low income,2020,modeled_or_imputed
+NER,Niger,Low income,2021,modeled_or_imputed
+NER,Niger,Low income,2022,no_verified_national_record
+NGA,Nigeria,Lower middle income,2013,modeled_or_imputed
+NGA,Nigeria,Lower middle income,2014,modeled_or_imputed
+NGA,Nigeria,Lower middle income,2015,modeled_or_imputed
+NGA,Nigeria,Lower middle income,2016,modeled_or_imputed
+NGA,Nigeria,Lower middle income,2017,modeled_or_imputed
+NGA,Nigeria,Lower middle income,2018,modeled_or_imputed
+NGA,Nigeria,Lower middle income,2019,modeled_or_imputed
+NGA,Nigeria,Lower middle income,2020,modeled_or_imputed
+NGA,Nigeria,Lower middle income,2021,modeled_or_imputed
+NGA,Nigeria,Lower middle income,2022,no_verified_national_record
+NIC,Nicaragua,Lower middle income,2013,modeled_or_imputed|unmatched_WHO_denominator|incomplete_explicit_sex_mechanism_cells
+NIC,Nicaragua,Lower middle income,2022,unmatched_WHO_denominator|incomplete_explicit_sex_mechanism_cells
+NOR,Norway,High income,2015,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+NOR,Norway,High income,2016,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+NOR,Norway,High income,2017,modeled_or_imputed
+NOR,Norway,High income,2018,modeled_or_imputed
+NOR,Norway,High income,2019,modeled_or_imputed
+NOR,Norway,High income,2020,modeled_or_imputed
+NOR,Norway,High income,2021,modeled_or_imputed
+NOR,Norway,High income,2022,no_verified_national_record
+NPL,Nepal,Lower middle income,2013,modeled_or_imputed
+NPL,Nepal,Lower middle income,2014,modeled_or_imputed
+NPL,Nepal,Lower middle income,2015,modeled_or_imputed
+NPL,Nepal,Lower middle income,2016,modeled_or_imputed
+NPL,Nepal,Lower middle income,2017,modeled_or_imputed
+NPL,Nepal,Lower middle income,2018,modeled_or_imputed
+NPL,Nepal,Lower middle income,2019,modeled_or_imputed
+NPL,Nepal,Lower middle income,2020,modeled_or_imputed
+NPL,Nepal,Lower middle income,2021,modeled_or_imputed
+NPL,Nepal,Lower middle income,2022,no_verified_national_record
+NRU,Naoero,High income,2013,modeled_or_imputed
+NRU,Naoero,High income,2014,modeled_or_imputed
+NRU,Naoero,High income,2015,modeled_or_imputed
+NRU,Naoero,High income,2016,modeled_or_imputed
+NRU,Naoero,High income,2017,modeled_or_imputed
+NRU,Naoero,High income,2018,modeled_or_imputed
+NRU,Naoero,High income,2019,modeled_or_imputed
+NRU,Naoero,High income,2020,modeled_or_imputed
+NRU,Naoero,High income,2021,modeled_or_imputed
+NRU,Naoero,High income,2022,no_verified_national_record
+OMN,Oman,High income,2013,modeled_or_imputed
+OMN,Oman,High income,2014,modeled_or_imputed
+OMN,Oman,High income,2020,modeled_or_imputed
+OMN,Oman,High income,2021,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+PAK,Pakistan,Lower middle income,2013,modeled_or_imputed
+PAK,Pakistan,Lower middle income,2014,modeled_or_imputed
+PAK,Pakistan,Lower middle income,2015,modeled_or_imputed
+PAK,Pakistan,Lower middle income,2016,modeled_or_imputed
+PAK,Pakistan,Lower middle income,2017,modeled_or_imputed
+PAK,Pakistan,Lower middle income,2018,modeled_or_imputed
+PAK,Pakistan,Lower middle income,2019,modeled_or_imputed
+PAK,Pakistan,Lower middle income,2020,modeled_or_imputed
+PAK,Pakistan,Lower middle income,2021,modeled_or_imputed
+PAK,Pakistan,Lower middle income,2022,no_verified_national_record
+PAN,Panama,High income,2013,modeled_or_imputed|unmatched_WHO_denominator|incomplete_explicit_sex_mechanism_cells
+PER,Peru,Upper middle income,2022,unmatched_WHO_denominator
+PHL,Philippines,Upper middle income,2013,modeled_or_imputed
+PHL,Philippines,Upper middle income,2015,modeled_or_imputed
+PHL,Philippines,Upper middle income,2020,modeled_or_imputed
+PHL,Philippines,Upper middle income,2021,modeled_or_imputed
+PHL,Philippines,Upper middle income,2022,no_verified_national_record
+PLW,Palau,High income,2013,modeled_or_imputed
+PLW,Palau,High income,2014,modeled_or_imputed
+PLW,Palau,High income,2015,modeled_or_imputed
+PLW,Palau,High income,2016,modeled_or_imputed
+PLW,Palau,High income,2017,modeled_or_imputed
+PLW,Palau,High income,2018,modeled_or_imputed
+PLW,Palau,High income,2019,modeled_or_imputed
+PLW,Palau,High income,2020,modeled_or_imputed
+PLW,Palau,High income,2021,modeled_or_imputed
+PLW,Palau,High income,2022,no_verified_national_record
+PNG,Papua New Guinea,Lower middle income,2013,modeled_or_imputed
+PNG,Papua New Guinea,Lower middle income,2014,modeled_or_imputed
+PNG,Papua New Guinea,Lower middle income,2015,modeled_or_imputed
+PNG,Papua New Guinea,Lower middle income,2016,modeled_or_imputed
+PNG,Papua New Guinea,Lower middle income,2017,modeled_or_imputed
+PNG,Papua New Guinea,Lower middle income,2018,modeled_or_imputed
+PNG,Papua New Guinea,Lower middle income,2019,modeled_or_imputed
+PNG,Papua New Guinea,Lower middle income,2020,modeled_or_imputed
+PNG,Papua New Guinea,Lower middle income,2021,modeled_or_imputed
+PNG,Papua New Guinea,Lower middle income,2022,no_verified_national_record
+POL,Poland,High income,2013,conflicting_observed_counts
+POL,Poland,High income,2017,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+POL,Poland,High income,2018,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+POL,Poland,High income,2019,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+POL,Poland,High income,2020,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+POL,Poland,High income,2021,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+POL,Poland,High income,2022,incomplete_explicit_sex_mechanism_cells
+PRI,Puerto Rico (US),High income,2019,modeled_or_imputed
+PRI,Puerto Rico (US),High income,2020,modeled_or_imputed
+PRI,Puerto Rico (US),High income,2021,modeled_or_imputed
+PRI,Puerto Rico (US),High income,2022,no_verified_national_record
+PRK,"Korea, Dem. People's Rep.",Low income,2013,modeled_or_imputed
+PRK,"Korea, Dem. People's Rep.",Low income,2014,modeled_or_imputed
+PRK,"Korea, Dem. People's Rep.",Low income,2015,modeled_or_imputed
+PRK,"Korea, Dem. People's Rep.",Low income,2016,modeled_or_imputed
+PRK,"Korea, Dem. People's Rep.",Low income,2017,modeled_or_imputed
+PRK,"Korea, Dem. People's Rep.",Low income,2018,modeled_or_imputed
+PRK,"Korea, Dem. People's Rep.",Low income,2019,modeled_or_imputed
+PRK,"Korea, Dem. People's Rep.",Low income,2020,modeled_or_imputed
+PRK,"Korea, Dem. People's Rep.",Low income,2021,modeled_or_imputed
+PRK,"Korea, Dem. People's Rep.",Low income,2022,no_verified_national_record
+PRT,Portugal,High income,2013,underlying_victim_series_unverified|unmatched_WHO_denominator|incomplete_explicit_sex_mechanism_cells
+PRT,Portugal,High income,2014,conflicting_observed_counts
+PRT,Portugal,High income,2018,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+PRT,Portugal,High income,2019,modeled_or_imputed|unmatched_WHO_denominator|incomplete_explicit_sex_mechanism_cells
+PRT,Portugal,High income,2020,modeled_or_imputed
+PRT,Portugal,High income,2021,modeled_or_imputed
+PRT,Portugal,High income,2022,unmatched_WHO_denominator|incomplete_explicit_sex_mechanism_cells
+PSE,West Bank and Gaza,Lower middle income,2013,modeled_or_imputed
+PSE,West Bank and Gaza,Lower middle income,2014,modeled_or_imputed
+PSE,West Bank and Gaza,Lower middle income,2015,modeled_or_imputed
+PSE,West Bank and Gaza,Lower middle income,2016,modeled_or_imputed
+PSE,West Bank and Gaza,Lower middle income,2017,modeled_or_imputed
+PSE,West Bank and Gaza,Lower middle income,2018,modeled_or_imputed
+PSE,West Bank and Gaza,Lower middle income,2019,modeled_or_imputed
+PSE,West Bank and Gaza,Lower middle income,2020,modeled_or_imputed
+PSE,West Bank and Gaza,Lower middle income,2022,no_verified_national_record
+PYF,French Polynesia,High income,2013,modeled_or_imputed
+PYF,French Polynesia,High income,2014,modeled_or_imputed
+PYF,French Polynesia,High income,2015,modeled_or_imputed
+PYF,French Polynesia,High income,2016,modeled_or_imputed
+PYF,French Polynesia,High income,2017,modeled_or_imputed
+PYF,French Polynesia,High income,2018,modeled_or_imputed
+PYF,French Polynesia,High income,2019,modeled_or_imputed
+PYF,French Polynesia,High income,2020,modeled_or_imputed
+PYF,French Polynesia,High income,2021,modeled_or_imputed
+PYF,French Polynesia,High income,2022,no_verified_national_record
+QAT,Qatar,High income,2015,modeled_or_imputed
+QAT,Qatar,High income,2016,modeled_or_imputed
+QAT,Qatar,High income,2017,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+QAT,Qatar,High income,2018,modeled_or_imputed
+QAT,Qatar,High income,2019,modeled_or_imputed
+QAT,Qatar,High income,2020,modeled_or_imputed
+QAT,Qatar,High income,2021,modeled_or_imputed
+QAT,Qatar,High income,2022,no_verified_national_record
+ROU,Romania,High income,2016,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+ROU,Romania,High income,2017,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+ROU,Romania,High income,2018,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+ROU,Romania,High income,2019,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+ROU,Romania,High income,2020,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+ROU,Romania,High income,2021,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+ROU,Romania,High income,2022,incomplete_explicit_sex_mechanism_cells
+RUS,Russian Federation,High income,2013,modeled_or_imputed
+RUS,Russian Federation,High income,2014,modeled_or_imputed
+RUS,Russian Federation,High income,2015,modeled_or_imputed
+RUS,Russian Federation,High income,2016,modeled_or_imputed
+RUS,Russian Federation,High income,2017,modeled_or_imputed
+RUS,Russian Federation,High income,2018,modeled_or_imputed
+RUS,Russian Federation,High income,2019,modeled_or_imputed
+RUS,Russian Federation,High income,2020,modeled_or_imputed
+RUS,Russian Federation,High income,2021,modeled_or_imputed
+RUS,Russian Federation,High income,2022,no_verified_national_record
+RWA,Rwanda,Low income,2013,modeled_or_imputed
+RWA,Rwanda,Low income,2014,modeled_or_imputed
+RWA,Rwanda,Low income,2015,modeled_or_imputed
+RWA,Rwanda,Low income,2016,modeled_or_imputed
+RWA,Rwanda,Low income,2017,modeled_or_imputed
+RWA,Rwanda,Low income,2018,modeled_or_imputed
+RWA,Rwanda,Low income,2019,modeled_or_imputed
+RWA,Rwanda,Low income,2020,modeled_or_imputed
+RWA,Rwanda,Low income,2021,modeled_or_imputed
+RWA,Rwanda,Low income,2022,no_verified_national_record
+SAU,Saudi Arabia,High income,2013,modeled_or_imputed
+SAU,Saudi Arabia,High income,2014,modeled_or_imputed
+SAU,Saudi Arabia,High income,2015,modeled_or_imputed
+SAU,Saudi Arabia,High income,2016,modeled_or_imputed
+SAU,Saudi Arabia,High income,2017,modeled_or_imputed
+SAU,Saudi Arabia,High income,2018,modeled_or_imputed
+SAU,Saudi Arabia,High income,2019,modeled_or_imputed
+SAU,Saudi Arabia,High income,2020,modeled_or_imputed
+SAU,Saudi Arabia,High income,2021,incomplete_explicit_sex_mechanism_cells|mixed_parent_child_codes|modeled_or_imputed
+SAU,Saudi Arabia,High income,2022,incomplete_explicit_sex_mechanism_cells
+SDN,Sudan,Low income,2013,modeled_or_imputed
+SDN,Sudan,Low income,2014,modeled_or_imputed
+SDN,Sudan,Low income,2015,modeled_or_imputed
+SDN,Sudan,Low income,2016,modeled_or_imputed
+SDN,Sudan,Low income,2017,modeled_or_imputed
+SDN,Sudan,Low income,2018,modeled_or_imputed
+SDN,Sudan,Low income,2019,modeled_or_imputed
+SDN,Sudan,Low income,2020,modeled_or_imputed
+SDN,Sudan,Low income,2021,modeled_or_imputed
+SDN,Sudan,Low income,2022,no_verified_national_record
+SEN,Senegal,Lower middle income,2013,modeled_or_imputed
+SEN,Senegal,Lower middle income,2014,modeled_or_imputed
+SEN,Senegal,Lower middle income,2015,modeled_or_imputed
+SEN,Senegal,Lower middle income,2016,modeled_or_imputed
+SEN,Senegal,Lower middle income,2017,modeled_or_imputed
+SEN,Senegal,Lower middle income,2018,modeled_or_imputed
+SEN,Senegal,Lower middle income,2019,underlying_victim_series_unverified
+SEN,Senegal,Lower middle income,2020,modeled_or_imputed
+SEN,Senegal,Lower middle income,2021,modeled_or_imputed
+SEN,Senegal,Lower middle income,2022,no_verified_national_record
+SGP,Singapore,High income,2013,modeled_or_imputed
+SGP,Singapore,High income,2014,modeled_or_imputed
+SGP,Singapore,High income,2016,modeled_or_imputed
+SGP,Singapore,High income,2017,modeled_or_imputed
+SGP,Singapore,High income,2018,modeled_or_imputed
+SGP,Singapore,High income,2019,modeled_or_imputed
+SGP,Singapore,High income,2020,modeled_or_imputed
+SGP,Singapore,High income,2021,modeled_or_imputed
+SGP,Singapore,High income,2022,no_verified_national_record
+SLB,Solomon Islands,Lower middle income,2013,modeled_or_imputed
+SLB,Solomon Islands,Lower middle income,2014,modeled_or_imputed
+SLB,Solomon Islands,Lower middle income,2015,modeled_or_imputed
+SLB,Solomon Islands,Lower middle income,2016,modeled_or_imputed
+SLB,Solomon Islands,Lower middle income,2017,modeled_or_imputed
+SLB,Solomon Islands,Lower middle income,2018,modeled_or_imputed
+SLB,Solomon Islands,Lower middle income,2019,modeled_or_imputed
+SLB,Solomon Islands,Lower middle income,2020,modeled_or_imputed
+SLB,Solomon Islands,Lower middle income,2021,modeled_or_imputed
+SLB,Solomon Islands,Lower middle income,2022,no_verified_national_record
+SLE,Sierra Leone,Low income,2013,modeled_or_imputed
+SLE,Sierra Leone,Low income,2014,modeled_or_imputed
+SLE,Sierra Leone,Low income,2015,modeled_or_imputed
+SLE,Sierra Leone,Low income,2016,modeled_or_imputed
+SLE,Sierra Leone,Low income,2017,modeled_or_imputed
+SLE,Sierra Leone,Low income,2018,modeled_or_imputed
+SLE,Sierra Leone,Low income,2019,modeled_or_imputed
+SLE,Sierra Leone,Low income,2020,modeled_or_imputed
+SLE,Sierra Leone,Low income,2021,modeled_or_imputed
+SLE,Sierra Leone,Low income,2022,no_verified_national_record
+SMR,San Marino,High income,2013,modeled_or_imputed
+SMR,San Marino,High income,2014,modeled_or_imputed
+SMR,San Marino,High income,2015,modeled_or_imputed
+SMR,San Marino,High income,2016,modeled_or_imputed
+SMR,San Marino,High income,2017,modeled_or_imputed
+SMR,San Marino,High income,2018,modeled_or_imputed
+SMR,San Marino,High income,2019,modeled_or_imputed
+SMR,San Marino,High income,2020,modeled_or_imputed
+SMR,San Marino,High income,2021,modeled_or_imputed
+SMR,San Marino,High income,2022,no_verified_national_record
+SOM,"Somalia, Fed. Rep.",Low income,2013,modeled_or_imputed
+SOM,"Somalia, Fed. Rep.",Low income,2014,modeled_or_imputed
+SOM,"Somalia, Fed. Rep.",Low income,2015,modeled_or_imputed
+SOM,"Somalia, Fed. Rep.",Low income,2016,modeled_or_imputed
+SOM,"Somalia, Fed. Rep.",Low income,2017,modeled_or_imputed
+SOM,"Somalia, Fed. Rep.",Low income,2018,modeled_or_imputed
+SOM,"Somalia, Fed. Rep.",Low income,2019,modeled_or_imputed
+SOM,"Somalia, Fed. Rep.",Low income,2020,modeled_or_imputed
+SOM,"Somalia, Fed. Rep.",Low income,2021,modeled_or_imputed
+SOM,"Somalia, Fed. Rep.",Low income,2022,no_verified_national_record
+SSD,South Sudan,Low income,2013,modeled_or_imputed
+SSD,South Sudan,Low income,2014,modeled_or_imputed
+SSD,South Sudan,Low income,2015,modeled_or_imputed
+SSD,South Sudan,Low income,2016,modeled_or_imputed
+SSD,South Sudan,Low income,2017,modeled_or_imputed
+SSD,South Sudan,Low income,2018,modeled_or_imputed
+SSD,South Sudan,Low income,2019,modeled_or_imputed
+SSD,South Sudan,Low income,2020,modeled_or_imputed
+SSD,South Sudan,Low income,2021,modeled_or_imputed
+SSD,South Sudan,Low income,2022,no_verified_national_record
+STP,Sao Tome and Principe,Lower middle income,2013,modeled_or_imputed
+STP,Sao Tome and Principe,Lower middle income,2014,modeled_or_imputed
+STP,Sao Tome and Principe,Lower middle income,2015,modeled_or_imputed
+STP,Sao Tome and Principe,Lower middle income,2016,modeled_or_imputed
+STP,Sao Tome and Principe,Lower middle income,2017,modeled_or_imputed
+STP,Sao Tome and Principe,Lower middle income,2018,modeled_or_imputed
+STP,Sao Tome and Principe,Lower middle income,2019,modeled_or_imputed
+STP,Sao Tome and Principe,Lower middle income,2020,modeled_or_imputed
+STP,Sao Tome and Principe,Lower middle income,2021,modeled_or_imputed
+STP,Sao Tome and Principe,Lower middle income,2022,no_verified_national_record
+SUR,Suriname,Upper middle income,2013,modeled_or_imputed|unmatched_WHO_denominator|incomplete_explicit_sex_mechanism_cells
+SUR,Suriname,Upper middle income,2014,modeled_or_imputed|unmatched_WHO_denominator|incomplete_explicit_sex_mechanism_cells
+SUR,Suriname,Upper middle income,2015,modeled_or_imputed
+SWZ,Eswatini,Lower middle income,2013,modeled_or_imputed
+SWZ,Eswatini,Lower middle income,2014,modeled_or_imputed
+SWZ,Eswatini,Lower middle income,2015,modeled_or_imputed
+SWZ,Eswatini,Lower middle income,2016,modeled_or_imputed
+SWZ,Eswatini,Lower middle income,2018,modeled_or_imputed
+SWZ,Eswatini,Lower middle income,2019,modeled_or_imputed
+SWZ,Eswatini,Lower middle income,2020,modeled_or_imputed
+SWZ,Eswatini,Lower middle income,2022,no_verified_national_record
+SXM,Sint Maarten (Dutch part),High income,2013,no_verified_national_record
+SXM,Sint Maarten (Dutch part),High income,2014,no_verified_national_record
+SXM,Sint Maarten (Dutch part),High income,2015,no_verified_national_record
+SXM,Sint Maarten (Dutch part),High income,2016,no_verified_national_record
+SXM,Sint Maarten (Dutch part),High income,2017,no_verified_national_record
+SXM,Sint Maarten (Dutch part),High income,2018,no_verified_national_record
+SXM,Sint Maarten (Dutch part),High income,2019,no_verified_national_record
+SXM,Sint Maarten (Dutch part),High income,2020,no_verified_national_record
+SXM,Sint Maarten (Dutch part),High income,2021,no_verified_national_record
+SXM,Sint Maarten (Dutch part),High income,2022,no_verified_national_record
+SYC,Seychelles,High income,2013,modeled_or_imputed
+SYC,Seychelles,High income,2014,modeled_or_imputed
+SYC,Seychelles,High income,2015,modeled_or_imputed
+SYC,Seychelles,High income,2016,modeled_or_imputed
+SYC,Seychelles,High income,2017,modeled_or_imputed
+SYC,Seychelles,High income,2018,modeled_or_imputed
+SYC,Seychelles,High income,2019,modeled_or_imputed
+SYC,Seychelles,High income,2020,modeled_or_imputed
+SYC,Seychelles,High income,2021,modeled_or_imputed
+SYC,Seychelles,High income,2022,no_verified_national_record
+SYR,Syrian Arab Republic,Low income,2013,modeled_or_imputed
+SYR,Syrian Arab Republic,Low income,2014,modeled_or_imputed
+SYR,Syrian Arab Republic,Low income,2015,modeled_or_imputed
+SYR,Syrian Arab Republic,Low income,2016,modeled_or_imputed
+SYR,Syrian Arab Republic,Low income,2017,modeled_or_imputed
+SYR,Syrian Arab Republic,Low income,2018,modeled_or_imputed
+SYR,Syrian Arab Republic,Low income,2019,modeled_or_imputed
+SYR,Syrian Arab Republic,Low income,2020,modeled_or_imputed
+SYR,Syrian Arab Republic,Low income,2021,modeled_or_imputed
+SYR,Syrian Arab Republic,Low income,2022,no_verified_national_record
+TCA,Turks and Caicos Islands,High income,2015,modeled_or_imputed|unmatched_WHO_denominator|incomplete_explicit_sex_mechanism_cells
+TCA,Turks and Caicos Islands,High income,2016,modeled_or_imputed|unmatched_WHO_denominator|incomplete_explicit_sex_mechanism_cells
+TCA,Turks and Caicos Islands,High income,2017,modeled_or_imputed
+TCA,Turks and Caicos Islands,High income,2018,modeled_or_imputed|unmatched_WHO_denominator|incomplete_explicit_sex_mechanism_cells
+TCA,Turks and Caicos Islands,High income,2019,modeled_or_imputed|unmatched_WHO_denominator|incomplete_explicit_sex_mechanism_cells
+TCA,Turks and Caicos Islands,High income,2020,modeled_or_imputed|unmatched_WHO_denominator|incomplete_explicit_sex_mechanism_cells
+TCA,Turks and Caicos Islands,High income,2021,modeled_or_imputed|unmatched_WHO_denominator|incomplete_explicit_sex_mechanism_cells
+TCA,Turks and Caicos Islands,High income,2022,no_verified_national_record
+TCD,Chad,Low income,2013,modeled_or_imputed
+TCD,Chad,Low income,2014,modeled_or_imputed
+TCD,Chad,Low income,2015,modeled_or_imputed
+TCD,Chad,Low income,2016,modeled_or_imputed
+TCD,Chad,Low income,2017,modeled_or_imputed
+TCD,Chad,Low income,2018,modeled_or_imputed
+TCD,Chad,Low income,2019,modeled_or_imputed
+TCD,Chad,Low income,2020,modeled_or_imputed
+TCD,Chad,Low income,2021,modeled_or_imputed
+TCD,Chad,Low income,2022,no_verified_national_record
+TGO,Togo,Lower middle income,2013,modeled_or_imputed
+TGO,Togo,Lower middle income,2014,modeled_or_imputed
+TGO,Togo,Lower middle income,2015,modeled_or_imputed
+TGO,Togo,Lower middle income,2016,modeled_or_imputed
+TGO,Togo,Lower middle income,2017,modeled_or_imputed
+TGO,Togo,Lower middle income,2018,modeled_or_imputed
+TGO,Togo,Lower middle income,2019,modeled_or_imputed
+TGO,Togo,Lower middle income,2020,modeled_or_imputed
+TGO,Togo,Lower middle income,2021,modeled_or_imputed
+TGO,Togo,Lower middle income,2022,no_verified_national_record
+THA,Thailand,Upper middle income,2019,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+THA,Thailand,Upper middle income,2020,modeled_or_imputed
+THA,Thailand,Upper middle income,2021,mixed_parent_child_codes|modeled_or_imputed
+THA,Thailand,Upper middle income,2022,unmatched_WHO_denominator
+TJK,Tajikistan,Lower middle income,2013,modeled_or_imputed
+TJK,Tajikistan,Lower middle income,2014,modeled_or_imputed
+TJK,Tajikistan,Lower middle income,2015,modeled_or_imputed
+TJK,Tajikistan,Lower middle income,2016,modeled_or_imputed
+TJK,Tajikistan,Lower middle income,2017,modeled_or_imputed
+TJK,Tajikistan,Lower middle income,2018,modeled_or_imputed
+TJK,Tajikistan,Lower middle income,2019,modeled_or_imputed
+TJK,Tajikistan,Lower middle income,2021,modeled_or_imputed
+TJK,Tajikistan,Lower middle income,2022,no_verified_national_record
+TKM,Turkmenistan,Upper middle income,2013,modeled_or_imputed
+TKM,Turkmenistan,Upper middle income,2014,modeled_or_imputed
+TKM,Turkmenistan,Upper middle income,2015,modeled_or_imputed
+TKM,Turkmenistan,Upper middle income,2016,modeled_or_imputed
+TKM,Turkmenistan,Upper middle income,2017,modeled_or_imputed
+TKM,Turkmenistan,Upper middle income,2018,modeled_or_imputed
+TKM,Turkmenistan,Upper middle income,2019,modeled_or_imputed
+TKM,Turkmenistan,Upper middle income,2020,modeled_or_imputed
+TKM,Turkmenistan,Upper middle income,2021,modeled_or_imputed
+TKM,Turkmenistan,Upper middle income,2022,no_verified_national_record
+TLS,Timor-Leste,Lower middle income,2013,modeled_or_imputed
+TLS,Timor-Leste,Lower middle income,2014,modeled_or_imputed
+TLS,Timor-Leste,Lower middle income,2015,modeled_or_imputed
+TLS,Timor-Leste,Lower middle income,2016,modeled_or_imputed
+TLS,Timor-Leste,Lower middle income,2017,modeled_or_imputed
+TLS,Timor-Leste,Lower middle income,2018,modeled_or_imputed
+TLS,Timor-Leste,Lower middle income,2019,modeled_or_imputed
+TLS,Timor-Leste,Lower middle income,2020,modeled_or_imputed
+TLS,Timor-Leste,Lower middle income,2021,modeled_or_imputed
+TLS,Timor-Leste,Lower middle income,2022,no_verified_national_record
+TON,Tonga,Upper middle income,2013,modeled_or_imputed
+TON,Tonga,Upper middle income,2014,modeled_or_imputed
+TON,Tonga,Upper middle income,2015,modeled_or_imputed
+TON,Tonga,Upper middle income,2016,modeled_or_imputed
+TON,Tonga,Upper middle income,2017,modeled_or_imputed
+TON,Tonga,Upper middle income,2018,modeled_or_imputed
+TON,Tonga,Upper middle income,2019,modeled_or_imputed
+TON,Tonga,Upper middle income,2020,modeled_or_imputed
+TON,Tonga,Upper middle income,2021,modeled_or_imputed
+TON,Tonga,Upper middle income,2022,no_verified_national_record
+TTO,Trinidad and Tobago,High income,2016,modeled_or_imputed|unmatched_WHO_denominator|incomplete_explicit_sex_mechanism_cells
+TUN,Tunisia,Lower middle income,2013,modeled_or_imputed|unmatched_WHO_denominator|incomplete_explicit_sex_mechanism_cells
+TUN,Tunisia,Lower middle income,2014,modeled_or_imputed
+TUN,Tunisia,Lower middle income,2015,modeled_or_imputed
+TUN,Tunisia,Lower middle income,2016,modeled_or_imputed
+TUN,Tunisia,Lower middle income,2017,modeled_or_imputed|unmatched_WHO_denominator|incomplete_explicit_sex_mechanism_cells
+TUN,Tunisia,Lower middle income,2018,modeled_or_imputed
+TUN,Tunisia,Lower middle income,2019,modeled_or_imputed
+TUN,Tunisia,Lower middle income,2020,modeled_or_imputed|unmatched_WHO_denominator|incomplete_explicit_sex_mechanism_cells
+TUN,Tunisia,Lower middle income,2021,modeled_or_imputed|unmatched_WHO_denominator|incomplete_explicit_sex_mechanism_cells
+TUN,Tunisia,Lower middle income,2022,no_verified_national_record
+TUR,Turkiye,Upper middle income,2013,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+TUR,Turkiye,Upper middle income,2014,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+TUR,Turkiye,Upper middle income,2015,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+TUR,Turkiye,Upper middle income,2016,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+TUR,Turkiye,Upper middle income,2017,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+TUR,Turkiye,Upper middle income,2018,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+TUR,Turkiye,Upper middle income,2019,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+TUR,Turkiye,Upper middle income,2021,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+TUR,Turkiye,Upper middle income,2022,incomplete_explicit_sex_mechanism_cells
+TUV,Tuvalu,Upper middle income,2013,modeled_or_imputed
+TUV,Tuvalu,Upper middle income,2014,modeled_or_imputed
+TUV,Tuvalu,Upper middle income,2015,modeled_or_imputed
+TUV,Tuvalu,Upper middle income,2016,modeled_or_imputed
+TUV,Tuvalu,Upper middle income,2017,modeled_or_imputed
+TUV,Tuvalu,Upper middle income,2018,modeled_or_imputed
+TUV,Tuvalu,Upper middle income,2019,modeled_or_imputed
+TUV,Tuvalu,Upper middle income,2020,modeled_or_imputed
+TUV,Tuvalu,Upper middle income,2021,modeled_or_imputed
+TUV,Tuvalu,Upper middle income,2022,no_verified_national_record
+TZA,Tanzania,Lower middle income,2016,modeled_or_imputed
+TZA,Tanzania,Lower middle income,2017,modeled_or_imputed
+TZA,Tanzania,Lower middle income,2018,modeled_or_imputed
+TZA,Tanzania,Lower middle income,2019,modeled_or_imputed
+TZA,Tanzania,Lower middle income,2020,modeled_or_imputed
+TZA,Tanzania,Lower middle income,2021,modeled_or_imputed
+TZA,Tanzania,Lower middle income,2022,no_verified_national_record
+UGA,Uganda,Low income,2013,national_police_case_vs_victim_unit_requires_primary_report
+UGA,Uganda,Low income,2014,modeled_or_imputed
+UGA,Uganda,Low income,2015,modeled_or_imputed
+UGA,Uganda,Low income,2018,national_police_case_vs_victim_unit_requires_primary_report
+UGA,Uganda,Low income,2019,national_police_case_vs_victim_unit_requires_primary_report
+UKR,Ukraine,Upper middle income,2013,modeled_or_imputed
+UKR,Ukraine,Upper middle income,2014,modeled_or_imputed
+UKR,Ukraine,Upper middle income,2015,modeled_or_imputed
+UKR,Ukraine,Upper middle income,2016,modeled_or_imputed
+UKR,Ukraine,Upper middle income,2017,modeled_or_imputed
+UKR,Ukraine,Upper middle income,2018,modeled_or_imputed
+UKR,Ukraine,Upper middle income,2019,modeled_or_imputed
+UKR,Ukraine,Upper middle income,2020,modeled_or_imputed
+UKR,Ukraine,Upper middle income,2021,modeled_or_imputed
+UKR,Ukraine,Upper middle income,2022,no_verified_national_record
+UZB,Uzbekistan,Lower middle income,2013,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+UZB,Uzbekistan,Lower middle income,2014,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+UZB,Uzbekistan,Lower middle income,2015,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+UZB,Uzbekistan,Lower middle income,2020,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+UZB,Uzbekistan,Lower middle income,2021,incomplete_explicit_sex_mechanism_cells|modeled_or_imputed
+UZB,Uzbekistan,Lower middle income,2022,incomplete_explicit_sex_mechanism_cells
+VCT,St. Vincent and the Grenadines,Upper middle income,2013,modeled_or_imputed
+VCT,St. Vincent and the Grenadines,Upper middle income,2014,modeled_or_imputed
+VCT,St. Vincent and the Grenadines,Upper middle income,2015,modeled_or_imputed
+VEN,"Venezuela, RB",Lower middle income,2013,modeled_or_imputed|unmatched_WHO_denominator
+VEN,"Venezuela, RB",Lower middle income,2014,modeled_or_imputed|unmatched_WHO_denominator
+VEN,"Venezuela, RB",Lower middle income,2015,modeled_or_imputed|unmatched_WHO_denominator
+VEN,"Venezuela, RB",Lower middle income,2016,modeled_or_imputed|unmatched_WHO_denominator
+VEN,"Venezuela, RB",Lower middle income,2017,modeled_or_imputed
+VEN,"Venezuela, RB",Lower middle income,2018,modeled_or_imputed
+VEN,"Venezuela, RB",Lower middle income,2019,modeled_or_imputed
+VEN,"Venezuela, RB",Lower middle income,2020,modeled_or_imputed
+VEN,"Venezuela, RB",Lower middle income,2021,modeled_or_imputed
+VEN,"Venezuela, RB",Lower middle income,2022,no_verified_national_record
+VGB,British Virgin Islands,High income,2013,modeled_or_imputed
+VGB,British Virgin Islands,High income,2014,modeled_or_imputed|unmatched_WHO_denominator|incomplete_explicit_sex_mechanism_cells
+VGB,British Virgin Islands,High income,2015,modeled_or_imputed|unmatched_WHO_denominator|incomplete_explicit_sex_mechanism_cells
+VGB,British Virgin Islands,High income,2016,modeled_or_imputed
+VGB,British Virgin Islands,High income,2017,modeled_or_imputed
+VGB,British Virgin Islands,High income,2018,modeled_or_imputed
+VGB,British Virgin Islands,High income,2019,modeled_or_imputed
+VGB,British Virgin Islands,High income,2020,modeled_or_imputed
+VGB,British Virgin Islands,High income,2021,modeled_or_imputed
+VGB,British Virgin Islands,High income,2022,no_verified_national_record
+VIR,Virgin Islands (U.S.),High income,2016,modeled_or_imputed
+VIR,Virgin Islands (U.S.),High income,2017,underlying_victim_series_unverified
+VIR,Virgin Islands (U.S.),High income,2018,underlying_victim_series_unverified
+VIR,Virgin Islands (U.S.),High income,2019,underlying_victim_series_unverified
+VIR,Virgin Islands (U.S.),High income,2020,underlying_victim_series_unverified
+VIR,Virgin Islands (U.S.),High income,2021,underlying_victim_series_unverified
+VIR,Virgin Islands (U.S.),High income,2022,no_verified_national_record
+VNM,Viet Nam,Upper middle income,2013,modeled_or_imputed
+VNM,Viet Nam,Upper middle income,2014,modeled_or_imputed
+VNM,Viet Nam,Upper middle income,2015,modeled_or_imputed
+VNM,Viet Nam,Upper middle income,2016,modeled_or_imputed
+VNM,Viet Nam,Upper middle income,2017,modeled_or_imputed
+VNM,Viet Nam,Upper middle income,2018,modeled_or_imputed
+VNM,Viet Nam,Upper middle income,2019,modeled_or_imputed
+VNM,Viet Nam,Upper middle income,2020,modeled_or_imputed
+VNM,Viet Nam,Upper middle income,2021,modeled_or_imputed
+VNM,Viet Nam,Upper middle income,2022,no_verified_national_record
+VUT,Vanuatu,Lower middle income,2013,modeled_or_imputed
+VUT,Vanuatu,Lower middle income,2014,modeled_or_imputed
+VUT,Vanuatu,Lower middle income,2015,modeled_or_imputed
+VUT,Vanuatu,Lower middle income,2016,modeled_or_imputed
+VUT,Vanuatu,Lower middle income,2017,modeled_or_imputed
+VUT,Vanuatu,Lower middle income,2018,modeled_or_imputed
+VUT,Vanuatu,Lower middle income,2019,modeled_or_imputed
+VUT,Vanuatu,Lower middle income,2020,modeled_or_imputed
+VUT,Vanuatu,Lower middle income,2021,modeled_or_imputed
+VUT,Vanuatu,Lower middle income,2022,no_verified_national_record
+WSM,Samoa,Upper middle income,2013,modeled_or_imputed
+WSM,Samoa,Upper middle income,2014,modeled_or_imputed
+WSM,Samoa,Upper middle income,2015,modeled_or_imputed
+WSM,Samoa,Upper middle income,2016,modeled_or_imputed
+WSM,Samoa,Upper middle income,2017,modeled_or_imputed
+WSM,Samoa,Upper middle income,2018,modeled_or_imputed
+WSM,Samoa,Upper middle income,2019,modeled_or_imputed
+WSM,Samoa,Upper middle income,2020,modeled_or_imputed
+WSM,Samoa,Upper middle income,2021,modeled_or_imputed
+WSM,Samoa,Upper middle income,2022,no_verified_national_record
+XKX,Kosovo,Upper middle income,2013,modeled_or_imputed
+XKX,Kosovo,Upper middle income,2014,modeled_or_imputed
+XKX,Kosovo,Upper middle income,2015,modeled_or_imputed
+XKX,Kosovo,Upper middle income,2016,modeled_or_imputed
+XKX,Kosovo,Upper middle income,2017,modeled_or_imputed
+XKX,Kosovo,Upper middle income,2018,modeled_or_imputed
+XKX,Kosovo,Upper middle income,2019,modeled_or_imputed
+XKX,Kosovo,Upper middle income,2020,modeled_or_imputed
+XKX,Kosovo,Upper middle income,2021,modeled_or_imputed
+XKX,Kosovo,Upper middle income,2022,no_verified_national_record
+YEM,"Yemen, Rep.",Low income,2013,modeled_or_imputed
+YEM,"Yemen, Rep.",Low income,2014,modeled_or_imputed
+YEM,"Yemen, Rep.",Low income,2015,modeled_or_imputed
+YEM,"Yemen, Rep.",Low income,2016,modeled_or_imputed
+YEM,"Yemen, Rep.",Low income,2017,modeled_or_imputed
+YEM,"Yemen, Rep.",Low income,2018,modeled_or_imputed
+YEM,"Yemen, Rep.",Low income,2019,modeled_or_imputed
+YEM,"Yemen, Rep.",Low income,2020,modeled_or_imputed
+YEM,"Yemen, Rep.",Low income,2021,modeled_or_imputed
+YEM,"Yemen, Rep.",Low income,2022,no_verified_national_record
+ZAF,South Africa,Upper middle income,2013,incomplete_explicit_sex_mechanism_cells|known_firearm_intent_coding_issue|modeled_or_imputed
+ZAF,South Africa,Upper middle income,2014,incomplete_explicit_sex_mechanism_cells|known_firearm_intent_coding_issue|modeled_or_imputed
+ZAF,South Africa,Upper middle income,2015,incomplete_explicit_sex_mechanism_cells|known_firearm_intent_coding_issue|modeled_or_imputed
+ZAF,South Africa,Upper middle income,2016,modeled_or_imputed|unmatched_WHO_denominator|incomplete_explicit_sex_mechanism_cells|known_firearm_intent_coding_issue
+ZAF,South Africa,Upper middle income,2017,modeled_or_imputed|unmatched_WHO_denominator|incomplete_explicit_sex_mechanism_cells|known_firearm_intent_coding_issue
+ZAF,South Africa,Upper middle income,2018,modeled_or_imputed|unmatched_WHO_denominator|incomplete_explicit_sex_mechanism_cells|known_firearm_intent_coding_issue
+ZAF,South Africa,Upper middle income,2019,incomplete_explicit_sex_mechanism_cells|known_firearm_intent_coding_issue|modeled_or_imputed
+ZAF,South Africa,Upper middle income,2020,incomplete_explicit_sex_mechanism_cells|known_firearm_intent_coding_issue|modeled_or_imputed
+ZAF,South Africa,Upper middle income,2021,modeled_or_imputed
+ZAF,South Africa,Upper middle income,2022,no_verified_national_record
+ZMB,Zambia,Lower middle income,2013,modeled_or_imputed
+ZMB,Zambia,Lower middle income,2014,modeled_or_imputed
+ZMB,Zambia,Lower middle income,2015,modeled_or_imputed
+ZMB,Zambia,Lower middle income,2016,modeled_or_imputed
+ZMB,Zambia,Lower middle income,2017,modeled_or_imputed
+ZMB,Zambia,Lower middle income,2018,modeled_or_imputed
+ZMB,Zambia,Lower middle income,2019,modeled_or_imputed
+ZMB,Zambia,Lower middle income,2020,modeled_or_imputed
+ZMB,Zambia,Lower middle income,2021,modeled_or_imputed
+ZMB,Zambia,Lower middle income,2022,no_verified_national_record
+ZWE,Zimbabwe,Lower middle income,2013,modeled_or_imputed
+ZWE,Zimbabwe,Lower middle income,2014,modeled_or_imputed
+ZWE,Zimbabwe,Lower middle income,2015,modeled_or_imputed
+ZWE,Zimbabwe,Lower middle income,2016,modeled_or_imputed
+ZWE,Zimbabwe,Lower middle income,2017,modeled_or_imputed
+ZWE,Zimbabwe,Lower middle income,2018,modeled_or_imputed
+ZWE,Zimbabwe,Lower middle income,2019,modeled_or_imputed
+ZWE,Zimbabwe,Lower middle income,2020,modeled_or_imputed
+ZWE,Zimbabwe,Lower middle income,2021,modeled_or_imputed
+ZWE,Zimbabwe,Lower middle income,2022,no_verified_national_record

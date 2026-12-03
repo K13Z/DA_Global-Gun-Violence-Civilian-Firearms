@@ -1,0 +1,47 @@
+table DimYear
+	lineageTag: 1c10111e-9b79-52e2-8bf9-a86c2d06d116
+
+	column Year
+		dataType: int64
+		formatString: 0
+		lineageTag: 5dfc78b4-3f3b-543c-a70b-100e50891084
+		summarizeBy: none
+		sourceColumn: Year
+
+	column Period
+		dataType: string
+		lineageTag: 50056260-90dc-53b4-bb8b-4a74c310781b
+		summarizeBy: none
+		sourceColumn: Period
+
+	column 'Is Benchmark 2013-2022'
+		dataType: boolean
+		lineageTag: 3acfebae-ed6b-5533-86db-b9ca028d5350
+		summarizeBy: none
+		sourceColumn: Is Benchmark 2013-2022
+
+	column 'Is Complete Reporting Year'
+		dataType: boolean
+		lineageTag: 61f33694-68c8-53d0-89ea-7db15ce0d554
+		summarizeBy: none
+		sourceColumn: Is Complete Reporting Year
+
+	partition DimYear = m
+		mode: import
+		source =
+				let
+				    Years = List.Numbers(2000, 25),
+				    ToTable = Table.FromList(Years, Splitter.SplitByNothing(), {"Year"}, null, ExtraValues.Error),
+				    Typed = Table.TransformColumnTypes(ToTable, {{"Year", Int64.Type}}),
+				    AddPeriod = Table.AddColumn(Typed, "Period", each
+				        if [Year] <= 2004 then "2000-2004 (Pre-Firearm Series)"
+				        else if [Year] <= 2012 then "2005-2012"
+				        else if [Year] <= 2022 then "2013-2022 (Profile Benchmark)"
+				        else "2023-2024 (Recent)", type text),
+				    AddBench = Table.AddColumn(AddPeriod, "Is Benchmark 2013-2022", each [Year] >= 2013 and [Year] <= 2022, type logical),
+				    AddComplete = Table.AddColumn(AddBench, "Is Complete Reporting Year", each [Year] <= 2023, type logical)
+				in
+				    AddComplete
+
+	annotation PBI_ResultType = Table
+

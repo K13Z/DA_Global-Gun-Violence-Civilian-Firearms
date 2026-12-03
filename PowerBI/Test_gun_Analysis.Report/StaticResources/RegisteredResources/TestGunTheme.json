@@ -1,0 +1,67 @@
+{
+  "name": "TestGunTheme",
+  "dataColors": [
+    "#374151",
+    "#8C1D18",
+    "#4B6A4F",
+    "#C58B55",
+    "#657C91",
+    "#87647A",
+    "#847649"
+  ],
+  "background": "#F5F1E8",
+  "foreground": "#1F2937",
+  "tableAccent": "#C58B55",
+  "textClasses": {
+    "callout": {
+      "fontSize": 24,
+      "fontFace": "Georgia",
+      "color": "#1F2937"
+    },
+    "title": {
+      "fontSize": 12,
+      "fontFace": "Segoe UI",
+      "color": "#1F2937"
+    },
+    "header": {
+      "fontSize": 11,
+      "fontFace": "Segoe UI",
+      "color": "#1F2937"
+    },
+    "label": {
+      "fontSize": 10,
+      "fontFace": "Segoe UI",
+      "color": "#6B7280"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "show": false
+          }
+        ],
+        "border": [
+          {
+            "show": false
+          }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#F5F1E8"
+              }
+            },
+            "transparency": 0
+          }
+        ]
+      }
+    }
+  }
+}

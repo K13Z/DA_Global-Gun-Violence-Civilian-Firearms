@@ -1,0 +1,16 @@
+{
+  "phase": "B",
+  "completed": [
+    "A: CSV + live DAX baseline, recoverable zip, gap inventory"
+  ],
+  "baseline_paired": 96,
+  "baseline_gaps": 1503,
+  "pending": [
+    "UNODC",
+    "OWID",
+    "GVD",
+    "WHO",
+    "national records"
+  ],
+  "next_action": "Filter cached data to observed firearm homicide victims nationally, 2013-2022."
+}

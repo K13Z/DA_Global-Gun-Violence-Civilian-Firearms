@@ -1,0 +1,229 @@
+table FactHomicidesAnnual
+	lineageTag: f77cd79b-03a2-5342-9760-164d91f3943a
+
+	column iso3
+		dataType: string
+		lineageTag: 329f1f3b-0a2d-5099-8083-c80c0457eeb9
+		summarizeBy: none
+		sourceColumn: iso3
+
+	column Year
+		dataType: int64
+		formatString: 0
+		lineageTag: 0b777322-51bb-52cc-a934-1bb9968555d9
+		summarizeBy: none
+		sourceColumn: Year
+
+	column 'Homicide Rate'
+		dataType: double
+		formatString: 0.00
+		lineageTag: 84b11749-fab7-5cc5-b696-7c177a0261a2
+		summarizeBy: none
+		sourceColumn: Homicide Rate
+
+	column Homicides
+		dataType: int64
+		formatString: #,##0
+		lineageTag: dc10c04f-1a27-5289-96b5-ed2bdb51a6e5
+		summarizeBy: sum
+		sourceColumn: Homicides
+
+	column 'Homicides Total Est'
+		dataType: int64
+		formatString: #,##0
+		lineageTag: 9f8c9b7e-e5a5-512a-ad09-b9be2830d829
+		summarizeBy: sum
+		sourceColumn: Homicides Total Est
+
+	column 'Firearm Homicide Rate'
+		dataType: double
+		formatString: 0.00
+		lineageTag: e077b218-399f-5dc9-b4fb-703471589193
+		summarizeBy: none
+		sourceColumn: Firearm Homicide Rate
+
+	column 'Firearm Homicides'
+		dataType: int64
+		formatString: #,##0
+		lineageTag: c741b18a-a56a-5474-9a7b-1b21721763e1
+		summarizeBy: sum
+		sourceColumn: Firearm Homicides
+
+	column 'Firearm Share of Homicides Pct'
+		dataType: double
+		formatString: 0.0
+		lineageTag: 5aad5faa-dbc0-54d4-adec-172e4e766330
+		summarizeBy: none
+		sourceColumn: Firearm Share of Homicides Pct
+
+	column 'Female Homicide Rate'
+		dataType: double
+		formatString: 0.00
+		lineageTag: 3eb77dc9-222b-59df-8b16-4c6d4d40aa38
+		summarizeBy: none
+		sourceColumn: Female Homicide Rate
+
+	column 'Male Homicide Rate'
+		dataType: double
+		formatString: 0.00
+		lineageTag: c17723b3-db93-59c2-bcf0-09821d04292c
+		summarizeBy: none
+		sourceColumn: Male Homicide Rate
+
+	column 'IPV Female Victim Rate'
+		dataType: double
+		formatString: 0.000
+		lineageTag: cf0973ec-75d7-52ef-81d6-3286935c96ab
+		summarizeBy: none
+		sourceColumn: IPV Female Victim Rate
+
+	column 'IPV Male Victim Rate'
+		dataType: double
+		formatString: 0.000
+		lineageTag: 296a5be8-3691-5692-a86a-eecfb146141f
+		summarizeBy: none
+		sourceColumn: IPV Male Victim Rate
+
+	column 'Seized Arms Illicit Origin Pct'
+		dataType: double
+		formatString: 0.0
+		lineageTag: 5269be53-22df-502b-8f6b-63729877e802
+		summarizeBy: none
+		sourceColumn: Seized Arms Illicit Origin Pct
+
+	column Population
+		dataType: int64
+		formatString: #,##0
+		lineageTag: c178ebf6-9675-5568-93aa-63cac4c3e8b3
+		summarizeBy: sum
+		sourceColumn: Population
+
+	column 'GDP per Capita USD'
+		dataType: double
+		formatString: $#,##0
+		lineageTag: 9092a31a-cd2d-5cdd-b82e-fef1f5bdd8dc
+		summarizeBy: none
+		sourceColumn: GDP per Capita USD
+
+	column 'Gini Index'
+		dataType: double
+		formatString: 0.0
+		lineageTag: dfb63811-9adf-5303-80a5-4eae49f286d5
+		summarizeBy: none
+		sourceColumn: Gini Index
+
+	column 'Unemployment Pct'
+		dataType: double
+		formatString: 0.0
+		lineageTag: dcb6445a-cd4a-54c8-8403-6bfbf0915d01
+		summarizeBy: none
+		sourceColumn: Unemployment Pct
+
+	column 'Urban Population Pct'
+		dataType: double
+		formatString: 0.0
+		lineageTag: e334ab83-9f9a-5e51-b5bd-5eef1e62b41e
+		summarizeBy: none
+		sourceColumn: Urban Population Pct
+
+	column 'Male 15-64 Share Pct'
+		dataType: double
+		formatString: 0.0
+		lineageTag: 98843b4b-8b5e-5a8e-b3bb-960801434b65
+		summarizeBy: none
+		sourceColumn: Male 15-64 Share Pct
+
+	column 'Military Spending Pct GDP'
+		dataType: double
+		formatString: 0.00
+		lineageTag: 1c54cd71-3ff6-5879-bad3-74f0bd2b7ff3
+		summarizeBy: none
+		sourceColumn: Military Spending Pct GDP
+
+	column 'Secondary School Enrollment Pct'
+		dataType: double
+		formatString: 0.0
+		lineageTag: bea921f3-6fbd-5a92-b96f-97bf99e173dd
+		summarizeBy: none
+		sourceColumn: Secondary School Enrollment Pct
+
+	column 'Gini Band'
+		dataType: string
+		lineageTag: bc45a9e7-aaba-5894-a1d9-aac38978760a
+		summarizeBy: none
+		sourceColumn: Gini Band
+		sortByColumn: 'Gini Band Sort'
+
+	column 'Gini Band Sort'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 405d6b38-a7ff-5f46-a51c-869a54f873f7
+		summarizeBy: none
+		sourceColumn: Gini Band Sort
+
+	column 'Has Firearm Homicide Data'
+		dataType: boolean
+		lineageTag: 23a76184-401d-57c2-8856-4175dd5d3a3a
+		summarizeBy: none
+		sourceColumn: Has Firearm Homicide Data
+
+	partition FactHomicidesAnnual = m
+		mode: import
+		source =
+				let
+				    FolderPath = if Text.EndsWith(SourceFolder, "\") then SourceFolder else SourceFolder & "\",
+				    Source = Csv.Document(File.Contents(FolderPath & "firearm_homicides_country_year.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    RemovedRedundantDimCols = Table.RemoveColumns(PromotedHeaders, {"country", "region", "income_group"}),
+				    Typed = Table.TransformColumnTypes(RemovedRedundantDimCols, {
+				        {"iso3", type text}, {"year", Int64.Type},
+				        {"homicide_rate", type number}, {"homicides", Int64.Type}, {"homicides_total_est", Int64.Type},
+				        {"firearm_homicide_rate", type number}, {"firearm_homicides", Int64.Type}, {"firearm_share_of_homicides_pct", type number},
+				        {"female_homicide_rate", type number}, {"male_homicide_rate", type number},
+				        {"ipv_female_victim_rate", type number}, {"ipv_male_victim_rate", type number},
+				        {"seized_arms_illicit_origin_pct", type number}, {"population", Int64.Type},
+				        {"gdp_per_capita_usd", type number}, {"gini_index", type number}, {"unemployment_pct", type number},
+				        {"urban_population_pct", type number}, {"male_15_64_share_pct", type number},
+				        {"military_spending_pct_gdp", type number}, {"secondary_school_enrollment_pct", type number}
+				    }, "en-US"),
+				    Renamed = Table.RenameColumns(Typed, {
+				        {"year", "Year"},
+				        {"homicide_rate", "Homicide Rate"},
+				        {"homicides", "Homicides"},
+				        {"homicides_total_est", "Homicides Total Est"},
+				        {"firearm_homicide_rate", "Firearm Homicide Rate"},
+				        {"firearm_homicides", "Firearm Homicides"},
+				        {"firearm_share_of_homicides_pct", "Firearm Share of Homicides Pct"},
+				        {"female_homicide_rate", "Female Homicide Rate"},
+				        {"male_homicide_rate", "Male Homicide Rate"},
+				        {"ipv_female_victim_rate", "IPV Female Victim Rate"},
+				        {"ipv_male_victim_rate", "IPV Male Victim Rate"},
+				        {"seized_arms_illicit_origin_pct", "Seized Arms Illicit Origin Pct"},
+				        {"population", "Population"},
+				        {"gdp_per_capita_usd", "GDP per Capita USD"},
+				        {"gini_index", "Gini Index"},
+				        {"unemployment_pct", "Unemployment Pct"},
+				        {"urban_population_pct", "Urban Population Pct"},
+				        {"male_15_64_share_pct", "Male 15-64 Share Pct"},
+				        {"military_spending_pct_gdp", "Military Spending Pct GDP"},
+				        {"secondary_school_enrollment_pct", "Secondary School Enrollment Pct"}
+				    }),
+				    AddGiniBand = Table.AddColumn(Renamed, "Gini Band", each
+				        if [Gini Index] = null then "No Gini Data"
+				        else if [Gini Index] < 30 then "1. Low (<30)"
+				        else if [Gini Index] < 38 then "2. Moderate (30-37.9)"
+				        else if [Gini Index] < 45 then "3. High (38-44.9)"
+				        else "4. Very High (45+)", type text),
+				    AddGiniSort = Table.AddColumn(AddGiniBand, "Gini Band Sort", each
+				        if [Gini Index] = null then 5
+				        else if [Gini Index] < 30 then 1
+				        else if [Gini Index] < 38 then 2
+				        else if [Gini Index] < 45 then 3
+				        else 4, Int64.Type),
+				    AddHasF = Table.AddColumn(AddGiniSort, "Has Firearm Homicide Data", each [Firearm Homicides] <> null, type logical)
+				in
+				    AddHasF
+
+	annotation PBI_ResultType = Table
+

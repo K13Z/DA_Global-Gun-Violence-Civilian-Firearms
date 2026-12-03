@@ -1,0 +1,22 @@
+
+EVALUATE
+SUMMARIZECOLUMNS(
+    'DimCountry'[Income Group],
+    "Total Countries",
+        COUNTROWS('DimCountry'),
+    "Valid X",
+        COUNT('DimCountry'[Firearms per 100 People]),
+    "Valid Y",
+        COUNT('DimCountry'[Avg 2013-2022 Firearm Homicide Rate]),
+    "Valid Points",
+        COALESCE(
+            COUNTROWS(
+                FILTER(
+                    'DimCountry',
+                    NOT ISBLANK('DimCountry'[Firearms per 100 People])
+                    && NOT ISBLANK('DimCountry'[Avg 2013-2022 Firearm Homicide Rate])
+                )
+            ), 0
+        )
+)
+ORDER BY 'DimCountry'[Income Group]

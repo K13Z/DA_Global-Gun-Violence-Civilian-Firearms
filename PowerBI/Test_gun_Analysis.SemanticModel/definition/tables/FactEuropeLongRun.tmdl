@@ -1,0 +1,73 @@
+table FactEuropeLongRun
+	lineageTag: 1d5b48e9-50b1-5d11-9c2a-1d9f0b12440a
+
+	column Entity
+		dataType: string
+		lineageTag: ffbabe14-1aeb-5038-84c9-0311fcc2f122
+		summarizeBy: none
+		sourceColumn: Entity
+
+	column iso3
+		dataType: string
+		lineageTag: 58aee597-2a6d-5a3c-998f-8e8c50a19401
+		summarizeBy: none
+		sourceColumn: iso3
+
+	column Year
+		dataType: int64
+		formatString: 0
+		lineageTag: b8f1a021-fa13-573f-9096-7e23fa8ed591
+		summarizeBy: none
+		sourceColumn: Year
+
+	column Century
+		dataType: int64
+		formatString: 0
+		lineageTag: f9a029b2-526d-51b9-91e3-a0964bc35807
+		summarizeBy: none
+		sourceColumn: Century
+
+	column 'Century Label'
+		dataType: string
+		lineageTag: ade39e89-1939-5fe5-907a-cba2c1ef6e27
+		summarizeBy: none
+		sourceColumn: Century Label
+		sortByColumn: Century
+
+	column 'Homicide Rate (Long-Run)'
+		dataType: double
+		formatString: 0.00
+		lineageTag: 756e3dda-4f95-5e5d-8c4f-226edecb85dd
+		summarizeBy: none
+		sourceColumn: Homicide Rate (Long-Run)
+
+	column 'Entity Type'
+		dataType: string
+		lineageTag: f1fad734-a5bf-5c8b-ba47-e84f381cb81f
+		summarizeBy: none
+		sourceColumn: Entity Type
+
+	partition FactEuropeLongRun = m
+		mode: import
+		source =
+				let
+				    FolderPath = if Text.EndsWith(SourceFolder, "\") then SourceFolder else SourceFolder & "\",
+				    Source = Csv.Document(File.Contents(FolderPath & "homicide_long_run_western_europe.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    NullEmptyIso = Table.ReplaceValue(PromotedHeaders, "", null, Replacer.ReplaceValue, {"iso3"}),
+				    Typed = Table.TransformColumnTypes(NullEmptyIso, {
+				        {"country", type text}, {"iso3", type text}, {"year", Int64.Type}, {"century", Int64.Type}, {"homicide_rate", type number}
+				    }, "en-US"),
+				    Renamed = Table.RenameColumns(Typed, {
+				        {"country", "Entity"},
+				        {"year", "Year"},
+				        {"century", "Century"},
+				        {"homicide_rate", "Homicide Rate (Long-Run)"}
+				    }),
+				    AddCentLbl = Table.AddColumn(Renamed, "Century Label", each Text.From([Century]) & "s", type text),
+				    AddEntType = Table.AddColumn(AddCentLbl, "Entity Type", each if [iso3] = null then "Historical / Sub-National" else "Modern Country ISO3", type text)
+				in
+				    AddEntType
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,259 @@
+table 'Key Measures'
+	lineageTag: 46bc7325-ccdf-5b51-9ae2-500ef5ea603d
+
+	measure 'Total Civilian Firearms' = SUM('FactCivilianFirearms2017'[Civilian Firearms])
+		formatString: #,##0
+		displayFolder: 1. Global Stockpile (2017 SAS)
+		lineageTag: 34abeb15-6c13-586c-90c8-3891cd6613ee
+
+	measure 'Total Civilian Firearms (M)' = DIVIDE([Total Civilian Firearms], 1000000)
+		formatString: #,##0.0"M"
+		displayFolder: 1. Global Stockpile (2017 SAS)
+		lineageTag: d86ab688-4d04-56e5-b499-473ad3a4072e
+
+	measure 'SAS Population 2017' = SUM('FactCivilianFirearms2017'[Population 2017])
+		formatString: #,##0
+		displayFolder: 1. Global Stockpile (2017 SAS)
+		lineageTag: 5e986437-a111-5dab-89db-cc80a2f44c7a
+
+	measure 'Firearms per 100 People (Weighted)' = DIVIDE([Total Civilian Firearms], [SAS Population 2017]) * 100
+		formatString: 0.0
+		displayFolder: 1. Global Stockpile (2017 SAS)
+		lineageTag: 3c0c1d63-0568-5baa-8b25-fc5e7e271f5e
+
+	measure 'US Share of Global Firearms' = DIVIDE(CALCULATE([Total Civilian Firearms], REMOVEFILTERS('FactCivilianFirearms2017'), REMOVEFILTERS('DimRegion'), 'FactCivilianFirearms2017'[iso3] = "USA"), CALCULATE([Total Civilian Firearms], REMOVEFILTERS('FactCivilianFirearms2017'), REMOVEFILTERS('DimRegion')))
+		formatString: 0.0%
+		displayFolder: 1. Global Stockpile (2017 SAS)
+		lineageTag: 7bcd11ce-a5b4-5bb6-aaaf-a156978562e5
+
+	measure 'Registered Firearms (Reported)' = SUM('FactCivilianFirearms2017'[Registered Firearms])
+		formatString: #,##0
+		displayFolder: 1. Global Stockpile (2017 SAS)
+		lineageTag: 1b656555-374f-57b2-a204-7523f1bda01e
+
+	measure 'Registered Firearms (M)' = DIVIDE([Registered Firearms (Reported)], 1000000)
+		formatString: #,##0.0"M"
+		displayFolder: 1. Global Stockpile (2017 SAS)
+		lineageTag: b763b115-92b5-53b7-befa-233fbac23e19
+
+	measure 'Unregistered Firearms (Reported)' = SUM('FactCivilianFirearms2017'[Unregistered Firearms])
+		formatString: #,##0
+		displayFolder: 1. Global Stockpile (2017 SAS)
+		lineageTag: 3b1899c7-84ee-5c6a-a950-b5bb041176d8
+
+	measure 'Unregistered Firearms (M)' = DIVIDE([Unregistered Firearms (Reported)], 1000000)
+		formatString: #,##0.0"M"
+		displayFolder: 1. Global Stockpile (2017 SAS)
+		lineageTag: 173c9334-ea2b-523e-9fbb-c8cae10e3d10
+
+	measure 'Civilian Firearms (Reg. Reporting)' = CALCULATE([Total Civilian Firearms], 'FactCivilianFirearms2017'[Has Registration Breakdown] = TRUE())
+		formatString: #,##0
+		displayFolder: 1. Global Stockpile (2017 SAS)
+		lineageTag: 84dcbcbf-0f90-5788-8bba-a81e2aa88cc4
+
+	measure 'Unregistered Share' = DIVIDE([Unregistered Firearms (Reported)], [Civilian Firearms (Reg. Reporting)])
+		formatString: 0.0%
+		displayFolder: 1. Global Stockpile (2017 SAS)
+		lineageTag: 14c6dfb7-011b-53c0-a191-117e987e09fe
+
+	measure 'SAS Jurisdictions Count' = COUNTROWS('FactCivilianFirearms2017')
+		formatString: #,##0
+		displayFolder: 1. Global Stockpile (2017 SAS)
+		lineageTag: 85119888-5650-5a10-9fb6-4a28e916d2ed
+
+	measure 'Profile Countries Count' = COUNTROWS('DimCountry')
+		formatString: #,##0
+		displayFolder: 2. Country Profile & Peers
+		lineageTag: dcd75a2d-7bff-5ddc-b6e9-79236a4e0c4b
+
+	measure 'Profile Civilian Firearms' = SUM('DimCountry'[Civilian Firearms (Profile)])
+		formatString: #,##0
+		displayFolder: 2. Country Profile & Peers
+		lineageTag: 46c66607-21d9-57ce-b3f1-79d3722f9959
+
+	measure 'Profile Firearms per 100 (Mean)' = AVERAGE('DimCountry'[Firearms per 100 People])
+		formatString: 0.0
+		displayFolder: 2. Country Profile & Peers
+		lineageTag: e88ff3c8-0a49-5d19-8d8f-49dad867db90
+
+	measure 'Profile Firearms per 100 (Median)' = MEDIAN('DimCountry'[Firearms per 100 People])
+		formatString: 0.0
+		displayFolder: 2. Country Profile & Peers
+		lineageTag: c6d6281b-e6bf-53a2-adcf-cff9401004b1
+
+	measure 'Avg Homicide Rate (2013-22)' = AVERAGE('DimCountry'[Avg 2013-2022 Homicide Rate])
+		formatString: 0.00
+		displayFolder: 2. Country Profile & Peers
+		lineageTag: 68403ac2-0d19-5cdd-82f8-a4b77e7e4a4c
+
+	measure 'Avg Firearm Homicide Rate (2013-22)' = AVERAGE('DimCountry'[Avg 2013-2022 Firearm Homicide Rate])
+		formatString: 0.00
+		displayFolder: 2. Country Profile & Peers
+		lineageTag: 076aa943-6493-5131-8a59-c3a28041ab6f
+
+	measure 'Avg Firearm Share (2013-22)' = DIVIDE(AVERAGE('DimCountry'[Avg 2013-2022 Firearm Share Pct]), 100)
+		formatString: 0.0%
+		displayFolder: 2. Country Profile & Peers
+		lineageTag: daec32e1-af82-57f5-b63c-0466d9e363d1
+
+	measure 'USA Firearms per 100' = CALCULATE(AVERAGE('DimCountry'[Firearms per 100 People]), REMOVEFILTERS('DimCountry'), REMOVEFILTERS('DimRegion'), 'DimCountry'[iso3] = "USA")
+		formatString: 0.0
+		displayFolder: 2. Country Profile & Peers
+		lineageTag: 743cf104-3286-5948-a178-8f08e7b0b685
+
+	measure 'USA Firearm Homicide Rate (2013-22)' = CALCULATE(AVERAGE('DimCountry'[Avg 2013-2022 Firearm Homicide Rate]), REMOVEFILTERS('DimCountry'), REMOVEFILTERS('DimRegion'), 'DimCountry'[iso3] = "USA")
+		formatString: 0.00
+		displayFolder: 2. Country Profile & Peers
+		lineageTag: c9e3a22c-be46-586f-99ac-75203dc10830
+
+	measure 'High-Income Non-LAC Median Rate' = CALCULATE(MEDIAN('DimCountry'[Avg 2013-2022 Firearm Homicide Rate]), REMOVEFILTERS('DimCountry'), REMOVEFILTERS('DimRegion'), 'DimCountry'[Peer Group] = "High-Income Non-LAC Peers")
+		formatString: 0.00
+		displayFolder: 2. Country Profile & Peers
+		lineageTag: e5f0557e-c218-5784-9792-fa7dbb107d3e
+
+	measure 'Reported Homicides' = SUM('FactHomicidesAnnual'[Homicides])
+		formatString: #,##0
+		displayFolder: 3. Annual Panel (2000-2024)
+		lineageTag: 4b26161d-23f4-574f-a3a5-93b0179cd3c1
+
+	measure 'Reported Firearm Homicides' = SUM('FactHomicidesAnnual'[Firearm Homicides])
+		formatString: #,##0
+		displayFolder: 3. Annual Panel (2000-2024)
+		lineageTag: 3e125178-4116-5a95-8435-2e38136aba8d
+
+	measure 'Reporting Country-Years' = COUNTROWS('FactHomicidesAnnual')
+		formatString: #,##0
+		displayFolder: 3. Annual Panel (2000-2024)
+		lineageTag: 0ac24ce4-1750-53fe-838b-faa405061db1
+
+	measure 'Weighted Homicide Rate (per 100k)' =
+			VAR Hom = SUMX(FILTER('FactHomicidesAnnual', NOT ISBLANK('FactHomicidesAnnual'[Homicides]) && NOT ISBLANK('FactHomicidesAnnual'[Population])), 'FactHomicidesAnnual'[Homicides])
+			VAR Pop = SUMX(FILTER('FactHomicidesAnnual', NOT ISBLANK('FactHomicidesAnnual'[Homicides]) && NOT ISBLANK('FactHomicidesAnnual'[Population])), 'FactHomicidesAnnual'[Population])
+			RETURN DIVIDE(Hom, Pop) * 100000
+		formatString: 0.00
+		displayFolder: 3. Annual Panel (2000-2024)
+		lineageTag: 4d297304-3a2c-5397-8bf6-25c647345d60
+
+	measure 'Weighted Firearm Homicide Rate (per 100k)' =
+			VAR FHom = SUMX(FILTER('FactHomicidesAnnual', NOT ISBLANK('FactHomicidesAnnual'[Firearm Homicides]) && NOT ISBLANK('FactHomicidesAnnual'[Population])), 'FactHomicidesAnnual'[Firearm Homicides])
+			VAR Pop = SUMX(FILTER('FactHomicidesAnnual', NOT ISBLANK('FactHomicidesAnnual'[Firearm Homicides]) && NOT ISBLANK('FactHomicidesAnnual'[Population])), 'FactHomicidesAnnual'[Population])
+			RETURN DIVIDE(FHom, Pop) * 100000
+		formatString: 0.00
+		displayFolder: 3. Annual Panel (2000-2024)
+		lineageTag: 7c7f5c68-a748-541d-b347-138d95cd66f3
+
+	measure 'Weighted Firearm Share (Reporting)' =
+			VAR FHom = SUMX(FILTER('FactHomicidesAnnual', NOT ISBLANK('FactHomicidesAnnual'[Firearm Homicides]) && NOT ISBLANK('FactHomicidesAnnual'[Homicides])), 'FactHomicidesAnnual'[Firearm Homicides])
+			VAR Hom = SUMX(FILTER('FactHomicidesAnnual', NOT ISBLANK('FactHomicidesAnnual'[Firearm Homicides]) && NOT ISBLANK('FactHomicidesAnnual'[Homicides])), 'FactHomicidesAnnual'[Homicides])
+			RETURN DIVIDE(FHom, Hom)
+		formatString: 0.0%
+		displayFolder: 3. Annual Panel (2000-2024)
+		lineageTag: c96b4d00-1e0a-5cd1-a9c7-35aebd98384e
+
+	measure 'Panel Mean Homicide Rate' = AVERAGE('FactHomicidesAnnual'[Homicide Rate])
+		formatString: 0.00
+		displayFolder: 3. Annual Panel (2000-2024)
+		lineageTag: fffcfab8-2729-5237-8d4d-62014145af9a
+
+	measure 'Panel Mean Firearm Homicide Rate' = AVERAGE('FactHomicidesAnnual'[Firearm Homicide Rate])
+		formatString: 0.00
+		displayFolder: 3. Annual Panel (2000-2024)
+		lineageTag: 254ab801-207f-503d-92a1-1f2f5b27f083
+
+	measure 'Low Inequality Rate (Gini <30)' = CALCULATE([Panel Mean Homicide Rate], REMOVEFILTERS('FactHomicidesAnnual'[Gini Band], 'FactHomicidesAnnual'[Gini Band Sort]), 'FactHomicidesAnnual'[Gini Band] = "1. Low (<30)")
+		formatString: 0.00
+		displayFolder: 4. Drivers & Long-Run History
+		lineageTag: 434eb02c-2642-5ae5-a6c8-48e1eeb1027c
+
+	measure 'Very High Inequality Rate (Gini 45+)' = CALCULATE([Panel Mean Homicide Rate], REMOVEFILTERS('FactHomicidesAnnual'[Gini Band], 'FactHomicidesAnnual'[Gini Band Sort]), 'FactHomicidesAnnual'[Gini Band] = "4. Very High (45+)")
+		formatString: 0.00
+		displayFolder: 4. Drivers & Long-Run History
+		lineageTag: fdbbe553-eb0f-58e3-ad12-51ea08b380e1
+
+	measure 'Mean Male Homicide Rate' = AVERAGE('FactHomicidesAnnual'[Male Homicide Rate])
+		formatString: 0.00
+		displayFolder: 4. Drivers & Long-Run History
+		lineageTag: 7f7a78a3-8d31-5426-b9df-24686fd55c01
+
+	measure 'Mean Female Homicide Rate' = AVERAGE('FactHomicidesAnnual'[Female Homicide Rate])
+		formatString: 0.00
+		displayFolder: 4. Drivers & Long-Run History
+		lineageTag: 984b9a0b-f999-5668-95bb-c76454d3c256
+
+	measure 'Male-to-Female Homicide Ratio' = DIVIDE([Mean Male Homicide Rate], [Mean Female Homicide Rate])
+		formatString: 0.0"x"
+		displayFolder: 4. Drivers & Long-Run History
+		lineageTag: d79f75a0-6e47-58e9-9354-db5e8f03d4d2
+
+	measure 'Mean IPV Female Rate' = AVERAGE('FactHomicidesAnnual'[IPV Female Victim Rate])
+		formatString: 0.000
+		displayFolder: 4. Drivers & Long-Run History
+		lineageTag: ca61ce76-b2fc-57b2-9b74-5420be9c4e40
+
+	measure 'Mean IPV Male Rate' = AVERAGE('FactHomicidesAnnual'[IPV Male Victim Rate])
+		formatString: 0.000
+		displayFolder: 4. Drivers & Long-Run History
+		lineageTag: 5b9b84bd-10a1-5917-90c4-46b30428a858
+
+	measure 'Female-to-Male IPV Ratio' = DIVIDE([Mean IPV Female Rate], [Mean IPV Male Rate])
+		formatString: 0.0"x"
+		displayFolder: 4. Drivers & Long-Run History
+		lineageTag: 83fb3c0e-93cb-55dd-82d2-817f71d8de33
+
+	measure 'Long-Run Mean Homicide Rate' = AVERAGE('FactEuropeLongRun'[Homicide Rate (Long-Run)])
+		formatString: 0.00
+		displayFolder: 4. Drivers & Long-Run History
+		lineageTag: b440f41f-c6fb-5c07-8e9d-392a2d5fd3b9
+
+	measure 'Long-Run Median Homicide Rate' = MEDIAN('FactEuropeLongRun'[Homicide Rate (Long-Run)])
+		formatString: 0.00
+		displayFolder: 4. Drivers & Long-Run History
+		lineageTag: 7c2937db-33f4-505f-b177-e70f88acb022
+
+	measure 'Long-Run Earliest Year' = MIN('FactEuropeLongRun'[Year])
+		formatString: 0
+		displayFolder: 4. Drivers & Long-Run History
+		lineageTag: a281e02b-5ba6-5323-b147-da91e382d91b
+
+	measure 'Long-Run Latest Year' = MAX('FactEuropeLongRun'[Year])
+		formatString: 0
+		displayFolder: 4. Drivers & Long-Run History
+		lineageTag: 5d926a1f-2326-5d7a-9b14-ac61e81a5f28
+
+	measure 'Long-Run Peak Rate' = MAX('FactEuropeLongRun'[Homicide Rate (Long-Run)])
+		formatString: 0.00
+		displayFolder: 4. Drivers & Long-Run History
+		lineageTag: 90aeec89-6778-5e4d-b679-8339a76f5ddb
+
+	measure 'Long-Run Latest Rate' =
+			VAR MaxYr = MAX('FactEuropeLongRun'[Year])
+			RETURN CALCULATE(AVERAGE('FactEuropeLongRun'[Homicide Rate (Long-Run)]), 'FactEuropeLongRun'[Year] = MaxYr)
+		formatString: 0.00
+		displayFolder: 4. Drivers & Long-Run History
+		lineageTag: 94e8102d-74c2-5b6a-9323-6c4c1c7f7b09
+
+	measure 'W. Europe Decline (1300s to 2000s)' =
+			VAR R1300 = CALCULATE(AVERAGE('FactEuropeLongRun'[Homicide Rate (Long-Run)]), REMOVEFILTERS('FactEuropeLongRun'[Century Label], 'FactEuropeLongRun'[Century]), 'FactEuropeLongRun'[Century] = 1300)
+			VAR R2000 = CALCULATE(AVERAGE('FactEuropeLongRun'[Homicide Rate (Long-Run)]), REMOVEFILTERS('FactEuropeLongRun'[Century Label], 'FactEuropeLongRun'[Century]), 'FactEuropeLongRun'[Century] = 2000)
+			RETURN DIVIDE(R2000 - R1300, R1300)
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: 4. Drivers & Long-Run History
+		lineageTag: c4da5b08-aa84-510a-9618-70104882c823
+
+	column _Placeholder
+		dataType: string
+		isHidden
+		lineageTag: c74c9858-2561-583a-9e13-d85c7caf8d4e
+		summarizeBy: none
+		sourceColumn: _Placeholder
+
+	partition 'Key Measures' = m
+		mode: import
+		source =
+				let
+				    Source = #table(type table [_Placeholder = text], {})
+				in
+				    Source
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,130 @@
+table FactCivilianFirearms2017
+	lineageTag: 9136f7ad-f618-5980-ab6c-734cdd8fb931
+
+	column iso3
+		dataType: string
+		lineageTag: 29c943c3-e6e0-5204-b6e7-7e92a6054188
+		summarizeBy: none
+		sourceColumn: iso3
+
+	column Location
+		dataType: string
+		lineageTag: 55a5f4f1-bd72-5b15-bdec-7b939ea33653
+		summarizeBy: none
+		sourceColumn: Location
+
+	column 'Firearms per 100 People'
+		dataType: double
+		formatString: 0.0
+		lineageTag: 2b612a8e-a462-54c8-ae52-62d2e984537e
+		summarizeBy: none
+		sourceColumn: Firearms per 100 People
+
+	column 'Civilian Firearms'
+		dataType: int64
+		formatString: #,##0
+		lineageTag: fea68a3c-e39b-58d7-a35d-bdb7fa30f6e4
+		summarizeBy: sum
+		sourceColumn: Civilian Firearms
+
+	column 'Registered Firearms'
+		dataType: int64
+		formatString: #,##0
+		lineageTag: 1cc31acd-2738-513d-89f7-d898e0fa8f2f
+		summarizeBy: sum
+		sourceColumn: Registered Firearms
+
+	column 'Unregistered Firearms'
+		dataType: int64
+		formatString: #,##0
+		lineageTag: 84b9d476-3320-501a-888e-d22a1c36952d
+		summarizeBy: sum
+		sourceColumn: Unregistered Firearms
+
+	column 'Population 2017'
+		dataType: int64
+		formatString: #,##0
+		lineageTag: 60c0e945-34c4-56f6-8be5-b729d951deb6
+		summarizeBy: sum
+		sourceColumn: Population 2017
+
+	column 'SAS Region'
+		dataType: string
+		lineageTag: 21527d80-be3a-5140-afd1-865848d0d0ba
+		summarizeBy: none
+		sourceColumn: SAS Region
+
+	column 'SAS Subregion'
+		dataType: string
+		lineageTag: 0a52249e-a947-5169-bf2c-7d5c849d9258
+		summarizeBy: none
+		sourceColumn: SAS Subregion
+
+	column 'Computation Method'
+		dataType: string
+		lineageTag: ed927893-4b44-5e3a-af30-6c8a2ed9d809
+		summarizeBy: none
+		sourceColumn: Computation Method
+
+	column 'WB Region'
+		dataType: string
+		lineageTag: 4b5a0a60-eacc-5c18-acf7-cd2341a3eaf7
+		summarizeBy: none
+		sourceColumn: WB Region
+
+	column 'Has Registration Breakdown'
+		dataType: boolean
+		lineageTag: cb0fa510-eefe-5480-8af7-f337ec69a182
+		summarizeBy: none
+		sourceColumn: Has Registration Breakdown
+
+	column 'Registration Reporting Status'
+		dataType: string
+		lineageTag: 3c336100-7da0-54c8-bb81-b861de6296a7
+		summarizeBy: none
+		sourceColumn: Registration Reporting Status
+
+	partition FactCivilianFirearms2017 = m
+		mode: import
+		source =
+				let
+				    FolderPath = if Text.EndsWith(SourceFolder, "\") then SourceFolder else SourceFolder & "\",
+				    Source = Csv.Document(File.Contents(FolderPath & "civilian_firearms_2017.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(PromotedHeaders, {
+				        {"location", type text}, {"iso3", type text}, {"firearms_per_100_people", type number},
+				        {"civilian_firearms", Int64.Type}, {"registered_firearms", Int64.Type},
+				        {"unregistered_firearms", Int64.Type}, {"population_2017", Int64.Type},
+				        {"sas_region", type text}, {"sas_subregion", type text}, {"computation_method", type text}
+				    }, "en-US"),
+				    ProfSrc = Csv.Document(File.Contents(FolderPath & "country_gun_profile.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    ProfPromoted = Table.PromoteHeaders(ProfSrc, [PromoteAllScalars=true]),
+				    ProfLookup = Table.SelectColumns(ProfPromoted, {"iso3", "region"}),
+				    Joined = Table.NestedJoin(Typed, {"iso3"}, ProfLookup, {"iso3"}, "Prof", JoinKind.LeftOuter),
+				    Expanded = Table.ExpandTableColumn(Joined, "Prof", {"region"}, {"_prof_region"}),
+				    AddWBRegion = Table.AddColumn(Expanded, "WB Region", each
+				        if [_prof_region] <> null then [_prof_region]
+				        else if List.Contains({"GBR_ENW", "GBR_NIR", "GBR_SCT", "CYP_NC", "VAT"}, [iso3]) then "Europe & Central Asia"
+				        else if List.Contains({"FLK", "GLP", "GUF", "MTQ", "MSR"}, [iso3]) then "Latin America & Caribbean"
+				        else if List.Contains({"REU", "SOM_PNT", "SOM_SML"}, [iso3]) then "Sub-Saharan Africa"
+				        else if List.Contains({"TWN", "CXR"}, [iso3]) then "East Asia & Pacific"
+				        else [sas_region], type text),
+				    RemovedHelper = Table.RemoveColumns(AddWBRegion, {"_prof_region"}),
+				    Renamed = Table.RenameColumns(RemovedHelper, {
+				        {"location", "Location"},
+				        {"firearms_per_100_people", "Firearms per 100 People"},
+				        {"civilian_firearms", "Civilian Firearms"},
+				        {"registered_firearms", "Registered Firearms"},
+				        {"unregistered_firearms", "Unregistered Firearms"},
+				        {"population_2017", "Population 2017"},
+				        {"sas_region", "SAS Region"},
+				        {"sas_subregion", "SAS Subregion"},
+				        {"computation_method", "Computation Method"}
+				    }),
+				    AddHasReg = Table.AddColumn(Renamed, "Has Registration Breakdown", each [Registered Firearms] <> null, type logical),
+				    AddRegStatus = Table.AddColumn(AddHasReg, "Registration Reporting Status", each if [Registered Firearms] <> null then "Reported" else "Not Reported", type text)
+				in
+				    AddRegStatus
+
+	annotation PBI_ResultType = Table
+

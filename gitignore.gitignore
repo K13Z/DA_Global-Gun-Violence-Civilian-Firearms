@@ -1,0 +1,25 @@
+# Power BI local cache
+**/.pbi/cache.abf
+**/.pbi/localSettings.json
+
+# Machine-specific MCP configuration
+.vscode/mcp.json
+.mcp.json
+
+# Credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python
+__pycache__/
+.venv/
+venv/
+
+# Temporary files
+*.tmp
+*.log
+Thumbs.db
+.DS_Store
