@@ -1,24 +1,37 @@
-# Power BI local cache
+# Power BI local cache & packaged reports
 **/.pbi/cache.abf
 **/.pbi/localSettings.json
+*.pbix
 
-# Local backups
+# Backups & recovery
 **/Backups/
 **/AutoRecovery/
 **/TempSaves/
 
-# Power BI packaged reports
-*.pbix
-
-# Machine-specific MCP configuration
+# MCP configuration
 .vscode/mcp.json
 .mcp.json
 
-# Credentials
+# Credentials & keys
 .env
 .env.*
 !.env.example
+*.key
+*.pem
 
-# Temporary files
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Temporary & OS files
 *.tmp
 *.log
+Thumbs.db
+Desktop.ini
+.DS_Store
