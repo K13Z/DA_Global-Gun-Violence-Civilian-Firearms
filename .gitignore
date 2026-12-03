@@ -2,7 +2,10 @@
 **/.pbi/cache.abf
 **/.pbi/localSettings.json
 
-# Machine-specific MCP configuration
+# Backups
+PowerBI/Backups/
+
+# MCP configuration
 .vscode/mcp.json
 .mcp.json
 
@@ -10,8 +13,8 @@
 .env
 .env.*
 !.env.example
-*.pem
 *.key
+*.pem
 
 # Python
 __pycache__/
