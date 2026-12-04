@@ -1,16 +1,70 @@
 {
-  "phase": "B",
+  "phase": "pinned_snapshot_review_complete",
+  "as_of": "2026-12-04",
+  "scope": "Nguồn đã đăng ký, quốc gia–năm 2013–2022",
   "completed": [
-    "A: CSV + live DAX baseline, recoverable zip, gap inventory"
+    "Baseline CSV và DAX, backup, kiểm kê khoảng trống",
+    "Sàng lọc cache UNODC, OWID, GVD, WHO và nguồn quốc gia đã đăng ký",
+    "Tích hợp và kiểm chứng snapshot trên Desktop",
+    "Đối chiếu lý do staging và UNRESOLVED theo khóa"
   ],
   "baseline_paired": 96,
   "baseline_gaps": 1503,
-  "pending": [
-    "UNODC",
-    "OWID",
-    "GVD",
-    "WHO",
-    "national records"
+  "rates_added": 130,
+  "remaining_rate_gaps": 1373,
+  "remaining_with_staged_evidence": 1175,
+  "remaining_without_staged_evidence": 198,
+  "staged_rows": 2470,
+  "reason_counts": {
+    "unmatched_WHO_denominator|incomplete_explicit_sex_mechanism_cells": 289,
+    "modeled_or_imputed": 1160,
+    "different_original_rate_or_denominator": 264,
+    "underlying_victim_series_unverified": 28,
+    "rate_integrated_count_held_unmatched_total_for_DAX_share": 49,
+    "conflicts_with_original_count": 235,
+    "incomplete_explicit_sex_mechanism_cells": 354,
+    "unmatched_WHO_denominator": 28,
+    "exceeds_reported_total_check_universe": 1,
+    "incomplete_explicit_sex_mechanism_cells|geographic_note": 18,
+    "conflicting_observed_counts": 10,
+    "unmatched_WHO_denominator|incomplete_explicit_sex_mechanism_cells|mixed_parent_child_codes": 2,
+    "geographic_note": 11,
+    "unmatched_WHO_denominator|incomplete_explicit_sex_mechanism_cells|geographic_note": 4,
+    "incomplete_explicit_sex_mechanism_cells|mixed_parent_child_codes": 1,
+    "mixed_parent_child_codes": 1,
+    "national_police_case_vs_victim_unit_requires_primary_report": 7,
+    "incomplete_explicit_sex_mechanism_cells|known_firearm_intent_coding_issue": 5,
+    "unmatched_WHO_denominator|incomplete_explicit_sex_mechanism_cells|known_firearm_intent_coding_issue": 3
+  },
+  "conflicting_victim_counts": {
+    "DEU/2013": {
+      "GVD": 93,
+      "WHO": 54
+    },
+    "DEU/2015": {
+      "GVD": 82,
+      "WHO": 52
+    },
+    "FRA/2013": {
+      "GVD": 270,
+      "WHO": 134
+    },
+    "POL/2013": {
+      "GVD": 0,
+      "WHO": 25
+    },
+    "PRT/2014": {
+      "GVD": 24,
+      "WHO": 25
+    }
+  },
+  "decisions": [
+    "Loại ước tính khỏi tập quan sát. Giữ nguyên dữ liệu gốc khi nguồn xung đột.",
+    "WHO: giữ lại để nghiên cứu khi thiếu mẫu số hoặc ô giới/cơ chế, trùng mã phân cấp, phạm vi địa lý hay intent chưa khớp.",
+    "49 rate đã tích hợp có count giữ trống do thiếu tổng homicide cùng phạm vi.",
+    "Uganda 2019: bảng 37 báo cáo UPF 2020 ghi 181 vụ, chưa đủ xác nhận số nạn nhân. Hạn chế với Kenya, Bangladesh và Tanzania ghi tại SOURCE_REGISTRY.csv."
   ],
-  "next_action": "Filter cached data to observed firearm homicide victims nationally, 2013-2022."
+  "source_check": "https://upf.go.ug/wp-content/uploads/2025/01/ANNUAL-CRIME-REPORT-2020.pdf#page=78",
+  "pending": [],
+  "next_action": "Chỉ mở lại đúng ISO3–năm khi có nguồn sơ cấp giải quyết lý do giữ lại trong STAGING_AND_CONFLICTS.csv hoặc UNRESOLVED.csv."
 }
