@@ -1,79 +1,107 @@
-﻿# PROJECT HANDOFF — Power BI Test_gun
+﻿# PROJECT_HANDOFF — Global Gun Violence and Civilian Firearms
+**Chốt kiểm tra ngày 04/12/2026, giờ Việt Nam.** Bốn CSV đã xử lý có trên đĩa. Đối chiếu trực tiếp xác nhận 130 tỷ lệ mới. Model đã được chuẩn hóa đường dẫn. Full refresh trên Power BI Desktop đã xác minh lúc 14:17:58; DAX trả về 3.144 dòng annual và 797 quốc gia–năm có rate trong 2013–2022. Xem mục H để biết phạm vi và giới hạn xác nhận.
 
-**Trạng thái hiện tại (2026-12-03):** Dự án dùng root chung C:\Projects\DA_Global-Gun-Violence-Civilian-Firearms. Tham số Power Query ProjectRoot trỏ tới root này; bốn CSV giữ nguyên tên và thư mục enrichment\processed. TMDL đã được kiểm tra; chưa chạy refresh dữ liệu.
+Quy ước bằng chứng: **Kiểm tra** = đọc hoặc chạy công cụ trong đợt audit này. **Lịch sử** = kết quả công cụ, checkpoint hoặc commit trước đó. **Người dùng** = yêu cầu hoặc thông tin thiết bị do người dùng cung cấp. **Chưa xác minh** = thiếu bằng chứng cho đúng máy, phiên hoặc phiên bản dữ liệu.
 
-## Đọc trong 60 giây
+## A. Mục tiêu, phạm vi và kiến trúc
 
-- **PBIP:** `PowerBI\Test_gun_Analysis.pbip`
-- **Report:** `PowerBI\Test_gun_Analysis.Report\definition`
-- **Semantic model:** `PowerBI\Test_gun_Analysis.SemanticModel\definition`
-- **Ảnh mẫu** nằm trong thư mục Downloads của người dùng. Overview dùng “Bảng điều khiển súng dân sự-1.png”, Ownership dùng “Bảng so sánh quyền sở hữu-4.png”, Trends dùng “Xu hướng tội phạm và dữ liệu-3.png”, Drivers dùng “Bảng điều khiển động lực và lịch sử-2.png”.
-- **Đã triển khai** bốn nền trang trí, theme và bố cục cho 48 visual gốc. Hai textbox bổ sung hiển thị chú thích gốc. Ảnh chụp Desktop nằm trong `Exports/Editorial/` cạnh PBIP.
-- **Kiểm chứng** 57 JSON theo schema PBIR, theme theo schema Desktop, vị trí visual, hash CSV/model và định nghĩa binding/filter/interaction. Lượt này kiểm hiển thị. Bài thử slicer thuộc lượt trước. Ownership mở với bộ lọc High income.
-- **Khác ảnh mẫu** biểu đồ homicide theo vùng vẫn dùng thanh ngang và cho cuộn. Màu chuỗi theo bảng màu biên tập.
+Phân tích mô tả mức sở hữu súng dân sự năm 2017, homicide theo quốc gia–năm và chuỗi lịch sử Tây Âu. Dự án gồm báo cáo Power BI Desktop, semantic model, CSV nguồn và pipeline bổ sung dữ liệu có truy xuất nguồn. Kết quả mong muốn là mở cùng PBIP trên hai máy, refresh từ cùng cấu trúc thư mục và đọc đúng đơn vị, kỳ, phạm vi địa lý của từng chỉ số.
 
-## Dữ liệu và luồng
+- Bốn CSV Kaggle ở root → script Python đối chiếu nguồn đã lưu trong cache → bốn CSV cùng tên tại `enrichment/processed/` → Power Query Import → model → bốn trang PBIR. Refresh thông thường chỉ đọc snapshot đã xử lý. Chạy script là thao tác tạo lại snapshot.
+- Model gồm DimCountry, DimRegion, DimYear, FactCivilianFirearms2017, FactHomicidesAnnual, FactEuropeLongRun và Key Measures. Giữ 7 bảng, 45 measures, 5 relationships. Bốn trang gồm Overview, Ownership Paradox, Trends & Shockwaves và Drivers & History, tổng cộng 50 định nghĩa visual ở lần kiểm kê.
+- Giữ DAX, schema, transformations và thiết kế Editorial Crime Research 16:9. Mockup định hướng bố cục. PBIP quyết định nội dung, units, filters và interactions. Giữ blank cho thiếu dữ liệu và zero cho số 0 quan sát được. Rate tổng hợp dùng tử số và mẫu số cùng phạm vi reporting. Tọa độ trong hồ sơ đại diện quốc gia. Tránh cộng hai ước tính stock hoặc suy ra quan hệ nhân quả.
 
-Nguồn: [Kaggle — Global Gun Violence and Civilian Firearms](https://www.kaggle.com/datasets/dhananjayk2609/global-gun-violence-and-civilian-firearms). CSV nằm trong `enrichment\processed\`:
+## B. Môi trường và đường dẫn
 
-- `civilian_firearms_2017.csv` — ước tính stock/đăng ký theo địa bàn, 2017.
-- `country_gun_profile.csv` — hồ sơ quốc gia, vùng, nhóm thu nhập, tọa độ và chỉ số sở hữu; tọa độ không phải điểm án mạng.
-- `firearm_homicides_country_year.csv` — số liệu homicide tổng hợp theo quốc gia–năm.
-- `homicide_long_run_western_europe.csv` — chuỗi homicide lịch sử theo quốc gia/năm ở Tây Âu.
+| Mục | Thông tin và phạm vi xác nhận |
+|---|---|
+| Thiết bị | Người dùng xác định laptop cá nhân i7 và desktop văn phòng i5. Phiên audit dùng Windows, registry ghi build 26300. Chưa kiểm tra trực tiếp cấu hình máy thứ hai. |
+| Root dự án thực | `C:\Projects\DA_Global-Gun-Violence-Civilian-Firearms`. Mọi đường dẫn tương đối trong báo cáo tính từ đây. Root cũ theo lịch sử là `C:\Users\nguye\Downloads\Testing_Antigravity\Test_gun`. |
+| Workspace phiên audit | `C:\Users\nguye\OneDrive\Tài liệu\ChatGPT\DA_Global-Gun-Violence-Civilian-Firearms` chỉ thấy mục .git khi kiểm kê trước audit. Thư mục chứa CSV và PBIP là root C:\Projects bên trên. Quyền ghi mặc định của phiên thuộc workspace OneDrive. |
+| Điểm mở | `PowerBI/Test_gun_Analysis.pbip` liên kết tương đối tới report, rồi tới semantic model. `ProjectRoot` là tham số Power Query Text duy nhất, mang giá trị root thực, không có dấu gạch chéo cuối. Năm partition đọc bốn CSV trong enrichment/processed. |
+| Remote | Git origin fetch/push trỏ đến GitHub K13Z/DA_Global-Gun-Violence-Civilian-Firearms. Trạng thái refs trong mục E lấy từ máy cục bộ. Quyền push, tài khoản Fabric và quyền trên máy i5 chưa kiểm thử. |
 
-Power Query dùng `ProjectRoot` ghép với `enrichment\processed\` để nạp CSV bằng `File.Contents`; tên tệp và logic biến đổi được giữ nguyên. Quan hệ và DAX cấp dữ liệu cho report.
+## C. Nhật ký thực hiện
 
-**Mốc:** 858.927.397 stock toàn cầu năm 2017; US 393.347.000 (~45,8%); 87,24% chưa đăng ký = 685.376.997/785.598.847 trên 136 địa bàn có dữ liệu phân loại; 2.067/3.120 dòng annual thiếu firearm-homicide count. Đây là mốc từ source review trước; headline đã được đối chiếu trên Desktop. Không gộp hai ước tính stock trong model. Blank là thiếu dữ liệu, zero báo cáo vẫn là zero. Rate dùng bản ghi reporting khớp ở tử số/mẫu số. So sánh chỉ mang tính mô tả.
+| Giai đoạn | Công việc | Phương pháp và quyết định | Kết quả | Trạng thái |
+|---|---|---|---|---|
+| Khởi tạo, trước 02/12 | Dựng phân tích từ bộ Kaggle | Tách fact/dimension, DAX và report. Người dùng định hướng, Antigravity dựng project, Copilot review, Codex chỉnh report theo bàn giao cũ. | PBIP phân tích ownership, homicide và lịch sử | Lịch sử, chưa xác định ngày bắt đầu |
+| 02/12 | Hoàn thiện trình bày bốn trang | Giữ 48 visual gốc, thêm 2 textbox chú thích, theme và nền. Giữ thanh ngang cuộn cho homicide theo vùng. | Ảnh Desktop trong PowerBI/Exports/Editorial | Lịch sử |
+| 02–03/12 | Sửa scatter và theme | Backup, sửa Details thành Category, Legend thành Series và ba tham chiếu theme. Kiểm diff/hash, Bridge reload và chụp 4 trang. | Đúng 2 tệp PBIR thuộc lần sửa. Scatter có điểm quốc gia, legend theo vùng. Slicer High income/All cho median 11.5/5.4 trong bài thử đó. | Đã thử trên phiên trước enrichment, còn lỗi CLI ở mục F |
+| 03/12 | Lập baseline và bổ sung dữ liệu 2013–2022 | Lưu ZIP, thống kê thiếu theo ISO3–năm. Sàng lọc số nạn nhân toàn quốc, mọi tuổi/giới. Giữ bản ghi có đơn vị, cơ chế và mẫu số phù hợp. Ghi riêng xung đột. | Snapshot, log từng giá trị, danh sách thiếu. Kết quả định lượng ở mục H. | Đã có sản phẩm trên đĩa |
+| 03/12 | Chuẩn hóa hai máy | Giữ lineage của tham số, đổi SourceFolder thành ProjectRoot, cập nhật query order và đường dẫn thư mục ở 5 bảng. Python đã dùng đường dẫn theo __file__. | Modeling MCP nạp lại 7/45/5. Git ghi nhận commit 8cef648. | TMDL đã kiểm tra, refresh còn mở |
+| 04/12 | Bàn giao Git | Commit 6809ff1 bổ sung hướng dẫn, merge PR #1 thành cd9364b. | Có quy trình sử dụng feature branch | Xác nhận từ Git |
+| 04/12 | Audit hiện trạng | So sánh CSV trước/sau theo khóa, kiểm log, checksum, CLI, file và Git. | Định lượng enrichment và phân biệt kiểm tra Desktop cũ với snapshot hiện tại | Hoàn tất kiểm tra offline |
 
-## Bàn giao thiết kế
+## D. Kiểm kê công cụ
 
-Hướng mockup: **Editorial Crime Research**, 16:9; canvas `#F5F1E8`, card `#FFFDF8`, chữ `#1F2937`, chữ phụ `#6B7280`, burgundy `#8C1D18`, charcoal `#374151`, bronze `#C58B55`, xanh dịu `#4B6A4F`, viền `#D6D3D1`.
-
-PBIP là chuẩn nội dung cho chart/KPI/slicer/bảng/cột/số liệu/đơn vị/filter/interaction; mockup chỉ định hướng layout, font, màu, trang trí. Nếu khác nhau, giữ nội dung phân tích PBIP. Không chép lỗi **“auns per 100”** hoặc các mảng xanh sáng trong mockup.
-
-| Trang | Giữ từ PBIP | Hướng mockup | Cần kiểm tra |
+| Thành phần | Phiên bản | Chức năng | Trạng thái và bằng chứng |
 |---|---|---|---|
-| Overview | Ranking, KPI, homicide theo vùng, scorecard, Region slicer | Masthead/emblem và chart focal | 7 vùng, highlight US, units, trang mở đầu |
-| Ownership Paradox | So sánh ownership/rate, populations, KPI/slicer | Paired comparison/rule, coverage | Đơn vị/peer scope; benchmark cố định và selection động |
-| Trends & Shockwaves | Trend năm, year slicer, count/rate | Timeline và coverage note | Filter năm; blank khác zero |
-| Drivers & History | Series lịch sử, comparison panels, scopes | Timeline rule, tách panel | Kỳ/địa lý/đơn vị; wording mô tả |
+| Power BI Desktop | 2.160.1151.0 | Mở PBIP, áp dụng M, refresh | Full refresh và truy vấn DAX đã xác minh trong phiên live lúc 14:17:58 ngày 04/12/2026. Chưa xác minh refresh trên máy i5. |
+| Desktop Bridge | Chưa xác minh version | Reload, screenshot, kiểm tra tương tác | Đã dùng trong lần sửa PBIR. Ảnh lưu ở Repair_Verification/Saved. Kết nối hiện tại chưa kiểm thử. |
+| Power BI Modeling MCP | Chưa xác minh version server | Đọc model offline bằng ConnectFolder, liệt kê named expressions | Log lần chuẩn hóa xác nhận nạp model và một expression ProjectRoot. Công cụ có trong phiên audit. Chưa kiểm thử kết nối Desktop live trên snapshot mới. |
+| Plugin powerbi-authoring | Catalog phiên audit 0.3.24, phiên trước 0.3.23 | Skills semantic-model-authoring và powerbi-report-cli | Phiên bản plugin tách biệt với phiên bản CLI. Hai workflow đã được dùng cho model/report trong lịch sử. |
+| powerbi-report-author | 0.5.0 | Validate PBIR | Cài đặt và chạy được qua launcher .cmd. Kết quả thực tế ở mục F. |
+| Git / Node.js | 2.56.1.windows.1 / v24.18.0 | Quản lý phiên bản / runtime CLI | Đã lấy version. Git đọc refs và trạng thái, CLI thực thi được. |
+| Python, pandas, pypdf | Chưa xác minh version | Trích dữ liệu, kiểm checksum, tạo snapshot offline | Có python.exe và mã nguồn sử dụng thư viện. Có sản phẩm lần chạy trước. Audit không chạy lại pipeline ghi file. |
+| VS Code / MCP config | Không kiểm kê version | Môi trường làm việc | Có .vscode/settings.json. Sự hiện diện file không xác nhận kết nối MCP hoặc quyền truy cập dịch vụ. |
+| GitHub, Fabric API, Power BI Service | Phụ thuộc tài khoản | Remote Git, triển khai/refresh online | Có bằng chứng merge PR trong Git. Chưa kiểm thử xác thực API, publish, gateway hoặc refresh Service. Dự án vận hành cục bộ. |
 
-**Ưu tiên mới nhất:** giữ toàn bộ visuals phân tích ở cả bốn trang. Đề xuất cũ bỏ/gộp visual đã hết hiệu lực.
+## E. File, cấu hình, backup và Git
 
-## Quy tắc cho AI tiếp quản
+| Đường dẫn | Chức năng và thay đổi đã biết |
+|---|---|
+| Bốn CSV ở root | Baseline Kaggle gồm civilian_firearms_2017.csv, country_gun_profile.csv, firearm_homicides_country_year.csv, homicide_long_run_western_europe.csv. Giữ để đối chiếu. |
+| enrichment/processed/ | Bốn CSV đầu vào thực của model. Bản annual và profile chứa kết quả enrichment. |
+| enrichment/sources.py, enrich.py, cache/, SOURCE_REGISTRY.csv | Parser theo nguồn, pipeline, bản nguồn ghim và manifest URL/version/checksum/phương pháp. |
+| enrichment/BASELINE_GAPS.csv, COUNTRY_YEARS.csv, ENRICHMENT_LOG.csv | Khoảng trống ban đầu, kết quả theo quốc gia–năm và audit trail từng metric với source_id, record_id, đơn vị và phép biến đổi. |
+| enrichment/STAGING_AND_CONFLICTS.csv, UNRESOLVED.csv, QUALITY.json, RESEARCH_STATE.json | Ứng viên/xung đột, danh sách còn thiếu, kết quả QA và checkpoint nghiên cứu cũ. |
+| PowerBI/Test_gun_Analysis.SemanticModel/definition/ | expressions.tmdl, model.tmdl và tables/{DimCountry,DimRegion,FactCivilianFirearms2017,FactEuropeLongRun,FactHomicidesAnnual}.tmdl là 7 file đổi khi chuẩn hóa. relationships.tmdl và Key Measures.tmdl lưu quan hệ và measures. |
+| PowerBI/Test_gun_Analysis.Report/ | definition/report.json, StaticResources/RegisteredResources/TestGunTheme.json, definition/pages/ và visuals/*/visual.json. Scatter đã sửa ở visual 34be421db380571fa9ee. |
+| PowerBI/Test_gun_Analysis_report.pbix | Bản PBIX đã có. Dùng PBIP làm điểm tiếp tục công việc. |
+| PowerBI/Backups/, PowerBI/Exports/, Repair_Verification/Saved/ | Có thư mục PBIP-repair-20261202-164125 và hai ZIP pre-enrichment-20261203.zip, enrichment-user-save-20261203.zip. Có ảnh bản thiết kế và ảnh kiểm tra sau sửa. Chưa thử phục hồi ZIP trong lượt này. |
+| Agent.md, GIT_WORKFLOW.md, CODEX_ROOT_UPDATE.md | Quy tắc thao tác, quy trình Git và ghi chú root. Handoff cũ ở PowerBI/PROJECT_HANDOFF.md là nguồn lịch sử cho báo cáo này. |
 
-- Bắt đầu từ trạng thái và checkpoint; mở đúng file kế tiếp.
-- Sau mỗi bước độc lập, cập nhật file một dòng: `YYYY-MM-DD HH:mm | Việc → kết quả | File/trang | Đã kiểm/chưa kiểm | Tiếp: …`
-- Trạng thái đầu file luôn mới. Không dán JSON/DAX/log dài hoặc lặp brief. Quá 10 dòng thì gộp việc cũ đã xong; giữ lỗi mở và quyết định còn hiệu lực.
-- Khi hạn mức NGÀY đáng tin cậy còn ≤10%, hoặc người dùng báo `CHECKPOINT 10%`, dừng việc mới; lưu trạng thái an toàn và ghi `DAILY STOP`: bước xong, file đổi, phần dở, kiểm tra thiếu, đúng một hành động tiếp. Lưu, báo checkpoint và kết thúc.
-- Nếu không thấy hạn mức ngày, ghi điều đó một lần; không suy đoán từ chat/tin nhắn/token. Tiếp tục checkpoint ngắn.
+**Git trước khi ghi bàn giao:** main và ref cục bộ origin/main cùng ở cd9364b (merge PR #1 từ feature/git-workflow). Commit eab24fb ghi nhận khởi tạo; 3c18d2e sửa tên gitignore; 8cef648 ghi chuẩn hóa đường dẫn. Working tree có thay đổi sẵn ở `PowerBI/Test_gun_Analysis.Report/definition/pages/pages.json`: activePageName chuyển từ trang Trends sang Ownership, pageOrder giữ nguyên. `CODEX_ROOT_UPDATE.md` chưa được track. Chưa xác minh PR khác hoặc thay đổi mới trên server. Không có bằng chứng để quy kết ai đổi trang mở đầu. Audit chỉ ghi tài liệu này, không stage/commit/push hoặc xóa file dự án.
 
-## Checkpoint
+## F. Vấn đề và phương án xử lý
 
-2026-12-02 14:36 | Tạo handoff, xác nhận đường dẫn PBIP/report/model và SourceFolder | `PowerBI\PROJECT_HANDOFF.md` | Đã kiểm đường dẫn; mockup mới chưa có trong workspace | Tiếp: redesign bốn trang theo 4 mockup đính kèm.
+| Vấn đề | Nguyên nhân hoặc giới hạn | Đã thử và kết quả | Xử lý tiếp |
+|---|---|---|---|
+| CLI validate chưa đạt | Tên nội bộ TestGunTheme và tham chiếu TestGunTheme.json không khớp theo CLI | Trước sửa 4 lỗi/7 cảnh báo. Audit xác nhận CLI 0.5.0 chạy được, đính chính nhận định trước rằng CLI không khả dụng. Trong sandbox 1 lỗi/13 cảnh báo. Khi cho phép tải schema ngoài sandbox còn 1 lỗi/6 cảnh báo: theme, 4 textbox thấp, 2 schema không tải được. | Giữ nguyên thiết kế theo phạm vi. Khi kiểm giao diện xem clipping/scroll và theme. Schema report/3.4.0, visualContainer/2.15.0 vẫn chưa được xác nhận đầy đủ ở lần kiểm lịch sử. |
+| Refresh bản enrichment | Cache cục bộ không tự chứng minh snapshot nào đã nạp | Đã xác minh Full refresh trong Desktop; INFO.PARTITIONS() ghi nhận 7 partition cùng thời điểm 14:17:58. DAX trả về 3.144 dòng annual và 797 rate trong 2013–2022; chi tiết ở H. | Không cần chạy lại chỉ để xác nhận cùng snapshot. Lặp lại sau khi đổi nguồn, model hoặc máy. |
+| Checkpoint nghiên cứu dừng ở Phase B | RESEARCH_STATE.json còn liệt kê nguồn pending dù đã có đầu ra | Audit đối chiếu processed, log và QUALITY.json | Dùng kết quả ở H làm mốc. Không đếm lại Phase B là chưa bắt đầu. |
+| Ứng viên không đủ chuẩn | Ước tính, mẫu số không khớp, thiếu phân loại cơ chế hoặc mâu thuẫn nguồn | Lưu lý do tại staging/unresolved. Có trường hợp nhận rate nhưng giữ trống count để bảo vệ chỉ số share. | Chỉ mở lại khi có bằng chứng nguồn mới. Giữ số thiếu là blank. |
+| Kiểm tra Git trong sandbox báo lỗi work tree | Lệnh đọc refs được nhưng status thất bại trong ngữ cảnh sandbox | Kiểm tra chỉ đọc ngoài sandbox thành công, kết quả ở E | Chọn đúng root và kiểm quyền trước khi sửa. |
 
-2026-12-02 15:11 | Hoàn tất thiết kế và đối chiếu với bản gốc | Bốn trang, theme, assets | Đã kiểm schema và hiển thị Desktop | Tiếp: xem ảnh bàn giao trong Exports/Editorial.
+## G. Quy tắc vận hành
 
-### Sửa PBIR — 2026-12-03
+1. Bắt đầu bằng xác nhận root, branch, remote và phạm vi diff. Bảo vệ thay đổi sẵn có. Đồng bộ main bằng fast-forward và làm việc trên feature branch theo GIT_WORKFLOW.md khi thực hiện nhiệm vụ chỉnh sửa. Commit, push, PR theo yêu cầu người dùng.
+2. Ưu tiên Modeling MCP, Report CLI, Desktop Bridge và đọc file. Computer Use, mouse/keyboard automation, điều khiển foreground hoặc thay đổi MCP riêng từng máy cần sự cho phép rõ ràng. Không cài lại công cụ, tạo PBIX dư hoặc đưa credentials vào log.
+3. Trước reload, sync hoặc chỉnh model, kiểm tra unsaved edits và pending Power Query. Nếu có thay đổi chưa áp dụng, dừng để người dùng quyết định. Bảo vệ CSV gốc, backup, DAX, schema, relationships, visual definitions và thiết kế.
+4. Sau bước có ý nghĩa, ghi một checkpoint ngắn gồm thời điểm, việc/kết quả, file, phần đã kiểm và bước tiếp. Gộp khi quá 10 dòng. Không lặp phép thử thành công nếu artifact không đổi; chỉ thử lại lỗi khi có bằng chứng hoặc điều kiện mới. Khi người dùng báo CHECKPOINT 10% hoặc hạn mức ngày đáng tin cậy còn ≤10%, ghi DAILY STOP với đúng một bước tiếp. Không suy đoán quota.
 
-- Sao lưu trước khi sửa tại `PowerBI/Backups/PBIP-repair-20261202-164125/`. Desktop báo không có thay đổi chưa lưu trước khi reload.
-- `definition/report.json`: đồng bộ ba tham chiếu với tệp `TestGunTheme.json`. `visuals/34be421db380571fa9ee/visual.json` (Ownership Paradox): `Details` → `Category`, `Legend` → `Series`, bỏ màu mặc định riêng của scatter để legend dùng màu theo khu vực. Đối chiếu diff và SHA-256: đúng hai tệp PBIR thay đổi, 82 tệp còn lại khớp, gồm slicer đã khôi phục từng byte, theme, model và CSV.
-- CLI 0.5.0 có mạng: từ **4 lỗi / 7 cảnh báo** xuống **1 lỗi / 6 cảnh báo**. Bốn lỗi gốc và cảnh báo thiếu grouping đã hết. Lỗi còn lại là `PBIR_THEME_FILE_NAME_MISMATCH`: CLI đòi tên nội bộ có đuôi `.json`, trong khi phạm vi yêu cầu giữ nguyên `TestGunTheme`. Desktop hiển thị theme sau reload. Không kết luận đã qua validation.
-- Bridge reload và chụp bốn trang vào `Repair_Verification/Saved/` (từ gốc workspace). Scatter có các điểm theo quốc gia, legend nhiều màu; slicer thử `High income` và `All`, median 11.5 và 5.4. Dữ liệu `Show as a table` ở `All` khớp DAX chỉ đọc sau làm tròn cho Antigua and Barbuda, Argentina, Brazil và Colombia (X, Y, kích thước). Brazil chỉ thuộc `All`; US thuộc `High income` và vẫn có điểm ở cả hai ảnh quan sát. Người dùng tự xác nhận lại trong Desktop. Phiên mở có thể còn giữ `All` trong bộ nhớ từ lần thử; bản PBIP trên đĩa giữ lựa chọn ban đầu `High income`.
-- Cảnh báo **Critical đối với xác nhận schema**: CLI không tải được `report/3.4.0` và `visualContainer/2.15.0` (hai cảnh báo riêng). Giữ nguyên phiên bản schema.
-- Cảnh báo **Recommended Fix nếu có cắt chữ hoặc cuộn**: bốn textbox dưới ngưỡng chiều cao của CLI — tiêu đề Ownership 52/54 px, chú thích Ownership 29/34 px, tiêu đề Trends 53/54 px, chú thích Trends 29/34 px (thực tế/ngưỡng). Kiểm bằng mắt trước khi chỉnh. Cảnh báo **Safe to Ignore: không còn mục riêng**, vì cảnh báo grouping cũ đã hết.
-- Quy tắc thao tác từ xa mới nằm trong `Agent.md` ở gốc workspace.
+## H. Kết quả thực tế và việc tiếp theo
 
-2026-12-03 08:37 | Hoàn tất đối chiếu diff và ghi nhật ký sửa PBIR | Hai định nghĩa PBIR và Agent.md | Đã kiểm checksum, còn giới hạn schema | Tiếp: người dùng tự xem lại scatter trong Desktop.
+| Chỉ số | Trước → sau | Mức xác nhận |
+|---|---|---|
+| Dòng annual | 3.120 → 3.144 | Đếm trực tiếp hai CSV. Một phần giá trị mới điền vào dòng đã tồn tại. |
+| Quốc gia–năm có rate, 2013–2022 | 667 → 797 trên 2.170 khả năng (217 hồ sơ × 10 năm) | QUALITY.json và đối chiếu trực tiếp 130 khóa mới trong CSV với giá trị ở ENRICHMENT_LOG: 0 sai lệch. |
+| Khoảng trống rate | 1.503 → 1.373 | Bù 8,65% số thiếu ban đầu. UNRESOLVED có 1.373 dòng. Đây là tỷ lệ lấp khoảng trống, không phải phần trăm hoàn thành toàn dự án. |
+| Nguồn bổ sung rate | GVD 111, WHO 13, UNODC 5, Uganda Police Force 2022 đóng góp 1 | QUALITY.json. Audit kiểm SHA-256 của 20 đầu vào có hash trong registry, tất cả khớp. |
+| Số nạn nhân | 81 giá trị bổ sung, còn 2.010 dòng annual thiếu count | Đếm 81 mục firearm_homicides trong log. Số thiếu lấy từ QUALITY.json. |
+| Hồ sơ có cả ownership và rate trung bình | 96 → 119 trên 217 | Tổng theo nhóm thu nhập trong QUALITY.json. Sau bổ sung lần lượt High 65, Low 2, Lower middle 12, Upper middle 40. |
 
-## Quy trình hai máy
+**P1 — bước kế tiếp:** trước khi đồng bộ, kiểm tra Desktop không còn thay đổi chưa lưu hoặc Power Query chưa áp dụng; người dùng đã xác nhận trạng thái này ngày 04/12/2026. Không chạy lại full refresh chỉ để xác nhận cùng snapshot. Trước khi lưu PBIP, kiểm tra thay đổi active page nêu ở E và chỉ lưu khi người dùng muốn giữ lựa chọn đó.
 
-1. Clone/mở repo tại `C:\Projects\DA_Global-Gun-Violence-Civilian-Firearms` trên cả hai máy; giữ nguyên cấu trúc thư mục.
-2. Mở `PowerBI\Test_gun_Analysis.pbip` trong Power BI Desktop.
-3. Trước khi đóng hoặc đồng bộ, kiểm tra Power Query không còn thay đổi chưa áp dụng; chọn **Close & Apply** nếu có chỉnh sửa cần giữ.
-4. Chọn **Home → Refresh** để nạp bốn CSV từ `enrichment\processed\`; xác nhận refresh hoàn tất trong Desktop.
-5. Lưu PBIP/TMDL về repo, xem `git diff`, rồi đồng bộ bằng Git. Không đưa CSV nguồn vào commit nếu không chủ ý cập nhật dữ liệu.
+**P2:** khi được giao kiểm tra report, xem scatter, legend, slicer High income/All, theme và bốn textbox. Các median và ảnh lịch sử là bằng chứng render lần trước; số liệu sau enrichment phải đọc từ model đã refresh. **P3:** chỉ tiếp tục tìm nguồn cho 1.373 khoảng trống khi có yêu cầu nghiên cứu mới. Chưa xác minh refresh máy i5, publish lên Service hoặc khả năng phục hồi backup.
 
-ProjectRoot phải dùng cùng một root trên hai máy. Nếu làm việc ở vị trí khác, cập nhật tham số text này trước khi refresh.
+## I. Tài liệu tham khảo
 
-2026-12-03 | Chuẩn hóa root dùng chung, cập nhật một tham số Power Query và đường dẫn bốn truy vấn CSV; ghi quy trình hai máy | TMDL, Agent.md, PROJECT_HANDOFF.md | TMDL tải thành công; chưa chạy refresh; Desktop đóng | Tiếp: mở PBIP, xác nhận không có thay đổi query chờ áp dụng, rồi refresh thủ công.
+- [Repository GitHub](https://github.com/K13Z/DA_Global-Gun-Violence-Civilian-Firearms) · [PR #1](https://github.com/K13Z/DA_Global-Gun-Violence-Civilian-Firearms/pull/1) · [Bộ dữ liệu gốc trên Kaggle](https://www.kaggle.com/datasets/dhananjayk2609/global-gun-violence-and-civilian-firearms).
+- Nguồn nghiên cứu, phiên bản, URL chính thức, ngày lấy và phương pháp theo từng nguồn nằm trong `enrichment/SOURCE_REGISTRY.csv`. Dùng record_id trong log để lần ngược tới cache.
+- Hướng dẫn kỹ thuật Microsoft: [Power BI Desktop projects](https://learn.microsoft.com/power-bi/developer/projects/projects-overview), [semantic model folder](https://learn.microsoft.com/power-bi/developer/projects/projects-dataset), [TMDL](https://learn.microsoft.com/analysis-services/tmdl/tmdl-overview). Bằng chứng của lần chạy là file và log cục bộ.
+
+## AI HANDOFF INSTRUCTIONS
+
+Đọc H để biết việc còn mở, B để chọn đúng root và E để nhận diện thay đổi của người dùng. Kế thừa tham số ProjectRoot, snapshot processed, tiêu chí loại nguồn và thiết kế đã duyệt. Với GPT Chat không có quyền truy cập máy, yêu cầu người vận hành cung cấp kết quả refresh và phép đếm ở P1. Chỉ chuyển trạng thái từ “chưa xác minh” sang “đã kiểm tra” khi có kết quả từ đúng PBIP và đúng snapshot. Ghi một checkpoint rồi tiếp tục theo phạm vi người dùng giao.

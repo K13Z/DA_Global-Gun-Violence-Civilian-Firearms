@@ -1,0 +1,35 @@
+# Danh sách bàn giao cập nhật project root
+
+- Root workspace hiện tại:
+  - `C:\Projects\DA_Global-Gun-Violence-Civilian-Firearms`
+- Root cũ:
+  - Chưa xác định được từ các file đã rà soát.
+- File có root tuyệt đối hoặc hướng dẫn root cần kiểm tra/cập nhật nếu vị trí mới khác root hiện tại:
+  - `Agent.md`
+    - Quy định đường dẫn repository dùng chung trên hai máy.
+    - Ghi vị trí thư mục dữ liệu `enrichment\processed`.
+  - `PowerBI\PROJECT_HANDOFF.md`
+    - Ghi root hiện tại trong trạng thái, quy trình hai máy và hướng dẫn `ProjectRoot`.
+  - `PowerBI\Test_gun_Analysis.SemanticModel\definition\expressions.tmdl`
+    - Giá trị tuyệt đối của tham số Power Query `ProjectRoot`.
+- Các truy vấn dùng đường dẫn tương đối từ `ProjectRoot`; kiểm tra giữ nguyên cấu trúc thư mục:
+  - `PowerBI\Test_gun_Analysis.SemanticModel\definition\tables\DimRegion.tmdl`
+  - `PowerBI\Test_gun_Analysis.SemanticModel\definition\tables\DimCountry.tmdl`
+  - `PowerBI\Test_gun_Analysis.SemanticModel\definition\tables\FactCivilianFirearms2017.tmdl`
+  - `PowerBI\Test_gun_Analysis.SemanticModel\definition\tables\FactHomicidesAnnual.tmdl`
+  - `PowerBI\Test_gun_Analysis.SemanticModel\definition\tables\FactEuropeLongRun.tmdl`
+- Thư mục dữ liệu nguồn mà Power Query hiện tham chiếu:
+  - `enrichment\processed\`
+  - `civilian_firearms_2017.csv`
+  - `country_gun_profile.csv`
+  - `firearm_homicides_country_year.csv`
+  - `homicide_long_run_western_europe.csv`
+- Có các CSV cùng tên ở root; tài liệu hiện tại chỉ định nguồn Power Query là `enrichment\processed\`.
+- Đường dẫn trong `PowerBI\Test_gun_Analysis.pbip` tới report là tương đối: `Test_gun_Analysis.Report`.
+- Kiểm tra hiện trạng trước khi cập nhật:
+  - Xác nhận root đích chính xác với người dùng nếu khác root workspace hiện tại.
+  - Chỉ cập nhật các đường dẫn/hướng dẫn bị ảnh hưởng; không đổi tên hoặc di chuyển dữ liệu theo suy đoán.
+  - Không chạy refresh Power BI hoặc thay đổi dữ liệu trong bước bàn giao này.
+- Scope tác vụ này:
+  - Chỉ tạo file tổng hợp này.
+  - Không sửa các file dự án, model, report hoặc dữ liệu hiện có.
