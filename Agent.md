@@ -14,3 +14,10 @@
 - Refresh from **Home > Refresh** and verify completion in Desktop. The four CSVs remain in `enrichment\processed`.
 - Save PBIP/TMDL changes and review git diff before syncing. Do not commit source CSV changes unless requested.
 - `ProjectRoot` is the single text parameter for the shared project root. Update it before refresh if the checkout moves.
+
+## Git Workflow
+
+Follow GIT_WORKFLOW.md before and after every task
+that modifies the project.
+
+Do not skip the pre-task and post-task checks.
