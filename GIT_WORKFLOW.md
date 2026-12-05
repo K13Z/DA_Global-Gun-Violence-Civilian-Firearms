@@ -57,7 +57,7 @@ git diff --stat
 git diff -- duong-dan/file-lien-quan
 ```
 
-3. Chỉ stage file thuộc nhiệm vụ; không dùng `git add .` khi chưa kiểm tra toàn bộ danh sách:
+1. Chỉ stage file thuộc nhiệm vụ; không dùng `git add .` khi chưa kiểm tra toàn bộ danh sách:
 
 ```bash
 git add duong-dan/file-can-commit

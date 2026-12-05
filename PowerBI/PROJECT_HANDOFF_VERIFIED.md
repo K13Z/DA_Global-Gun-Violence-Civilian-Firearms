@@ -1,4 +1,5 @@
 ﻿# PROJECT_HANDOFF — Global Gun Violence and Civilian Firearms
+
 **Chốt kiểm tra ngày 04/12/2026, giờ Việt Nam.** Bốn CSV đã xử lý có trên đĩa. Đối chiếu trực tiếp xác nhận 130 tỷ lệ mới. Model đã được chuẩn hóa đường dẫn. **Đã xác minh full refresh trên Desktop lúc 14:17 ngày 04/12/2026 (giờ Việt Nam).** DAX trên model đang chạy khớp với CSV. Xem mục H để biết bằng chứng và giới hạn.
 
 Quy ước bằng chứng: **Kiểm tra** = đọc hoặc chạy công cụ trong đợt audit này. **Lịch sử** = kết quả công cụ, checkpoint hoặc commit trước đó. **Người dùng** = yêu cầu hoặc thông tin thiết bị do người dùng cung cấp. **Chưa xác minh** = thiếu bằng chứng cho đúng máy, phiên hoặc phiên bản dữ liệu.
@@ -14,7 +15,7 @@ Phân tích mô tả mức sở hữu súng dân sự năm 2017, homicide theo q
 ## B. Môi trường và đường dẫn
 
 | Mục | Thông tin và phạm vi xác nhận |
-|---|---|
+| --- | --- |
 | Thiết bị | Người dùng xác định laptop cá nhân i7 và desktop văn phòng i5. Phiên audit dùng Windows, registry ghi build 26300. Chưa kiểm tra trực tiếp cấu hình máy thứ hai. |
 | Root dự án thực | `C:\Projects\DA_Global-Gun-Violence-Civilian-Firearms`. Mọi đường dẫn tương đối trong báo cáo tính từ đây. Root cũ theo lịch sử là `C:\Users\nguye\Downloads\Testing_Antigravity\Test_gun`. |
 | Workspace phiên audit | `C:\Users\nguye\OneDrive\Tài liệu\ChatGPT\DA_Global-Gun-Violence-Civilian-Firearms` chỉ thấy mục .git khi kiểm kê trước audit. Thư mục chứa CSV và PBIP là root C:\Projects bên trên. Quyền ghi mặc định của phiên thuộc workspace OneDrive. |
@@ -24,19 +25,19 @@ Phân tích mô tả mức sở hữu súng dân sự năm 2017, homicide theo q
 ## C. Nhật ký thực hiện
 
 | Giai đoạn | Công việc | Phương pháp và quyết định | Kết quả | Trạng thái |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | Khởi tạo, trước 02/12 | Dựng phân tích từ bộ Kaggle | Tách fact/dimension, DAX và report. Người dùng định hướng, Antigravity dựng project, Copilot review, Codex chỉnh report theo bàn giao cũ. | PBIP phân tích ownership, homicide và lịch sử | Lịch sử, chưa xác định ngày bắt đầu |
 | 02/12 | Hoàn thiện trình bày bốn trang | Giữ 48 visual gốc, thêm 2 textbox chú thích, theme và nền. Giữ thanh ngang cuộn cho homicide theo vùng. | Ảnh Desktop trong PowerBI/Exports/Editorial | Lịch sử |
 | 02–03/12 | Sửa scatter và theme | Backup, sửa Details thành Category, Legend thành Series và ba tham chiếu theme. Kiểm diff/hash, Bridge reload và chụp 4 trang. | Đúng 2 tệp PBIR thuộc lần sửa. Scatter có điểm quốc gia, legend theo vùng. Slicer High income/All cho median 11.5/5.4 trong bài thử đó. | Đã thử trên phiên trước enrichment, còn lỗi CLI ở mục F |
 | 03/12 | Lập baseline và bổ sung dữ liệu 2013–2022 | Lưu ZIP, thống kê thiếu theo ISO3–năm. Sàng lọc số nạn nhân toàn quốc, mọi tuổi/giới. Giữ bản ghi có đơn vị, cơ chế và mẫu số phù hợp. Ghi riêng xung đột. | Snapshot, log từng giá trị, danh sách thiếu. Kết quả định lượng ở mục H. | Đã có sản phẩm trên đĩa |
-| 03/12 | Chuẩn hóa hai máy | Giữ lineage của tham số, đổi SourceFolder thành ProjectRoot, cập nhật query order và đường dẫn thư mục ở 5 bảng. Python đã dùng đường dẫn theo __file__. | Modeling MCP nạp lại 7/45/5. Git ghi nhận commit 8cef648. | TMDL đã kiểm tra, refresh còn mở |
+| 03/12 | Chuẩn hóa hai máy | Giữ lineage của tham số, đổi SourceFolder thành ProjectRoot, cập nhật query order và đường dẫn thư mục ở 5 bảng. Python đã dùng đường dẫn theo `__file__`. | Modeling MCP nạp lại 7/45/5. Git ghi nhận commit 8cef648. | TMDL đã kiểm tra, refresh còn mở |
 | 04/12 | Bàn giao Git | Commit 6809ff1 bổ sung hướng dẫn, merge PR #1 thành cd9364b. | Có quy trình sử dụng feature branch | Xác nhận từ Git |
 | 04/12 | Audit hiện trạng | So sánh CSV trước/sau theo khóa, kiểm log, checksum, CLI, file và Git. | Định lượng enrichment và phân biệt kiểm tra Desktop cũ với snapshot hiện tại | Hoàn tất kiểm tra offline |
 
 ## D. Kiểm kê công cụ
 
 | Thành phần | Phiên bản | Chức năng | Trạng thái và bằng chứng |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Power BI Desktop | 2.160.1151.0 (Windows package) | Mở PBIP, áp dụng M, refresh | Lịch sử mở và render thành công. Đã mở đúng PBIP và xác minh version qua đường dẫn tiến trình. |
 | Desktop Bridge | Chưa xác minh version | Reload, screenshot, kiểm tra tương tác | Đã dùng trong lần sửa PBIR. Ảnh lưu ở Repair_Verification/Saved. Bridge hiện đã kết nối và chụp đủ bốn trang sau refresh. |
 | Power BI Modeling MCP | Chưa xác minh version server | Đọc model offline bằng ConnectFolder, liệt kê named expressions | Log lần chuẩn hóa xác nhận nạp model và một expression ProjectRoot. Công cụ có trong phiên audit. Đã kết nối Desktop live, gửi Full refresh và truy vấn DAX trên cùng phiên. |
@@ -50,7 +51,7 @@ Phân tích mô tả mức sở hữu súng dân sự năm 2017, homicide theo q
 ## E. File, cấu hình, backup và Git
 
 | Đường dẫn | Chức năng và thay đổi đã biết |
-|---|---|
+| --- | --- |
 | Bốn CSV ở root | Baseline Kaggle gồm civilian_firearms_2017.csv, country_gun_profile.csv, firearm_homicides_country_year.csv, homicide_long_run_western_europe.csv. Giữ để đối chiếu. |
 | enrichment/processed/ | Bốn CSV đầu vào thực của model. Bản annual và profile chứa kết quả enrichment. |
 | enrichment/sources.py, enrich.py, cache/, SOURCE_REGISTRY.csv | Parser theo nguồn, pipeline, bản nguồn ghim và manifest URL/version/checksum/phương pháp. |
@@ -67,7 +68,7 @@ Phân tích mô tả mức sở hữu súng dân sự năm 2017, homicide theo q
 ## F. Vấn đề và phương án xử lý
 
 | Vấn đề | Nguyên nhân hoặc giới hạn | Đã thử và kết quả | Xử lý tiếp |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | CLI validate chưa đạt | Tên nội bộ TestGunTheme và tham chiếu TestGunTheme.json không khớp theo CLI | Trước sửa 4 lỗi/7 cảnh báo. Audit xác nhận CLI 0.5.0 chạy được, đính chính nhận định trước rằng CLI không khả dụng. Trong sandbox 1 lỗi/13 cảnh báo. Khi cho phép tải schema ngoài sandbox còn 1 lỗi/6 cảnh báo: theme, 4 textbox thấp, 2 schema không tải được. | Giữ nguyên thiết kế theo phạm vi. Khi kiểm giao diện xem clipping/scroll và theme. Schema report/3.4.0, visualContainer/2.15.0 vẫn chưa được xác nhận đầy đủ ở lần kiểm lịch sử. |
 | Refresh bản enrichment | Audit trước chỉ kiểm tra offline | Đã xử lý bằng Full refresh qua Modeling MCP trên Desktop. Kết quả cụ thể tại H. | Chỉ kiểm lại khi đổi máy, đổi nguồn hoặc đổi model. |
 | Checkpoint nghiên cứu | Trạng thái Phase B đã cũ | Đã đồng bộ RESEARCH_STATE.json với snapshot và kiểm theo khóa ISO3–năm | Hoàn tất rà nguồn đã đăng ký. |
@@ -84,7 +85,7 @@ Phân tích mô tả mức sở hữu súng dân sự năm 2017, homicide theo q
 ## H. Kết quả thực tế và việc tiếp theo
 
 | Chỉ số | Trước → sau | Mức xác nhận |
-|---|---|---|
+| --- | --- | --- |
 | Dòng annual | 3.120 → 3.144 | Đếm trực tiếp hai CSV. Một phần giá trị mới điền vào dòng đã tồn tại. |
 | Quốc gia–năm có rate, 2013–2022 | 667 → 797 trên 2.170 khả năng (217 hồ sơ × 10 năm) | QUALITY.json và đối chiếu trực tiếp 130 khóa mới trong CSV với giá trị ở ENRICHMENT_LOG: 0 sai lệch. |
 | Khoảng trống rate | 1.503 → 1.373 | Bù 8,65% số thiếu ban đầu. UNRESOLVED có 1.373 dòng. Đây là tỷ lệ lấp khoảng trống, không phải phần trăm hoàn thành toàn dự án. |
@@ -99,6 +100,7 @@ Phân tích mô tả mức sở hữu súng dân sự năm 2017, homicide theo q
 **Chỉnh tay trên trang Ownership Paradox (người dùng xác nhận):** Người dùng đã kéo chỉnh khung thẻ KPI ngoài cùng bên phải ở hàng trên, “HIGH-INCOME NON-LAC MEDIAN / PER 100K” (giá trị 0.13 trong ảnh), để tiêu đề hiển thị đủ chữ. Khi chỉnh bố cục sau này, giữ khung theo bản người dùng đã chỉnh và kiểm tra lại tiêu đề ở chế độ xem báo cáo. Chưa đối chiếu kích thước này với PBIR trên đĩa.
 
 **Dữ liệu còn thiếu.** 1.373 trường hợp trong UNRESOLVED là phạm vi nghiên cứu nguồn tiếp theo, tách biệt với kết quả refresh. Chỉ bổ sung khi có nguồn đáp ứng tiêu chí ở A và C.
+
 ## I. Tài liệu tham khảo
 
 - [Repository GitHub](https://github.com/K13Z/DA_Global-Gun-Violence-Civilian-Firearms) · [PR #1](https://github.com/K13Z/DA_Global-Gun-Violence-Civilian-Firearms/pull/1) · [Bộ dữ liệu gốc trên Kaggle](https://www.kaggle.com/datasets/dhananjayk2609/global-gun-violence-and-civilian-firearms).
